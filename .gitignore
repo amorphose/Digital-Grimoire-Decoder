@@ -1,0 +1,5 @@
+node_modules/
+dist/
+out/
+# The frozen 1.0 test grimoire is the one .grim that is committed (see test/compat.test.ts).
+!test/fixtures/grimoire-1.0.grim

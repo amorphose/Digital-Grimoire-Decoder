@@ -1,0 +1,195 @@
+{
+  "kind": "sky",
+  "cursor": "starlight",
+  "subcategories": true,
+  "look": "midnight",
+  "list": "pictures",
+  "perRow": 2,
+  "folders": {
+    "houses": { "frames": false },
+    "fixed-stars": { "look": "midnight" },
+    "observations": { "look": "parchment" }
+  },
+  "flight": {
+    "view": { "size": [2048, 1536], "core": { "x": 0, "y": 106, "w": 2048, "h": 1152 } },
+    "depths": { "background": 1.3, "near": 2.0 },
+    "moon": { "at": [1632, 286.7], "size": 394.7 },
+    "through": 1.08,
+    "pushMs": 1600,
+    "riseMs": 3400,
+    "back": 0.85,
+    "starsFade": [0.2, 0.6]
+  },
+  "effects": [
+    { "type": "twinkle", "layer": "front", "x": 0, "y": 0, "points": [[85, 78], [68, 270], [134, 387], [513, 474], [232, 226], [174, 64], [1554, 50], [861, 50], [821, 224], [616, 158], [157, 197], [1166, 221], [700, 56], [595, 310], [562, 65], [237, 549], [151, 668], [568, 430], [2007, 505], [855, 150], [385, 657], [1235, 68], [354, 489], [178, 755], [1944, 727], [66, 818], [759, 191], [355, 571], [483, 416], [40, 1010], [1897, 909], [1377, 360], [684, 360], [2004, 942], [396, 35], [131, 515], [1885, 464]], "color": "#dfe8ff", "size": 22, "glow": 6, "base": 0.08, "peak": 0.8, "speed": 0.8 }
+  ],
+  "chart": {
+    "source": { "category": "astrology", "folder": "charts", "id": "natal-chart" },
+    "center": [1024, 640],
+    "radius": 403,
+    "rings": { "band": 0.873, "ticks": 0.805, "glyphs": 0.734, "retrograde": 0.655, "numerals": 0.473, "inner": 0.43 },
+    "font": { "family": "Astrology Glyphs" },
+    "signs": [
+      {"name": "Aries", "glyph": "♈", "element": "fire"},
+      {"name": "Taurus", "glyph": "♉", "element": "earth"},
+      {"name": "Gemini", "glyph": "♊", "element": "air"},
+      {"name": "Cancer", "glyph": "♋", "element": "water"},
+      {"name": "Leo", "glyph": "♌", "element": "fire"},
+      {"name": "Virgo", "glyph": "♍", "element": "earth"},
+      {"name": "Libra", "glyph": "♎", "element": "air"},
+      {"name": "Scorpio", "glyph": "♏", "element": "water"},
+      {"name": "Sagittarius", "glyph": "♐", "element": "fire"},
+      {"name": "Capricorn", "glyph": "♑", "element": "earth"},
+      {"name": "Aquarius", "glyph": "♒", "element": "air"},
+      {"name": "Pisces", "glyph": "♓", "element": "water"}
+    ],
+    "elements": {"fire": "#ec9a84", "earth": "#b2cc88", "air": "#eed27a", "water": "#92bfe6"},
+    "glyphs": {"sun": "☉", "moon": "☾", "mercury": "☿", "venus": "♀", "mars": "♂", "jupiter": "♃", "saturn": "♄", "uranus": "♅", "neptune": "♆", "pluto": "⯓", "ceres": "⚳", "pallas": "⚴", "juno": "⚵", "vesta": "⚶", "chiron": "⚷", "eris": "⯰", "lilith": "⚸", "north-node": "☊"},
+    "retrograde": "℞",
+    "axes": { "ac": "AC", "dc": "DC", "mc": "MC", "ic": "IC" },
+    "aspects": {
+      "colors": { "square": "#ec9a84", "trine": "#92bfe6", "sextile": "#b2cc88", "opposition": "#eed27a" },
+      "skip": ["conjunction"],
+      "sources": ["cafe-astrology"],
+      "width": 1.6,
+      "rest": 0.5,
+      "lit": 1,
+      "dim": 0.14
+    },
+    "line": { "color": "#dce6ff", "width": 1.3, "axis": 2.6, "alpha": 0.6, "band": "#050a1c", "bandAlpha": 0.35, "glow": [{ "width": 3.5, "alpha": 0.1 }, { "width": 8, "alpha": 0.04 }] },
+    "glyphColor": "#c0adec",
+    "hoverGlyph": { "grow": 0.18, "glow": 0.35, "alpha": 1 },
+    "glyphSize": 0.075,
+    "signSize": 0.07,
+    "numeralSize": 0.036,
+    "minGap": 9.5,
+    "segmentGlow": { "color": "#9fbaff", "alpha": 0.16 },
+    "group": { "dim": 0.7, "boost": 0.85, "grow": 0 },
+    "pages": { "signs": { "folder": "signs" }, "houses": { "folder": "houses", "field": "number" } },
+    "emptyLabel": "No natal chart available",
+    "drawIn": { "rings": 1400, "signs": 900, "bodies": 1200, "aspects": 1400 }
+  },
+  "objects": [
+    {
+      "id": "fixed-stars", "category": "fixed-stars", "label": "Fixed Stars", "kind": "star",
+      "at": [382.7, 276], "hit": 70,
+      "glow": { "radius": 110, "color": "#cfe0ff", "intensity": 0.55 },
+      "rays": { "size": 300, "color": "#e6efff", "intensity": 0.9 },
+      "labelAt": [382.7, 389],
+      "opens": "sideScroll"
+    },
+    {
+      "id": "observations", "category": "observations", "label": "Observations", "kind": "constellation",
+      "stars": {"tl": [258.7, 865.3, 6.0], "bl": [286.7, 906.7, 5.3], "tr": [477.3, 765.3, 6.7], "br": [500.0, 806.7, 6.0], "mount": [368.0, 865.3, 5.3], "hub": [368.0, 954.7, 6.0], "fl": [282.7, 1073.3, 5.3], "fm": [382.7, 1086.7, 4.7], "fr": [464.0, 1073.3, 5.3]},
+      "lines": [["tl", "tr"], ["bl", "br"], ["tl", "bl"], ["tr", "br"], ["mount", "hub"], ["hub", "fl"], ["hub", "fm"], ["hub", "fr"]],
+      "color": "#d2e0ff",
+      "rest": { "line": 0.13, "star": 0.55 },
+      "hover": { "line": 0.43, "star": 1, "swell": 1.6 },
+      "margin": 40,
+      "labelAt": [377.3, 1131],
+      "opens": "journal"
+    }
+  ],
+  "sideScroll": {
+    "left": "fixed-stars/roller-left.webp",
+    "right": "fixed-stars/roller-right.webp",
+    "strip": "fixed-stars/strip.webp",
+    "height": 682,
+    "band": [185, 494],
+    "under": 120,
+    "inset": [120, 115],
+    "scale": 0.8,
+    "minSheet": 1140,
+    "maxWidth": 0.86,
+    "pad": 60,
+    "title": [85, 20],
+    "row": 83,
+    "fontSize": 24,
+    "picture": 130,
+    "gap": 90,
+    "riseMs": 520,
+    "openMs": 900,
+    "sounds": { "open": "box", "turn": "page", "close": "back", "click": "click" }
+  },
+  "journal": {
+    "closed": "observations/journal-closed.webp",
+    "open": "observations/journal-open.webp",
+    "inside": "observations/journal-inside.webp",
+    "hinge": 183,
+    "pages": [[97, 90, 577, 712], [800, 90, 577, 712]],
+    "height": 0.86,
+    "fontSize": 19,
+    "keepInside": true,
+    "font": "Homemade Apple",
+    "wordSpacing": 0.35,
+    "sounds": { "open": "box", "turn": "page", "close": "back", "click": "click" }
+  },
+  "reserved": [
+    { "id": "cartouche", "rect": [1500, 686, 338, 478] },
+    { "id": "buttons", "rect": [700, 1070, 648, 80] }
+  ],
+  "labelStyle": { "size": 22, "color": "#eef3ff", "glow": "rgba(170, 200, 255, 0.85)" },
+  "sounds": { "hover": "hover", "back": "back", "open": "click", "flyUp": "flight-up", "flyBack": "flight-back" },
+  "buttons": [
+    { "opens": "aspects", "label": "View Aspects", "at": [862, 1110] },
+    { "opens": "report", "label": "View Report", "at": [1186, 1110] }
+  ],
+  "tablets": {
+    "rise": { "ms": 820, "fallMs": 520, "shimmer": 26 },
+    "carve": { "ink": "#a3adba", "light": "rgba(200, 214, 232, 0.28)", "dark": "rgba(8, 12, 22, 0.75)", "stone": "#4c586b", "pigment": 0.9 },
+    "type": { "body": 27, "heading": 30, "title": 36 },
+    "aspectKinds": {
+      "conjunction": { "glyph": "\u260c", "name": "Conjunction" },
+      "opposition": { "glyph": "\u260d", "name": "Opposition" },
+      "trine": { "glyph": "\u25b3", "name": "Trine" },
+      "square": { "glyph": "\u25a1", "name": "Square" },
+      "sextile": { "glyph": "\u26b9", "name": "Sextile" }
+    },
+    "keys": {
+      "aspects": "Aspects",
+      "note": "Numbers are orbs.",
+      "groups": [
+        { "title": "Minor Planets", "ids": ["vesta", "juno", "ceres", "pallas", "chiron", "pluto", "eris"], "at": [616, 16] },
+        { "title": "Planets", "ids": ["sun", "moon", "mercury", "venus", "mars", "jupiter", "saturn", "uranus", "neptune"], "at": [734, 16] },
+        { "title": "Points", "ids": ["lilith", "north-node", "ascendant", "midheaven"], "at": [734, 211] }
+      ],
+      "other": { "title": "Other", "at": [616, 177] }
+    },
+    "aspects": { "image": "indexes/astrology/aspects-tablet.webp", "size": [1672, 941], "face": [169, 130, 1401, 700] },
+    "report": {
+      "image": "indexes/astrology/report-tablet.webp", "size": [1024, 1536], "face": [176, 170, 732, 1224],
+      "lead": ["sun", "moon", "ascendant", "midheaven"],
+      "synastryTitle": "Synastry",
+      "chartShare": 0.82,
+      "gridShare": 1
+    }
+  },
+  "bodyCard": {
+    "looks": { "fire": "garnet", "earth": "emerald", "water": "lapis", "air": "topaz" },
+    "width": 760,
+    "maxHeight": 0.55
+  },
+  "cartouche": {
+    "art": "cartouche.svg",
+    "at": [1669, 925],
+    "width": 337,
+    "line": { "width": 1.25, "alpha": 0.85, "starAlpha": 0.95, "starHalo": 2.4, "haloAlpha": 0.3 },
+    "trace": { "delayMs": 200, "ms": 3200, "plaqueMs": 650, "fadeMs": 400 },
+    "pulse": { "period": 4.5, "depth": 0.15 },
+    "plaque": { "box": [185, 322, 528, 168], "size": 16, "lineHeight": 20.3, "minSize": 12.8, "placeParts": 2 },
+    "links": {
+      "box": [150, 552, 598, 476],
+      "pitch": 159,
+      "size": 17,
+      "minSize": 12.8,
+      "spacing": 0.2,
+      "dash": { "length": 36, "gap": 12 },
+      "max": 5,
+      "list": [
+        { "category": "signs", "label": "Signs", "lights": "signs" },
+        { "category": "planets", "label": "Planets", "lights": "bodies" },
+        { "category": "houses", "label": "Houses", "lights": "houses" }
+      ]
+    }
+  }
+}

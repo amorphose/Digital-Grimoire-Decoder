@@ -1,0 +1,523 @@
+{
+ "id": "home",
+ "size": [
+  1671,
+  1253
+ ],
+ "core": {
+  "x": 0,
+  "y": 87,
+  "w": 1671,
+  "h": 941
+ },
+ "background": "background.webp",
+ "objects": [
+  {
+   "id": "entities",
+   "category": "entities",
+   "label": "Entities",
+   "image": "objects/entities.png",
+   "x": 404,
+   "y": 146,
+   "action": {
+    "type": "index",
+    "index": "entities"
+   },
+   "outline": 0.5,
+   "focus": [831, 213],
+   "hoverLights": [
+    { "type": "glow", "layer": "front", "x": 486, "y": 191, "radius": 7, "aspect": 0.6, "color": "#2a6fff", "intensity": 0.55, "blend": "normal", "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 486, "y": 191, "radius": 10, "color": "#1f6bff", "intensity": 0.85, "breathe": 0.3, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 486, "y": 191, "radius": 2.6, "color": "#6cb4ff", "intensity": 0.85, "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 503.5, "y": 192.5, "radius": 7, "aspect": 0.6, "color": "#2a6fff", "intensity": 0.55, "blend": "normal", "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 503.5, "y": 192.5, "radius": 10, "color": "#1f6bff", "intensity": 0.85, "breathe": 0.3, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 503.5, "y": 192.5, "radius": 2.6, "color": "#6cb4ff", "intensity": 0.85, "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 592, "y": 228, "radius": 7, "aspect": 0.6, "color": "#2a6fff", "intensity": 0.55, "blend": "normal", "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 592, "y": 228, "radius": 10, "color": "#1f6bff", "intensity": 0.85, "breathe": 0.3, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 592, "y": 228, "radius": 2.6, "color": "#6cb4ff", "intensity": 0.85, "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 607, "y": 230, "radius": 7, "aspect": 0.6, "color": "#2a6fff", "intensity": 0.55, "blend": "normal", "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 607, "y": 230, "radius": 10, "color": "#1f6bff", "intensity": 0.85, "breathe": 0.3, "flicker": 0, "period": 2.6, "phase": 0 },
+    { "type": "glow", "layer": "front", "x": 607, "y": 230, "radius": 2.6, "color": "#6cb4ff", "intensity": 0.85, "breathe": 0.2, "flicker": 0, "period": 2.6, "phase": 0 }
+   ]
+  },
+  {
+   "id": "texts",
+   "category": "texts",
+   "label": "Texts",
+   "image": "objects/texts.png",
+   "x": 320,
+   "y": 416,
+   "action": {
+    "type": "index",
+    "index": "texts"
+   }
+  },
+  {
+   "id": "materials",
+   "category": "materials",
+   "label": "Materials",
+   "image": "objects/materials.png",
+   "x": 1054,
+   "y": 190,
+   "action": {
+    "type": "index",
+    "index": "materials"
+   }
+  },
+  {
+   "id": "alchemy",
+   "category": "alchemy",
+   "label": "Alchemy",
+   "image": "objects/alchemy.png",
+   "x": 1116,
+   "y": 375,
+   "action": {
+    "type": "index",
+    "index": "alchemy"
+   }
+  },
+  {
+   "id": "rituals",
+   "category": "rituals",
+   "label": "Rituals",
+   "image": "objects/rituals.png",
+   "x": 1401,
+   "y": 672,
+   "action": {
+    "type": "index",
+    "index": "rituals"
+   }
+  },
+  {
+   "id": "astrology",
+   "category": "astrology",
+   "label": "Astrology",
+   "image": "objects/astrology.png",
+   "x": 40,
+   "y": 549,
+   "action": {
+    "type": "index",
+    "index": "astrology"
+   }
+  },
+  {
+   "id": "spells",
+   "category": "spells",
+   "label": "Spells",
+   "image": "objects/spells.png",
+   "x": 228,
+   "y": 633,
+   "action": {
+    "type": "index",
+    "index": "spells"
+   }
+  },
+  {
+   "id": "symbols",
+   "category": "symbols",
+   "label": "Symbols",
+   "image": "objects/symbols.png",
+   "x": 539,
+   "y": 729,
+   "action": {
+    "type": "index",
+    "index": "symbols"
+   }
+  },
+  {
+   "id": "divination",
+   "category": "divination",
+   "label": "Divination",
+   "image": "objects/divination.png",
+   "x": 1128,
+   "y": 659,
+   "action": {
+    "type": "index",
+    "index": "divination"
+   },
+   "haze": {
+    "color": "#7c4fc6",
+    "deep": "#170b2a",
+    "density": 0.96,
+    "rise": 6,
+    "fall": 2,
+    "rush": 1,
+    "from": [
+     "bottom",
+     "top"
+    ],
+    "reach": 0.8,
+    "drift": 1,
+    "hold": 1,
+    "keep": 1,
+    "lights": [
+     {
+      "type": "glow",
+      "x": 1500,
+      "y": 650,
+      "radius": 260,
+      "color": "#ff9a3c",
+      "intensity": 0.34,
+      "flicker": 0.45
+     }
+    ]
+   }
+  }
+ ],
+ "effects": [
+  { "type": "swirl", "layer": "back", "x": 0, "y": 0, "enabled": true, "plate": "swirl-plate.webp", "mask": "swirl-mask.png", "rect": [590, 10, 500, 350], "center": [831, 213], "strength": 16, "period": 7, "churn": 0.6, "direction": 1 },
+  { "type": "twinkle", "layer": "back", "x": 0, "y": 0, "points": [[713, 214], [834, 112], [949, 213], [834, 311]], "color": "#ffe6b0", "size": 46, "glow": 16, "base": 0.12, "speed": 1 },
+  {
+   "type": "twinkle",
+   "layer": "back",
+   "shape": "circle",
+   "x": 833,
+   "y": 215,
+   "radius": 135,
+   "count": 46,
+   "color": "#dfe8ff",
+   "size": 7,
+   "speed": 1.0
+  },
+  {
+   "type": "shimmer",
+   "layer": "back",
+   "x": 834,
+   "y": 200,
+   "width": 46,
+   "height": 520,
+   "color": "#ffe7a6",
+   "intensity": 0.38,
+   "speed": 0.6
+  },
+  {
+   "type": "particles",
+   "layer": "back",
+   "x": 780,
+   "y": 300,
+   "width": 110,
+   "height": 430,
+   "count": 60,
+   "color": "#ffe9b0",
+   "size": 2.2,
+   "speed": 7,
+   "direction": -90,
+   "alpha": 0.55
+  },
+  {
+   "type": "glow",
+   "layer": "back",
+   "x": 834,
+   "y": 700,
+   "radius": 170,
+   "color": "#ffd27a",
+   "intensity": 0.35,
+   "flicker": 0.08
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 390,
+   "y": 261,
+   "radius": 36.800000000000004,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 390,
+   "y": 265,
+   "width": 4.0,
+   "height": 12.8,
+   "rate": 28,
+   "size": 5.6000000000000005,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 630,
+   "y": 468,
+   "radius": 36.800000000000004,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 630,
+   "y": 472,
+   "width": 4.0,
+   "height": 12.8,
+   "rate": 28,
+   "size": 5.6000000000000005,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1035,
+   "y": 286,
+   "radius": 36.800000000000004,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 1035,
+   "y": 290,
+   "width": 4.0,
+   "height": 12.8,
+   "rate": 28,
+   "size": 5.6000000000000005,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1096,
+   "y": 478,
+   "radius": 36.800000000000004,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 1096,
+   "y": 482,
+   "width": 4.0,
+   "height": 12.8,
+   "rate": 28,
+   "size": 5.6000000000000005,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1067,
+   "y": 502,
+   "radius": 36.800000000000004,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 1067,
+   "y": 506,
+   "width": 4.0,
+   "height": 12.8,
+   "rate": 28,
+   "size": 5.6000000000000005,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1374,
+   "y": 694,
+   "radius": 46.0,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 1374,
+   "y": 698,
+   "width": 5.0,
+   "height": 16.0,
+   "rate": 28,
+   "size": 7.0,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1343,
+   "y": 735,
+   "radius": 46.0,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 1343,
+   "y": 739,
+   "width": 5.0,
+   "height": 16.0,
+   "rate": 28,
+   "size": 7.0,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1613,
+   "y": 791,
+   "radius": 46.0,
+   "color": "#ffb35c",
+   "intensity": 0.55,
+   "flicker": 0.35
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 1613,
+   "y": 795,
+   "width": 5.0,
+   "height": 16.0,
+   "rate": 28,
+   "size": 7.0,
+   "colors": [
+    "#fff6d8",
+    "#ffc061",
+    "#ff7a1a"
+   ]
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1500,
+   "y": 660,
+   "radius": 230,
+   "color": "#ff8a2a",
+   "intensity": 0.42,
+   "flicker": 0.45
+  },
+  {
+   "type": "flame",
+   "layer": "front",
+   "x": 1500,
+   "y": 688,
+   "width": 120,
+   "height": 135,
+   "rate": 120,
+   "size": 30,
+   "colors": [
+    "#ffe7a8",
+    "#ff9a2e",
+    "#b8340c"
+   ],
+   "alpha": 0.55
+  },
+  {
+   "type": "smoke",
+   "layer": "front",
+   "x": 1495,
+   "y": 575,
+   "width": 70,
+   "height": 360,
+   "rate": 6,
+   "size": 55,
+   "color": "#a6a1b4",
+   "alpha": 0.32,
+   "wind": 8
+  },
+  {
+   "type": "twinkle",
+   "layer": "front",
+   "shape": "circle",
+   "x": 1188,
+   "y": 722,
+   "radius": 42,
+   "count": 10,
+   "color": "#ffffff",
+   "size": 5,
+   "speed": 1.6
+  },
+  {
+   "type": "glow",
+   "layer": "front",
+   "x": 1272,
+   "y": 527,
+   "radius": 60,
+   "color": "#ffc35a",
+   "intensity": 0.45,
+   "flicker": 0.15
+  }
+ ],
+ "vista": {
+  "at": [20, 25],
+  "scale": 0.146484375,
+  "size": [2048, 3998],
+  "opening": [65, 107, 147, 442],
+  "layers": [
+   {"id": "sky-lower", "image": "vista/sky-lower.webp", "at": [0, 926]},
+   {"id": "sky-upper", "image": "vista/sky-upper.webp", "at": [0, 0]},
+   {"id": "background", "image": "vista/background.webp", "at": [0, 926]},
+   {"id": "near", "image": "vista/near.webp", "at": [0, 926]}
+  ],
+  "fallback": {"image": "vista/window-view.webp", "at": [58, 100]},
+  "stars": {
+   "image": "vista/window-stars.webp", "at": [58, 100], "over": "sky-upper",
+   "twinkle": {"type": "twinkle", "layer": "back", "x": 0, "y": 0, "points": [[160, 146], [147, 158], [145, 196], [169, 220], [166, 164], [112, 178], [187, 182]], "color": "#dfe8ff", "size": 7, "glow": 2.5, "base": 0.05, "peak": 0.45, "speed": 0.7}
+  },
+  "moon": {"image": "vista/moon.webp", "at": [921.6, 1638.4], "size": 505.2, "over": "sky-upper"}
+ },
+ "title": {
+  "font": {"file": "fonts/MonsieurLaDoulaise-Regular.ttf", "family": "Celestial Title Hand"},
+  "box": [641, 439.5, 390, 73],
+  "maxLength": 18,
+  "resolution": 3,
+  "padding": 48,
+  "timing": {"write": 2.6, "hold": 26, "dissolve": 1.9},
+  "colors": {"core": "#fff5dc", "gold": "#ffb34d", "amber": "#ff801f", "moon": "#8cadff"},
+  "light": {"core": 1.25, "ink": 1.2, "near": 1.35, "middle": 1.1, "wide": 0.7, "moon": 0.12},
+  "glow": {"near": 1.5, "middle": 6, "wide": 20},
+  "motes": {"count": 700, "rate": 160, "size": 2.2, "rise": 14},
+  "stars": {"count": 5, "size": 7},
+  "wisps": {"count": 5, "height": 60},
+  "sway": 1.4,
+  "pen": 16,
+  "beam": [836, 620, 470],
+  "sounds": {"write": "title-write", "dissolve": "title-dissolve"},
+  "book": {
+   "hit": [[657, 619], [760, 610], [835, 614], [915, 606], [1012, 610], [1050, 680], [1094, 726], [835, 738], [580, 728], [620, 680]],
+   "lights": [
+    {"type": "glow", "layer": "front", "x": 755, "y": 655, "radius": 150, "aspect": 0.42, "color": "#ffcf7a", "intensity": 0.28, "breathe": 0.25, "flicker": 0, "period": 3.2, "phase": 0},
+    {"type": "glow", "layer": "front", "x": 920, "y": 655, "radius": 150, "aspect": 0.42, "color": "#ffcf7a", "intensity": 0.28, "breathe": 0.25, "flicker": 0, "period": 3.2, "phase": 0},
+    {"type": "glow", "layer": "front", "x": 836, "y": 690, "radius": 55, "color": "#ffe2a8", "intensity": 0.5, "breathe": 0.3, "flicker": 0, "period": 3.2, "phase": 0}
+   ]
+  }
+ }
+}

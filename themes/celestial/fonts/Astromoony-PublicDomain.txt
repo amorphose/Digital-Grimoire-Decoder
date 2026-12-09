@@ -1,0 +1,8 @@
+Astromoony (serif and sans-serif), by Robert Martin Winslow, 2022.
+https://github.com/RobertWinslow/Astromoony-Font
+
+"All vectors and fonts in this repo are in the public domain."
+
+The serif version uses modified glyphs of Alexander Lange's public domain Quivira font.
+astromoony-serif-chart.woff2 and astromoony-sans-chart.woff2 are subsets holding only the
+glyphs the natal chart draws.

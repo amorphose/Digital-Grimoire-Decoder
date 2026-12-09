@@ -1,0 +1,8 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"]
+  },
+  "include": [".", "../src/engine/stack.ts", "../src/engine/grimoire.ts", "../src/engine/slots.ts", "../src/engine/spines.ts", "../src/engine/pages.ts", "../src/engine/navigation.ts", "../src/engine/reader", "../src/engine/layouts", "../src/engine/chart/natal.ts", "../src/engine/chart/wheel.ts", "../src/engine/flight.ts", "../src/engine/skyhit.ts", "../src/engine/fit.ts", "../src/engine/chart/notes.ts", "../src/engine/chart/grid.ts", "../src/engine/chart/carved.ts", "../src/engine/overlay.ts", "../src/engine/tablet.ts", "../src/engine/bodycard.ts", "../src/version.ts"]
+}

@@ -1,0 +1,683 @@
+{
+  "chart_version": 1,
+  "type": "natal",
+  "name": "Alex",
+  "birth": {
+    "date": "2000-01-01",
+    "time": "12:00",
+    "utc_offset": "+00:00",
+    "timezone": "Europe/London",
+    "place": "London, England, United Kingdom",
+    "latitude": 51.5074,
+    "longitude": -0.1278
+  },
+  "system": {
+    "zodiac": "tropical",
+    "house_system": "placidus",
+    "node": "true",
+    "lilith": "mean (Black Moon)"
+  },
+  "sources": {
+    "cafe-astrology": "Cafe Astrology natal chart report (astro.cafeastrology.com): planets, Lilith, North Node, angles and house cusps, exactly as printed.",
+    "swiss-ephemeris": "Computed 2026 with the Swiss Ephemeris (pyswisseph) for the same birth data; its planets and cusps match the report within 1–2 arcminutes."
+  },
+  "bodies": [
+    {
+      "id": "sun",
+      "name": "Sun",
+      "longitude": 280.3833,
+      "sign": "Capricorn",
+      "degree": 10,
+      "minute": 23,
+      "retrograde": false,
+      "house": 10,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "longitude": 223.3167,
+      "sign": "Scorpio",
+      "degree": 13,
+      "minute": 19,
+      "retrograde": false,
+      "house": 7,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "longitude": 271.9,
+      "sign": "Capricorn",
+      "degree": 1,
+      "minute": 54,
+      "retrograde": false,
+      "house": 9,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "longitude": 241.5833,
+      "sign": "Sagittarius",
+      "degree": 1,
+      "minute": 35,
+      "retrograde": false,
+      "house": 8,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "longitude": 327.9833,
+      "sign": "Aquarius",
+      "degree": 27,
+      "minute": 59,
+      "retrograde": false,
+      "house": 12,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "vesta",
+      "name": "Vesta",
+      "longitude": 245.9667,
+      "sign": "Sagittarius",
+      "degree": 5,
+      "minute": 58,
+      "retrograde": false,
+      "house": 8,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "longitude": 278.0,
+      "sign": "Capricorn",
+      "degree": 8,
+      "minute": 0,
+      "retrograde": false,
+      "house": 9,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "id": "ceres",
+      "name": "Ceres",
+      "longitude": 184.45,
+      "sign": "Libra",
+      "degree": 4,
+      "minute": 27,
+      "retrograde": false,
+      "house": 6,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "id": "pallas",
+      "name": "Pallas",
+      "longitude": 134.05,
+      "sign": "Leo",
+      "degree": 14,
+      "minute": 3,
+      "retrograde": true,
+      "house": 5,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "longitude": 25.2667,
+      "sign": "Aries",
+      "degree": 25,
+      "minute": 16,
+      "retrograde": false,
+      "house": 1,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "longitude": 40.4,
+      "sign": "Taurus",
+      "degree": 10,
+      "minute": 24,
+      "retrograde": true,
+      "house": 1,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "chiron",
+      "name": "Chiron",
+      "longitude": 251.6167,
+      "sign": "Sagittarius",
+      "degree": 11,
+      "minute": 37,
+      "retrograde": false,
+      "house": 8,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "longitude": 314.8167,
+      "sign": "Aquarius",
+      "degree": 14,
+      "minute": 49,
+      "retrograde": false,
+      "house": 11,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "longitude": 303.2167,
+      "sign": "Aquarius",
+      "degree": 3,
+      "minute": 13,
+      "retrograde": false,
+      "house": 11,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "pluto",
+      "name": "Pluto",
+      "longitude": 251.4833,
+      "sign": "Sagittarius",
+      "degree": 11,
+      "minute": 29,
+      "retrograde": true,
+      "house": 8,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "eris",
+      "name": "Eris",
+      "longitude": 18.5833,
+      "sign": "Aries",
+      "degree": 18,
+      "minute": 35,
+      "retrograde": true,
+      "house": 12,
+      "source": "swiss-ephemeris",
+      "approximate": true,
+      "note": "Computed from Keplerian orbital elements (no Eris ephemeris file available); good to about 0.1°."
+    },
+    {
+      "id": "lilith",
+      "name": "Lilith",
+      "also_called": [
+        "Black Moon Lilith"
+      ],
+      "longitude": 263.35,
+      "sign": "Sagittarius",
+      "degree": 23,
+      "minute": 21,
+      "retrograde": false,
+      "house": 9,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "north-node",
+      "name": "North Node",
+      "longitude": 123.9,
+      "sign": "Leo",
+      "degree": 3,
+      "minute": 54,
+      "retrograde": false,
+      "house": 5,
+      "source": "cafe-astrology"
+    }
+  ],
+  "angles": [
+    {
+      "id": "ascendant",
+      "name": "Ascendant",
+      "also_called": [
+        "Rising"
+      ],
+      "longitude": 23.9333,
+      "sign": "Aries",
+      "degree": 23,
+      "minute": 56,
+      "source": "cafe-astrology"
+    },
+    {
+      "id": "midheaven",
+      "name": "Midheaven",
+      "longitude": 279.45,
+      "sign": "Capricorn",
+      "degree": 9,
+      "minute": 27,
+      "source": "cafe-astrology"
+    }
+  ],
+  "houses": [
+    {
+      "house": 1,
+      "sign": "Aries",
+      "degree": 23,
+      "minute": 56,
+      "longitude": 23.9333
+    },
+    {
+      "house": 2,
+      "sign": "Gemini",
+      "degree": 0,
+      "minute": 57,
+      "longitude": 60.95
+    },
+    {
+      "house": 3,
+      "sign": "Gemini",
+      "degree": 21,
+      "minute": 52,
+      "longitude": 81.8667
+    },
+    {
+      "house": 4,
+      "sign": "Cancer",
+      "degree": 9,
+      "minute": 27,
+      "longitude": 99.45
+    },
+    {
+      "house": 5,
+      "sign": "Cancer",
+      "degree": 28,
+      "minute": 52,
+      "longitude": 118.8667
+    },
+    {
+      "house": 6,
+      "sign": "Leo",
+      "degree": 27,
+      "minute": 26,
+      "longitude": 147.4333
+    },
+    {
+      "house": 7,
+      "sign": "Libra",
+      "degree": 23,
+      "minute": 56,
+      "longitude": 203.9333
+    },
+    {
+      "house": 8,
+      "sign": "Sagittarius",
+      "degree": 0,
+      "minute": 57,
+      "longitude": 240.95
+    },
+    {
+      "house": 9,
+      "sign": "Sagittarius",
+      "degree": 21,
+      "minute": 52,
+      "longitude": 261.8667
+    },
+    {
+      "house": 10,
+      "sign": "Capricorn",
+      "degree": 9,
+      "minute": 27,
+      "longitude": 279.45
+    },
+    {
+      "house": 11,
+      "sign": "Capricorn",
+      "degree": 28,
+      "minute": 52,
+      "longitude": 298.8667
+    },
+    {
+      "house": 12,
+      "sign": "Aquarius",
+      "degree": 27,
+      "minute": 26,
+      "longitude": 327.4333
+    }
+  ],
+  "intercepted_signs": [
+    "Taurus",
+    "Virgo",
+    "Scorpio",
+    "Pisces"
+  ],
+  "aspect_notes": "Aspects between report bodies (planets, Lilith, North Node, Ascendant, Midheaven) are copied from the report with its orbs. Aspects involving Chiron, Ceres, Pallas, Juno, Vesta or Eris are computed: conjunction, opposition, trine and square within 5°, sextile within 3°.",
+  "aspects": [
+    {
+      "a": "sun",
+      "b": "moon",
+      "aspect": "sextile",
+      "orb": 2.95,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "sun",
+      "b": "mercury",
+      "aspect": "conjunction",
+      "orb": 8.47,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "sun",
+      "b": "saturn",
+      "aspect": "trine",
+      "orb": 0.02,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "sun",
+      "b": "midheaven",
+      "aspect": "conjunction",
+      "orb": 0.92,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "sun",
+      "b": "juno",
+      "aspect": "conjunction",
+      "orb": 2.38,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "moon",
+      "b": "saturn",
+      "aspect": "opposition",
+      "orb": 2.93,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "moon",
+      "b": "uranus",
+      "aspect": "square",
+      "orb": 1.5,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "moon",
+      "b": "midheaven",
+      "aspect": "sextile",
+      "orb": 3.87,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "moon",
+      "b": "pallas",
+      "aspect": "square",
+      "orb": 0.73,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "mercury",
+      "b": "mars",
+      "aspect": "sextile",
+      "orb": 3.93,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "mercury",
+      "b": "jupiter",
+      "aspect": "trine",
+      "orb": 6.63,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "mercury",
+      "b": "lilith",
+      "aspect": "conjunction",
+      "orb": 8.55,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "mercury",
+      "b": "ascendant",
+      "aspect": "trine",
+      "orb": 7.97,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "mercury",
+      "b": "midheaven",
+      "aspect": "conjunction",
+      "orb": 7.55,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "mercury",
+      "b": "ceres",
+      "aspect": "square",
+      "orb": 2.55,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "venus",
+      "b": "mars",
+      "aspect": "square",
+      "orb": 3.6,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "venus",
+      "b": "neptune",
+      "aspect": "sextile",
+      "orb": 1.65,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "venus",
+      "b": "pluto",
+      "aspect": "conjunction",
+      "orb": 9.92,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "venus",
+      "b": "north-node",
+      "aspect": "trine",
+      "orb": 2.32,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "venus",
+      "b": "ceres",
+      "aspect": "sextile",
+      "orb": 2.87,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "venus",
+      "b": "vesta",
+      "aspect": "conjunction",
+      "orb": 4.38,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "mars",
+      "b": "jupiter",
+      "aspect": "sextile",
+      "orb": 2.72,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "mars",
+      "b": "lilith",
+      "aspect": "sextile",
+      "orb": 4.62,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "mars",
+      "b": "ascendant",
+      "aspect": "sextile",
+      "orb": 4.03,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "juno",
+      "b": "midheaven",
+      "aspect": "conjunction",
+      "orb": 1.45,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "ceres",
+      "b": "juno",
+      "aspect": "square",
+      "orb": 3.55,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "ceres",
+      "b": "vesta",
+      "aspect": "sextile",
+      "orb": 1.52,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "ceres",
+      "b": "midheaven",
+      "aspect": "square",
+      "orb": 5.0,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "pallas",
+      "b": "eris",
+      "aspect": "trine",
+      "orb": 4.53,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "jupiter",
+      "b": "lilith",
+      "aspect": "trine",
+      "orb": 1.92,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "jupiter",
+      "b": "ascendant",
+      "aspect": "conjunction",
+      "orb": 1.32,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "saturn",
+      "b": "uranus",
+      "aspect": "square",
+      "orb": 4.43,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "saturn",
+      "b": "midheaven",
+      "aspect": "trine",
+      "orb": 0.93,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "saturn",
+      "b": "pallas",
+      "aspect": "square",
+      "orb": 3.65,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "saturn",
+      "b": "juno",
+      "aspect": "trine",
+      "orb": 2.4,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "chiron",
+      "b": "pallas",
+      "aspect": "trine",
+      "orb": 2.43,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "uranus",
+      "b": "pluto",
+      "aspect": "sextile",
+      "orb": 3.33,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "uranus",
+      "b": "pallas",
+      "aspect": "opposition",
+      "orb": 0.77,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "neptune",
+      "b": "north-node",
+      "aspect": "opposition",
+      "orb": 0.68,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "neptune",
+      "b": "ceres",
+      "aspect": "trine",
+      "orb": 1.23,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "neptune",
+      "b": "vesta",
+      "aspect": "sextile",
+      "orb": 2.75,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "pluto",
+      "b": "north-node",
+      "aspect": "trine",
+      "orb": 7.58,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "pluto",
+      "b": "chiron",
+      "aspect": "conjunction",
+      "orb": 0.13,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "pluto",
+      "b": "pallas",
+      "aspect": "trine",
+      "orb": 2.57,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "lilith",
+      "b": "ascendant",
+      "aspect": "trine",
+      "orb": 0.58,
+      "source": "cafe-astrology"
+    },
+    {
+      "a": "lilith",
+      "b": "eris",
+      "aspect": "trine",
+      "orb": 4.77,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "north-node",
+      "b": "ceres",
+      "aspect": "sextile",
+      "orb": 0.55,
+      "source": "swiss-ephemeris"
+    },
+    {
+      "a": "north-node",
+      "b": "vesta",
+      "aspect": "trine",
+      "orb": 2.07,
+      "source": "swiss-ephemeris"
+    }
+  ]
+}

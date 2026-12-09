@@ -1,0 +1,155 @@
+/* The scroll index (engine/scroll.ts): rollers and parchment as HTML over the softened room. */
+#scroll-host { position: fixed; inset: 0; pointer-events: none; }
+.scroll-index { position: fixed; inset: 0; pointer-events: none; }
+.scroll-frame { position: absolute; left: 0; top: 0; height: 1px; transform-origin: 0 0; }
+.scroll-rolled, .scroll-top, .scroll-bottom {
+  position: absolute; left: 0; width: 100%;
+  background-repeat: no-repeat; background-size: 100% auto;
+}
+.scroll-top { top: 0; }
+/* Only the rolled scroll casts its own shadow: on the rollers it would fall across the parchment's joins. */
+.scroll-rolled { filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .55)); }
+.scroll-sheet { position: absolute; left: 0; width: 100%; overflow: hidden; }
+.scroll-text {
+  position: absolute; top: 0; box-sizing: border-box;
+  overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; outline: none;
+  font-family: var(--body-font, Georgia, serif); color: var(--ink, #2b1d12); line-height: 1.35;
+  transition: opacity 120ms linear;
+}
+.scroll-text::-webkit-scrollbar { display: none; }
+.scroll-index.live .scroll-text { pointer-events: auto; }
+/* While more of the table lies below, its foot fades into the parchment. */
+.scroll-index.more .scroll-text {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 110px), transparent calc(100% - 30px));
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 110px), transparent calc(100% - 30px));
+}
+.scroll-more {
+  position: absolute; left: 50%; bottom: 30px; transform: translateX(-50%);
+  font-family: var(--font, serif); font-size: 30px; color: var(--gold, #9a7432);
+  opacity: 0; transition: opacity 200ms ease; pointer-events: none;
+}
+.scroll-more::before { content: "\2304"; }
+.scroll-index.more .scroll-more { opacity: .85; }
+
+.scroll-table { width: 100%; border-collapse: collapse; }
+.scroll-table td { padding: .42em .5em; vertical-align: top; }
+.scroll-table td:not(:first-child) { color: var(--ink-soft, #5a4330); font-size: .92em; }
+.scroll-table tr.group td {
+  padding: 1.1em .5em .45em; text-align: center;
+  font-family: var(--font, serif); font-weight: 700; font-size: .78em; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--gold, #8a6428);
+}
+.scroll-table tr.group td::before, .scroll-table tr.group td::after { content: "\2726"; font-size: .7em; margin: 0 .9em; vertical-align: .15em; }
+.scroll-table tr.group.rule td::before, .scroll-table tr.group.rule td::after { content: none; }
+.scroll-table tr.group.rule td span { display: block; height: 1px; margin: .4em 18%; background: var(--rule, rgba(120, 84, 40, .45)); }
+.scroll-table tbody:first-of-type tr.group td { padding-top: .8em; }
+.scroll-table button {
+  appearance: none; border: 0; background: none; padding: 0; margin: 0; cursor: var(--cur-interact);
+  font: inherit; color: inherit; text-align: left;
+}
+.scroll-table .rite { font-weight: 600; }
+.scroll-table .variants { font-size: .84em; font-style: italic; color: var(--ink-soft, #5a4330); margin-top: .1em; }
+/* Links as in a Texts collection's contents (a.ref): link ink, a thin gold underline, a warm glow on hover. */
+.scroll-table .rite, .scroll-table .variant {
+  color: var(--link, #8a5a10); text-decoration: underline; text-decoration-color: rgba(163,122,44,.6);
+  text-decoration-thickness: 1px; text-underline-offset: .2em;
+}
+.scroll-table .rite:hover, .scroll-table .rite:focus-visible, .scroll-table .variant:hover, .scroll-table .variant:focus-visible {
+  outline: none; color: #5e3a06; text-shadow: 0 0 10px rgba(255,200,110,.7);
+}
+
+/* A README's picture grid on the scroll (engine/scrollgrid.ts): its title, cards and notes. */
+.scroll-grid { padding: 0 .3em; }
+.scroll-grid .grid-title {
+  margin: .55em 0 .5em; text-align: center;
+  font-family: var(--font, serif); font-weight: 700; font-size: 1em; letter-spacing: .24em;
+  text-transform: uppercase; color: var(--gold, #8a6428);
+}
+.scroll-grid .grid-title::before, .scroll-grid .grid-title::after { content: "\2726"; font-size: .7em; margin: 0 .9em; vertical-align: .15em; }
+.scroll-grid p { margin: 0 0 .7em; }
+.scroll-grid .note { margin: .9em 0 .4em; font-size: .78em; font-style: italic; text-align: center; color: var(--ink-soft, #5a4330); }
+.scroll-grid section { margin: .8em 0 0; }
+.scroll-grid h2, .scroll-grid .grid-group {
+  margin: 1em 0 .45em; text-align: center;
+  font-family: var(--font, serif); font-weight: 700; font-size: .78em; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--gold, #8a6428);
+}
+.scroll-grid h3 { margin: .8em 0 .3em; font-family: var(--font, serif); font-size: .85em; letter-spacing: .1em; color: var(--ink-soft, #5a4330); }
+.scroll-grid .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9em .6em; margin: .9em 0 .4em; }
+.scroll-grid .card {
+  appearance: none; border: 0; background: none; margin: 0; padding: .35em .25em .45em; cursor: var(--cur-interact);
+  display: flex; flex-direction: column; align-items: center; gap: .1em;
+  font: inherit; color: inherit; text-align: center; border-radius: 5px;
+  transition: background-color 160ms ease;
+}
+.scroll-grid .card:disabled { cursor: var(--cur-default); }
+.scroll-grid .card img {
+  display: block; width: 100%; height: auto; margin: 0 0 .35em; border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(60, 30, 5, .4); transition: box-shadow 160ms ease, transform 160ms ease;
+}
+.scroll-grid .card .line { display: block; font-size: .8em; line-height: 1.2; }
+.scroll-grid .card .line.first { font-family: var(--font, serif); font-weight: 700; font-size: .74em; letter-spacing: .12em; color: var(--gold, #8a6428); }
+.scroll-grid .card:not(:disabled) .line:last-child { color: var(--link, #8a5a10); }
+.scroll-grid .card:not(:disabled):hover, .scroll-grid .card:not(:disabled):focus-visible { outline: none; background: rgba(255, 226, 160, .28); }
+.scroll-grid .card:not(:disabled):hover img, .scroll-grid .card:not(:disabled):focus-visible img {
+  transform: translateY(-2px); box-shadow: 0 0 12px rgba(255, 200, 110, .75), 0 3px 8px rgba(60, 30, 5, .45);
+}
+
+/* The side scroll (engine/sidescroll.ts): two rollers, the strip running under both, and over
+   them the README's title at the top left and its pictures in one row that scrolls sideways. */
+.side-scroll { position: fixed; inset: 0; pointer-events: none; }
+.side-frame { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.side-sheet, .side-roller { position: absolute; top: 0; height: 100%; background-repeat: no-repeat; background-size: 100% 100%; }
+.side-sheet { background-repeat: repeat-x; background-position: 0 0; }
+.side-roller.left { left: 0; }
+.side-text {
+  position: absolute; box-sizing: border-box;
+  font-family: var(--body-font, Georgia, serif); color: var(--ink, #2b1d12); line-height: 1.2;
+  transition: opacity 120ms linear;
+}
+.side-text .grid-title {
+  position: absolute; margin: 0; white-space: nowrap;
+  font-family: var(--font, serif); font-weight: 700; font-size: 1.667em; letter-spacing: .24em;
+  text-transform: uppercase; color: var(--gold, #8a6428);
+}
+.side-text .grid-title::before, .side-text .grid-title::after { content: "\2726"; font-size: .7em; margin: 0 .9em; vertical-align: .15em; }
+.side-view {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  overflow-x: auto; overflow-y: hidden; overscroll-behavior: contain; scrollbar-width: none; outline: none;
+}
+.side-view::-webkit-scrollbar { display: none; }
+.side-scroll.live .side-view { pointer-events: auto; }
+.side-scroll.dragging .side-view { cursor: grabbing; }
+.side-scroll.dragging .side-view .card { pointer-events: none; }
+/* While more of the row lies past an end, that end fades into the parchment. */
+.side-scroll.more-left .side-view { -webkit-mask-image: linear-gradient(to right, transparent 0, #000 110px); mask-image: linear-gradient(to right, transparent 0, #000 110px); }
+.side-scroll.more-right .side-view { -webkit-mask-image: linear-gradient(to left, transparent 0, #000 110px); mask-image: linear-gradient(to left, transparent 0, #000 110px); }
+.side-scroll.more-left.more-right .side-view {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 110px, #000 calc(100% - 110px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 110px, #000 calc(100% - 110px), transparent 100%);
+}
+.side-cards { display: flex; align-items: flex-start; gap: var(--gap, 90px); width: max-content; margin: 0 auto; }
+.side-cards .card {
+  appearance: none; border: 0; background: none; margin: 0; padding: 0; cursor: var(--cur-interact);
+  display: flex; flex-direction: column; align-items: center; width: calc(var(--picture, 130px) + 40px);
+  font: inherit; color: inherit; text-align: center; border-radius: 5px; outline: none;
+}
+.side-cards .card:disabled { cursor: var(--cur-default); }
+/* Each picture in a gold frame: a gilt border with a dark keyline. */
+.side-cards .card img, .side-cards .card .frame-empty {
+  display: block; box-sizing: content-box; width: var(--picture, 130px); height: var(--picture, 130px); object-fit: cover;
+  margin: 0 0 10px; border-radius: 3px; border: 4px solid #b08a3e; outline: 1px solid #6e5220; background: #b08a3e;
+  box-shadow: 0 2px 6px rgba(60, 30, 5, .4); transition: box-shadow 160ms ease, transform 160ms ease;
+}
+.side-cards .card .frame-empty {
+  display: flex; align-items: center; justify-content: center; padding: 0; overflow: hidden;
+  background: rgba(240, 226, 196, .6); color: var(--ink-soft, #5a4330); font-size: .6em; line-height: 1.25; text-align: center;
+}
+.side-cards .card .line {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; max-width: 100%;
+  font-family: var(--font, serif); font-weight: 700; font-size: 1em; letter-spacing: .12em; color: var(--gold, #8a6428);
+}
+.side-cards .card:not(:disabled):hover img, .side-cards .card:not(:disabled):focus-visible img {
+  transform: translateY(-2px); box-shadow: 0 0 14px rgba(255, 200, 110, .8), 0 3px 8px rgba(60, 30, 5, .45);
+}
+.side-cards .card:not(:disabled):hover .line, .side-cards .card:not(:disabled):focus-visible .line { text-shadow: 0 0 10px rgba(255, 200, 110, .7); }

@@ -1,0 +1,476 @@
+/* The reader's page, beside the list of entries, and the picture shown large. The theme sets
+   the inks and the parchment (theme.json, "reader"); the ornaments are drawn here, as masks in the look's
+   ornament color (the parchment's gold unless a look sets `ornament`). */
+
+:root {
+  --flourish: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 24'%3E%3Cg fill='none' stroke='%23a37a2c' stroke-linecap='round'%3E%3Cpath d='M20 12H262' stroke-width='1.2' opacity='.8'/%3E%3Cpath d='M338 12H580' stroke-width='1.2' opacity='.8'/%3E%3Cpath d='M60 16H262' stroke-width='.6' opacity='.5'/%3E%3Cpath d='M338 16H540' stroke-width='.6' opacity='.5'/%3E%3Cpath d='M262 12c8-9 18-9 22 0M316 12c4-9 14-9 22 0' stroke-width='1.2'/%3E%3Cpath d='M262 12c8 9 18 9 22 0M316 12c4 9 14 9 22 0' stroke-width='1.2'/%3E%3C/g%3E%3Cpath d='M300 2l6 10-6 10-6-10z' fill='%23a37a2c'/%3E%3Ccircle cx='14' cy='12' r='2.2' fill='%23a37a2c'/%3E%3Ccircle cx='586' cy='12' r='2.2' fill='%23a37a2c'/%3E%3C/svg%3E");
+  --orn-left: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='xMaxYMid meet'%3E%3Cpath d='M0 6H104' stroke='%23a37a2c' stroke-width='1' opacity='.75'/%3E%3Cpath d='M112 1.5l4.5 4.5-4.5 4.5-4.5-4.5z' fill='%23a37a2c'/%3E%3C/svg%3E");
+  --orn-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='xMinYMid meet'%3E%3Cpath d='M16 6H120' stroke='%23a37a2c' stroke-width='1' opacity='.75'/%3E%3Cpath d='M8 1.5l4.5 4.5-4.5 4.5-4.5-4.5z' fill='%23a37a2c'/%3E%3C/svg%3E");
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .1  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --grain-soft: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .1  0 0 0 .3 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --side-w: clamp(250px, 19vw, 320px);
+}
+
+/* The list's sheet: the parchment's painted edges repeat along its sides rather than stretching,
+   and the middle is drawn, so a long list looks the same as a short one. */
+.reader .sheet {
+  border: var(--sheet-edge, 26px) solid transparent;
+  border-image-source: var(--look-paper, var(--sheet-paper, var(--page-paper)));
+  border-image-slice: var(--page-slice);
+  border-image-width: var(--sheet-edge, 26px);
+  border-image-repeat: round;
+  padding: 8px 18px 12px;
+  background:
+    var(--grain-soft),
+    radial-gradient(ellipse 70% 30% at 30% 20%, rgba(var(--light-rgb, 255,246,222),.45), transparent 70%),
+    radial-gradient(ellipse 60% 30% at 70% 75%, rgba(var(--shade-rgb, 196,150,90),.16), transparent 70%),
+    var(--page-fill, none),
+    var(--page-color, #ebcea4);
+  background-size: 220px 220px, 100% 100%, 100% 100%, var(--page-fill-size, auto), auto;
+  background-clip: padding-box;
+}
+.reader .sheet::before { inset: -10px; }
+
+/* While a page is open the room dims a little more, and the list becomes the side panel. */
+/* The room around the reader: dimmed while a page is open, and a click on it closes the reader */
+.reader .backdrop { position: absolute; inset: 0; pointer-events: auto; background: rgba(6,4,10,.5); opacity: 0; transition: opacity 400ms ease; }
+.reader.page-on .backdrop { opacity: 1; }
+.reader.reading .sheet {
+  position: absolute; left: max(16px, 2vw); top: 5vh;
+  width: var(--side-w); max-height: 90vh; padding: 4px 6px 0;
+  animation: to-side 420ms cubic-bezier(.2,.8,.2,1);
+}
+@keyframes to-side { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
+.reader.reading .sheet header { flex-direction: column; align-items: stretch; gap: 8px; }
+.reader.reading .sheet h2 { font-size: clamp(16px, 1.3vw, 22px); }
+.reader.reading .sheet .toggle { align-self: flex-start; font-size: 11px; padding: 4px 10px; }
+.reader.reading .sheet .row { gap: 12px; padding: 7px 6px; font-size: clamp(13px, 1vw, 17px); }
+.reader.reading .sheet .row img { width: 38px; height: 38px; }
+.reader.reading .sheet .back { display: none; }
+/* A page's variants (the epithet hymns under their hymn) sit indented under it, by their short names. */
+.reader .sheet .row.variant { padding-left: 30px; font-style: italic; }
+.reader .sheet .row.variant img { width: 26px; height: 26px; }
+.reader.reading .sheet .row.variant { padding-left: 30px; }
+.reader.reading .sheet .row.variant img { width: 26px; height: 26px; }
+.reader .sheet .row.current { background: linear-gradient(90deg, rgba(var(--gold-rgb, 163,122,44),.22), rgba(var(--gold-rgb, 163,122,44),0)); }
+.reader .sheet .row.current span { color: var(--ink-strong, #7a4c0c); font-weight: 700; }
+.reader .sheet .row.current img { box-shadow: 0 0 0 1px rgba(var(--shadow-rgb, 80,52,18),.8), 0 0 0 3px var(--gold-bright, #d9b25c), 0 0 12px rgba(255,200,110,.7); }
+/* The open text's parts, under its row: links down the page. */
+.reader .sheet .parts {
+  display: flex; flex-direction: column; margin: 2px 0 8px 28px; padding: 2px 0 2px 14px;
+  border-left: 1px solid rgba(var(--gold-rgb, 163,122,44),.45);
+}
+.reader .sheet .part {
+  all: unset; box-sizing: border-box; display: block; position: relative; cursor: var(--cur-interact); padding: 4px 6px;
+  font-family: var(--body-font, 'EB Garamond', serif); font-size: clamp(13px, .95vw, 16px); line-height: 1.25;
+  color: var(--ink-soft, #6b4a1c); transition: color 150ms ease;
+}
+.reader .sheet .part:hover, .reader .sheet .part:focus-visible { color: var(--ink-strong, #7a4c0c); }
+.reader .sheet .part.on { color: var(--ink-strong, #7a4c0c); font-weight: 600; }
+.reader .sheet .part.on::before { content: "\25C6"; position: absolute; left: -19px; top: 50%; transform: translateY(-50%); font-size: 9px; color: var(--gold, #a37a2c); }
+.reader .sheet .part .range { white-space: nowrap; margin-left: .4em; font-size: .8em; font-weight: 400; color: var(--ink-soft, #6b4a1c); opacity: .8; font-variant-numeric: lining-nums; }
+
+/* A picture list (an index's "list": "pictures"): each entry as its picture and name, so many
+   to a row, in the README's order. Every picture sits in the same frame, cropped toward the top
+   so faces stay in it; a name too long for two lines ends in an ellipsis. */
+.reader .sheet .list .grid { display: grid; grid-template-columns: repeat(var(--columns, 2), minmax(0, 1fr)); column-gap: 14px; }
+.reader .sheet .row.pic { gap: 14px; min-width: 0; }
+.reader .sheet .row.pic .frame {
+  flex: none; width: 56px; height: 70px; border-radius: 6px; overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(var(--shadow-rgb, 80,52,18),.8), 0 0 0 3px rgba(var(--ring-rgb, 201,164,92),.55);
+  background: #2a2036;
+}
+.reader .sheet .row.pic img { display: block; width: 100%; height: 100%; border-radius: 0; box-shadow: none; object-fit: cover; object-position: 50% 18%; background: none; }
+.reader .sheet .row.pic img.emblem { object-fit: contain; padding: 8px; box-sizing: border-box; }
+.reader .sheet .row.pic .name {
+  min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+  line-height: 1.25; overflow-wrap: break-word;
+}
+.reader .sheet .grid .parts { grid-column: 1 / -1; }
+.reader .sheet .row.pic.current img { box-shadow: none; }
+.reader .sheet .row.pic.current .frame { box-shadow: 0 0 0 1px rgba(var(--shadow-rgb, 80,52,18),.8), 0 0 0 3px var(--gold-bright, #d9b25c), 0 0 12px rgba(255,200,110,.7); }
+.reader.reading .sheet .list .grid { column-gap: 6px; }
+.reader.reading .sheet .row.pic { flex-direction: column; justify-content: flex-start; gap: 6px; padding: 8px 2px 7px; font-size: clamp(11px, .78vw, 14px); letter-spacing: .03em; text-align: center; }
+.reader.reading .sheet .row.pic .frame { width: 46px; height: 58px; border-radius: 4px; }
+.reader.reading .sheet .row.pic .name { width: 100%; }
+.reader.reading .sheet .row.pic img { width: 100%; height: 100%; }
+/* Bare pictures ("frames": false): each picture whole, a cut-out standing on the page, in a
+   square box so different shapes line up; the open one glows instead of taking a gold ring. */
+.reader .sheet .list.bare .row.pic .frame { width: 76px; height: 76px; border-radius: 0; overflow: visible; box-shadow: none; background: none; }
+.reader .sheet .list.bare .row.pic img { object-fit: contain; object-position: 50% 50%; filter: drop-shadow(0 3px 4px rgba(var(--shadow-rgb, 0,0,0),.55)); }
+.reader .sheet .list.bare .row.pic.current .frame { box-shadow: none; }
+.reader .sheet .list.bare .row.pic.current img { filter: drop-shadow(0 0 5px var(--gold-bright, #d9b25c)) drop-shadow(0 0 12px rgba(255,200,110,.6)); }
+.reader.reading .sheet .list.bare .row.pic .frame { width: 54px; height: 54px; }
+
+.side-tab { display: none; }
+
+/* The page */
+.page-wrap {
+  position: absolute; top: 3.5vh; bottom: 3.5vh;
+  left: calc(var(--side-w) + max(16px, 2vw) + 2vw); right: 2vw;
+  display: flex; justify-content: center; pointer-events: none;
+}
+.page-wrap[hidden] { display: none; }
+.page {
+  pointer-events: auto; position: relative;
+  width: min(880px, 100%); height: 100%; box-sizing: border-box;
+  display: flex; flex-direction: column;
+  border: var(--page-edge, 34px) solid transparent;
+  border-image-source: var(--look-paper, var(--page-paper));
+  border-image-slice: var(--page-slice);
+  border-image-width: var(--page-edge, 34px);
+  border-image-repeat: round;
+  /* The middle is drawn rather than stretched from the small card, so it never looks smeared */
+  background:
+    radial-gradient(ellipse 60% 40% at 30% 25%, rgba(var(--light-rgb, 255,246,222),.45), transparent 70%),
+    radial-gradient(ellipse 50% 35% at 75% 70%, rgba(var(--light-rgb, 255,240,210),.35), transparent 70%),
+    radial-gradient(ellipse 40% 30% at 80% 15%, rgba(var(--shade-rgb, 196,150,90),.18), transparent 70%),
+    radial-gradient(ellipse 45% 30% at 15% 80%, rgba(var(--shade-rgb, 196,150,90),.2), transparent 70%),
+    var(--page-fill, none),
+    var(--page-color, #ebcea4);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, var(--page-fill-size, auto), auto;
+  background-clip: padding-box;
+  filter: drop-shadow(0 26px 44px rgba(0,0,0,.78));
+  color: var(--ink, #2e1d10);
+  transform-origin: 50% 0; transform: scaleY(.12) translateY(30px); opacity: 0;
+  transition: transform 450ms cubic-bezier(.2,.8,.2,1), opacity 300ms ease;
+}
+.reader.page-on .page { transform: none; opacity: 1; }
+/* Paper grain and darker, uneven edges, drawn so they stay sharp at any size */
+.page::before {
+  content: ""; position: absolute; inset: -4px; pointer-events: none; z-index: 0;
+  background: var(--grain), radial-gradient(ellipse at 50% 45%, rgba(var(--vignette-rgb, 120,70,20),0) 60%, rgba(var(--vignette-rgb, 110,62,16),.25) 100%);
+  background-size: 220px 220px, 100% 100%;
+  mix-blend-mode: var(--grain-blend, multiply); opacity: var(--grain-opacity, .55); border-radius: 6px;
+}
+/* The double gold rule inside the edge, as on the list */
+.page::after {
+  content: ""; position: absolute; inset: -12px; pointer-events: none; z-index: 0;
+  border: 1px solid rgba(var(--edge-rgb, 150,105,35),.7);
+  box-shadow: inset 0 0 0 3px rgba(0,0,0,0), inset 0 0 0 4px rgba(var(--edge-rgb, 150,105,35),.3);
+}
+.page > * { position: relative; z-index: 1; }
+
+.path {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px;
+  padding: 2px 18px 10px; margin: 0 6px;
+  border-bottom: 1px solid var(--rule, rgba(var(--line-rgb, 120,84,30),.45));
+  font-family: var(--font, serif); font-size: clamp(11px, .8vw, 13px); font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--ink-soft, #6b4a1c);
+}
+.path button {
+  font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit;
+  background: none; border: none; padding: 2px 0; cursor: var(--cur-interact);
+}
+.path button:hover { color: var(--link, #8a5a10); text-shadow: 0 0 10px rgba(255,200,110,.6); }
+.path .step { padding: 2px 0; }
+.path .sep { color: var(--gold, #a37a2c); }
+.path .here { color: var(--ink, #2e1d10); }
+
+.page-scroll {
+  flex: 1; min-height: 0; overflow-y: auto; outline: none;
+  padding: 18px 24px 30px;
+  scrollbar-width: thin; scrollbar-color: rgba(var(--line-rgb, 120,84,30),.55) transparent;
+  transition: opacity 160ms ease;
+}
+.reader.turning .page-scroll { opacity: 0; }
+
+/* Page text can be selected and copied, unlike the rest of the app. */
+.page-content {
+  user-select: text; cursor: var(--cur-default);
+  font-family: var(--body-font, Georgia, serif); font-size: clamp(16px, 1.08vw, 19px); line-height: 1.55;
+  font-variant-numeric: oldstyle-nums;
+}
+.page-content ::selection { background: rgba(var(--select-rgb, 201,150,60),.38); }
+.page-content p { margin: 0 0 .8em; }
+.page-content em { font-style: italic; }
+.page-content strong { font-weight: 600; }
+.page-content sup { font-size: .7em; line-height: 0; }
+
+/* Header: the picture on the right, the title and facts on the left */
+.page-head { display: flow-root; }
+.page-head .portrait { float: right; width: var(--portrait, 40%); margin: 4px 0 14px 26px; }
+.page-content figure { margin: 0; }
+.page-content figure img {
+  display: block; width: 100%; height: auto; cursor: zoom-in;
+  filter: drop-shadow(0 6px 10px rgba(var(--shadow-rgb, 60,30,5),.35));
+}
+.page-content figure.missing img { width: 96px; margin: 0 auto; cursor: var(--cur-default); box-shadow: none; }
+.page-content figcaption { margin-top: 10px; font-size: .78em; line-height: 1.35; color: var(--ink-soft, #6b4a1c); text-align: center; }
+.page-content h1 {
+  margin: 4px 0 2px; font-family: var(--font, serif); font-weight: 700;
+  font-size: clamp(28px, 2.6vw, 44px); letter-spacing: .06em; line-height: 1.15; color: var(--ink, #2e1d10);
+}
+.page-content .traditions { margin: 0 0 14px; font-style: italic; color: var(--ink-soft, #6b4a1c); font-size: 1.05em; }
+.page-content .traditions .sep, .page-content .items .sep { color: var(--gold, #a37a2c); font-style: normal; }
+.page-content dl { margin: 0; }
+.page-content .facts .row { margin: 0 0 6px; }
+.page-content .facts dt, .page-content .labeled dt {
+  display: inline; margin-right: .5em;
+  font-family: var(--font, serif); font-weight: 700; font-size: .72em; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft, #6b4a1c);
+}
+.page-content .facts dd { display: inline; margin: 0; }
+.page-content .flourish { clear: both; height: 24px; margin: 14px 0 4px; background: var(--ornament, #a37a2c); -webkit-mask: var(--flourish) center / contain no-repeat; mask: var(--flourish) center / contain no-repeat; }
+
+/* Sections */
+.page-content section { margin: 0 0 6px; scroll-margin-top: 12px; }
+.page-content h2 {
+  display: flex; align-items: center; gap: 14px; margin: 22px 0 10px;
+  font-family: var(--font, serif); font-weight: 700; font-size: clamp(14px, 1vw, 17px); letter-spacing: .2em; text-transform: uppercase;
+  color: var(--ink-soft, #6b4a1c);
+}
+.page-content h2::before, .page-content h2::after { content: ""; flex: 1; height: 12px; }
+/* The ornaments are masks filled with the look's ornament color: the parchment's gold unless a look says otherwise. */
+.page-content h2::before { background: var(--ornament, #a37a2c); -webkit-mask: var(--orn-left) right center / auto 12px no-repeat; mask: var(--orn-left) right center / auto 12px no-repeat; }
+.page-content h2::after { background: var(--ornament, #a37a2c); -webkit-mask: var(--orn-right) left center / auto 12px no-repeat; mask: var(--orn-right) left center / auto 12px no-repeat; }
+.page-content h3 { margin: 16px 0 6px; font-family: var(--font, serif); font-size: .9em; letter-spacing: .1em; color: var(--ink-soft, #6b4a1c); }
+
+.page-content .labeled .row { padding: 5px 4px; border-bottom: 1px solid rgba(var(--line-rgb, 120,84,30),.16); }
+.page-content .labeled dd { display: inline; margin: 0; }
+
+.page-content .named .row {
+  display: grid; grid-template-columns: minmax(120px, 30%) 1fr; gap: 18px;
+  padding: 6px 4px; border-bottom: 1px solid rgba(var(--line-rgb, 120,84,30),.16);
+}
+.page-content .named dt { font-weight: 600; }
+.page-content .named dd { margin: 0; }
+
+.page-content ul.bullets { list-style: none; margin: 0 0 .8em; padding: 0 0 0 4px; }
+.page-content ul.bullets > li { position: relative; padding: 2px 0 2px 24px; }
+.page-content ul.bullets > li::before {
+  content: ""; position: absolute; left: 4px; top: .72em; width: 7px; height: 7px;
+  background: var(--gold, #a37a2c); transform: rotate(45deg);
+}
+.page-content ol.steps { list-style: none; counter-reset: step; margin: 0 0 .8em; padding: 0; }
+.page-content ol.steps > li { counter-increment: step; position: relative; padding: 3px 0 8px 46px; }
+.page-content ol.steps > li::before {
+  content: counter(step); position: absolute; left: 0; top: 1px; width: 32px; text-align: right;
+  font-family: var(--font, serif); font-weight: 700; font-size: 1.15em; color: var(--gold, #a37a2c);
+}
+
+.page-content p.sources { margin: 0; }
+.page-content p.sources .sep { color: var(--gold, #a37a2c); }
+.page-content .url { font-size: .82em; color: var(--ink-soft, #6b4a1c); word-break: break-all; }
+.page-content .url::before { content: "("; } .page-content .url::after { content: ")"; }
+
+.page-content a.ref { color: var(--link, #8a5a10); text-decoration: none; border-bottom: 1px solid rgba(var(--gold-rgb, 163,122,44),.6); cursor: var(--cur-interact); }
+.page-content a.ref:hover, .page-content a.ref:focus-visible { outline: none; color: var(--link-strong, #5e3a06); text-shadow: 0 0 10px rgba(255,200,110,.7); }
+.page-content .ref-later { border-bottom: 1px dotted rgba(var(--line-rgb, 120,84,30),.55); }
+.page-content .modern { color: var(--gold, #a37a2c); }
+.page-content .qualifier { color: var(--ink-soft, #6b4a1c); }
+
+/* The generic parts, for prose of any kind */
+.page-content blockquote { margin: 0 0 .8em; padding: 2px 0 2px 18px; border-left: 2px solid rgba(var(--gold-rgb, 163,122,44),.6); font-style: italic; }
+.page-content .note { font-size: .85em; color: var(--ink-soft, #6b4a1c); }
+.page-content .verse { margin: 0 0 1em; }
+.page-content .verse .line { display: grid; grid-template-columns: 2.6em 1fr; gap: 10px; }
+.page-content .verse .n, .page-content .marker { font-size: .72em; color: var(--gold, #a37a2c); text-align: right; padding-top: .3em; }
+.page-content .marker { margin: 0 .25em; }
+.page-content .table-wrap { overflow-x: auto; margin: 0 0 1em; }
+.page-content table { border-collapse: collapse; font-size: .92em; }
+.page-content th, .page-content td { padding: 4px 10px; border-bottom: 1px solid rgba(var(--line-rgb, 120,84,30),.22); text-align: left; vertical-align: top; }
+.page-content th { font-family: var(--font, serif); font-size: .8em; letter-spacing: .1em; color: var(--ink-soft, #6b4a1c); }
+.page-content figure.inline { margin: 0 auto 1em; max-width: 70%; }
+.page-content details { margin: 0 0 .8em; padding: 6px 12px; border: 1px solid rgba(var(--line-rgb, 120,84,30),.3); background: rgba(var(--light-rgb, 255,245,220),.25); }
+.page-content summary { cursor: var(--cur-interact); font-family: var(--font, serif); font-size: .85em; font-weight: 700; letter-spacing: .1em; color: var(--ink-soft, #6b4a1c); }
+.page-content details[open] summary { margin-bottom: 8px; }
+.page-content .unsupported { font-style: italic; font-size: .85em; opacity: .65; }
+
+/* A picture shown large */
+.zoom {
+  position: fixed; inset: 0; z-index: 5; pointer-events: auto; cursor: zoom-out;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  background: rgba(4,3,8,.86); opacity: 0; transition: opacity 250ms ease;
+}
+.zoom.on { opacity: 1; }
+.zoom[hidden] { display: none; }
+.zoom img { max-width: 88vw; max-height: 80vh; box-shadow: 0 0 0 1px rgba(231,196,122,.6), 0 20px 60px rgba(0,0,0,.8); }
+.zoom p { max-width: 70vw; margin: 0; text-align: center; font-family: var(--body-font, serif); font-size: 16px; color: var(--text, #f3e6c4); user-select: text; }
+
+/* Narrower windows: the list folds behind a tab at the left edge */
+@media (max-width: 1279px) {
+  .reader.reading .side-tab {
+    display: block; position: absolute; left: 0; top: 18vh; pointer-events: auto;
+    writing-mode: vertical-rl; transform: rotate(180deg);
+    padding: 18px 8px; font-family: var(--font, serif); font-weight: 700; font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--text, #f3e6c4); background: rgba(14,10,22,.85); border: 1px solid rgba(231,196,122,.55); border-left: none; cursor: var(--cur-interact);
+  }
+  .reader.reading .sheet { left: 44px; z-index: 3; transform: translateX(calc(-100% - 60px)); transition: transform 300ms ease; animation: none; }
+  .reader.reading.side-open .sheet { transform: none; }
+  .page-wrap { left: 52px; right: 16px; }
+}
+@media (max-width: 899px) {
+  .page-head .portrait { float: none; width: min(100%, 420px); margin: 0 auto 16px; }
+  .page-content .named .row { grid-template-columns: 1fr; gap: 2px; }
+  .page { border-width: 22px; border-image-width: 22px; }
+  .page-scroll { padding: 12px 10px 24px; }
+}
+
+/* ------------------------------------------------------------ the grimoire's pages (Texts) */
+#book-host { position: fixed; inset: 0; pointer-events: none; }
+.book-pages { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; }
+.book-pages[hidden] { display: none; }
+.book-clip { position: absolute; overflow: hidden; overflow: clip; }
+.book-flow {
+  column-fill: auto;
+  transition: opacity 170ms ease, filter 170ms ease;
+  font-family: var(--body-font, Georgia, serif);
+  line-height: 1.42;
+  color: var(--ink, #2e1d10);
+  user-select: text;
+}
+.book-flow.turning { opacity: 0; }
+.book-flow.turning.fwd { filter: blur(1px); }
+.book-content { padding: 0; }
+.book-content .book-head h1 { margin: 0 0 6px; font-size: 2.1em; }
+.book-content .tagline { margin: 0 0 8px; font-weight: 600; }
+.book-content .facts { margin: 0 0 12px; }
+.book-content .intro { margin: 0 0 .8em; }
+.book-content figure.book-figure { margin: 6px 0 14px; break-inside: avoid; }
+.book-content figure.book-figure img { width: auto; height: auto; max-height: 520px; max-width: 100%; display: block; margin: 0 auto; }
+.book-content h1, .book-content h2, .book-content h3 { break-after: avoid; }
+.book-content h2 { margin-top: 18px; }
+.book-content .book-contents h2 { margin-top: 0; }
+.book-content ul.entries { list-style: none; margin: 0 0 10px; padding: 0; }
+.book-content li.entry { break-inside: avoid; padding: 6px 0 7px; border-bottom: 1px solid rgba(var(--line-rgb, 120,84,30),.16); }
+.book-content .entry-title { display: block; font-weight: 600; font-size: 1.06em; }
+.book-content .entry-note { display: block; font-size: .86em; color: var(--ink-soft, #6b4a1c); margin-top: 2px; }
+.book-content table { break-inside: auto; }
+.book-content tr { break-inside: avoid; }
+/* A table that runs onto the next page repeats its header row there (popbook.ts). */
+.book-content thead tr { break-after: avoid; }
+.book-content tr.again { break-before: column; }
+.book-content p, .book-content li { orphans: 3; widows: 3; }
+/* A short section that would break across pages starts on the next page instead (popbook.ts). */
+.book-content .keep { break-inside: avoid; }
+.book-content .table-wrap { overflow: visible; }
+.book-content .book-end { height: 1px; }
+.book-pages .folio {
+  position: absolute; text-align: center; font-family: var(--font, serif); font-size: 20px;
+  letter-spacing: .12em; color: var(--ink-soft, #6b4a1c); opacity: .8;
+}
+.book-pages .corner {
+  position: absolute; width: 90px; height: 90px; border: 0; padding: 0; background: none;
+  cursor: var(--cur-interact); opacity: 0; pointer-events: none; transition: opacity 250ms ease;
+}
+.book-pages .corner.on { opacity: .75; pointer-events: auto; }
+.book-pages .corner.on:hover { opacity: 1; }
+.book-pages .corner::before {
+  content: ""; position: absolute; width: 46px; height: 46px; bottom: 14px;
+  background: linear-gradient(135deg, rgba(var(--gold-rgb, 163,122,44),0) 50%, rgba(var(--line-rgb, 120,84,30),.28) 51%, rgba(240,220,170,.9) 70%, rgba(200,170,110,.95));
+  box-shadow: -2px -2px 6px rgba(60,35,10,.25);
+}
+.book-pages .corner.next::before { right: 18px; }
+.book-pages .corner.prev::before { left: 18px; transform: scaleX(-1); }
+.page-content.book-content { font-size: 1em; line-height: 1.42; }
+
+/* ------------------------------------------------------------ the Texts page */
+.page-content .incipit { margin: -4px 0 8px; font-size: 1.04em; }
+.page-content .incipit .orig { font-weight: 600; }
+.page-content .incipit .sep { color: var(--gold, #a37a2c); }
+.page-content .tagline { margin: 0 0 8px; font-weight: 600; }
+.page-content ol.contents { list-style: none; counter-reset: part; margin: 0 0 .8em; padding: 0; }
+.page-content ol.contents > li { padding: 3px 0; }
+.page-content ol.contents .range { font-size: .8em; color: var(--ink-soft, #6b4a1c); font-variant-numeric: lining-nums; }
+.page-content details.original { background: rgba(var(--light-rgb, 255,245,220),.18); }
+.page-content details.original .verse .line { grid-template-columns: 3.2em 1fr; }
+.page-content .citations .row { display: grid; grid-template-columns: 10.5em 1fr; gap: 12px; }
+.page-content .citations dd { display: block; }
+.page-content .citations .item.cite { display: inline; }
+.page-scroll { container-type: inline-size; }
+.page-content .parallel { display: grid; grid-template-columns: 2.6em 1fr 1fr; column-gap: 18px; row-gap: 2px; margin: 0 0 1em; }
+.page-content .parallel .head { font-family: var(--font, serif); font-size: .75em; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft, #6b4a1c); padding-bottom: 4px; }
+.page-content .parallel .n { font-size: .72em; color: var(--gold, #a37a2c); text-align: right; padding-top: .3em; }
+.page-content .parallel .orig { color: var(--ink-orig, #3a2614); }
+.page-content .parallel .gap { display: block; height: .55em; }
+.page-content .parallel .aside { padding-top: .5em; }
+.page-content .parallel .aside > :last-child { margin-bottom: 0; }
+@container (max-width: 720px) {
+  .page-content .parallel { grid-template-columns: 2.6em 1fr; }
+  .page-content .parallel .head:not(.orig) { display: none; }
+  .page-content .parallel .head.orig, .page-content .parallel > .n:first-child { display: none; }
+  .page-content .parallel .t.orig { grid-column: 2; margin-bottom: 6px; font-size: .94em; }
+  .page-content .parallel .aside.orig { grid-column: 2; }
+  .page-content .citations .row { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* A system's whole README in the book (reader/readme.ts): its index as a table of rows. */
+.book-content .readme-index { width: 100%; }
+.book-content .readme-index tr.group td { padding-top: 12px; font-family: var(--font, serif); font-weight: 700; font-size: .8em; letter-spacing: .12em; color: var(--ink-soft, #6b4a1c); }
+.book-content .readme-index td:not(:first-child) { color: var(--ink-soft, #6b4a1c); }
+/* A sign's or planet's symbol after its title, in the shared glyph face, a little lighter. */
+.page-content h1 .title-glyph { font-family: var(--glyph-font, var(--font, serif)); font-weight: 400; color: var(--gold, #a37a2c); }
+/* A table from a list field, such as a sign's Decans: the first column is the row's label. */
+.page-content table.grid { width: 100%; }
+.page-content table.grid thead th { border-bottom-color: rgba(var(--line-rgb, 120,84,30),.4); }
+.page-content table.grid tbody th { font-family: inherit; font-size: 1em; font-weight: 600; letter-spacing: 0; color: var(--ink, #2e1d10); }
+.page-content p.glossed { margin: 0 0 .8em; }
+/* Photos side by side (an observation's Gallery), wrapping onto new lines, each with its caption. */
+.page-content .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 22px; margin: 4px 0 1em; }
+.page-content .gallery .gallery-photo { flex: 0 1 300px; min-width: 0; max-width: calc(50% - 11px); }
+.page-content .gallery .gallery-photo img { max-height: 340px; object-fit: contain; }
+/* Two columns from a list field, such as a numerology position's readings. */
+.page-content table.pairs { width: 100%; }
+.page-content table.pairs th { width: 3.2em; padding-right: 14px; text-align: right; font-size: 1em; letter-spacing: 0; color: var(--gold, #a37a2c); }
+
+/* ------------------------------------------------------------ the Entities page */
+/* Epithets: the words in italic with the source beside them, the original beneath in the
+   reading face, and the note under it in small type. */
+.page-content .epithets { margin: 0 0 .6em; }
+.page-content .epithet {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(8em, 34%); gap: 2px 18px;
+  padding: 7px 4px; border-bottom: 1px solid rgba(var(--line-rgb, 120,84,30),.16);
+}
+.page-content .epithet .name { font-style: italic; }
+.page-content .epithet .orig { margin-top: 2px; color: var(--ink-orig, #3a2614); font-size: .96em; overflow-wrap: break-word; }
+.page-content .epithet .note { margin-top: 4px; }
+.page-content .epithet .source { font-size: .85em; color: var(--ink-soft, #6b4a1c); padding-top: .15em; }
+.page-content .footnote { margin: 8px 4px 0; }
+.page-content ul.lines > li { padding: 3px 0 3px 24px; }
+.page-content .relation .member { font-weight: 600; }
+.page-content .incipit .join { color: inherit; }
+@container (max-width: 560px) {
+  .page-content .epithet { grid-template-columns: 1fr; }
+}
+
+/* A list that rises from a point on screen (an open drawer) and sinks back into it, instead of
+   unrolling in the middle. */
+.reader.from-point .sheet { transform-origin: 50% 50%; }
+.reader.from-point:not(.on) .sheet { transform: translate(var(--from-dx, 0), var(--from-dy, 0)) scale(.12); }
+
+/* ------------------------------------------------------------ the journal (popbook.ts keepInside, reader/journal.ts) */
+/* Its first column is the inside of the cover: page 1 starts in the next one. */
+.book-flow .book-lead { height: 0; margin: 0; break-after: column; }
+/* Written in its own hand, in sepia ink: a face with no bold, so nothing is set heavier. */
+.book-flow.own-face .book-content { font-family: var(--own-face); }
+.book-pages.journal .book-flow { color: #3a2a1c; line-height: 1.35; }
+.book-flow.own-face h1, .book-flow.own-face h2, .book-flow.own-face h3, .book-flow.own-face strong, .book-flow.own-face b,
+.book-flow.own-face th, .book-flow.own-face .entry-title { font-family: inherit; font-weight: 400; letter-spacing: 0; text-transform: none; }
+.book-flow.own-face em, .book-flow.own-face i { font-style: normal; }
+.journal-book .book-head h1 { margin: 0 0 .3em; font-size: 1.7em; text-align: center; color: inherit; }
+.journal-book .intro { margin: 0 0 .8em; }
+.journal-book h2 { display: block; margin: .6em 0 .5em; padding-top: .6em; font-size: 1.15em; text-align: center; color: inherit; border-top: 1px solid rgba(58, 42, 28, .3); }
+.journal-book h2::before, .journal-book h2::after { content: none; }
+.journal-book .journal-group { margin: .6em 0 .3em; font-size: 1em; text-align: center; color: inherit; }
+.journal-entry { display: flex; gap: 18px; align-items: center; margin: 0 0 18px; break-inside: avoid; }
+.journal-entry .snapshot {
+  flex: none; display: block; padding: 6px; margin: 0; border: 0; background: none; color: inherit; font: inherit;
+  break-inside: avoid;
+}
+button.snapshot { cursor: var(--cur-interact); }
+.journal-entry .snapshot img {
+  display: block; width: 110px; height: 110px; object-fit: cover;
+  border: 5px solid #f1ece2; background: #f1ece2; box-shadow: 0 2px 5px rgba(40, 25, 10, .45);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.journal-entry .snapshot.missing img { object-fit: contain; }
+.journal-entry .snapshot.tilt-left img { transform: rotate(-2deg); }
+.journal-entry .snapshot.tilt-right img { transform: rotate(1.5deg); }
+button.snapshot:hover img, button.snapshot:focus-visible img { box-shadow: 0 0 12px rgba(255, 200, 110, .7), 0 3px 8px rgba(40, 25, 10, .45); }
+button.snapshot:focus-visible { outline: none; }
+.journal-entry .entry-text { min-width: 0; }
+.journal-entry .entry-text p { margin: 0; }
+.journal-book a.ref { color: inherit; border-bottom: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.journal-book a.ref:hover, .journal-book a.ref:focus-visible { color: #1e130a; text-shadow: 0 0 8px rgba(255, 200, 110, .6); }
+.journal-entry .entry-note { font-size: .85em; opacity: .8; }
+.book-pages.journal .folio { color: #3a2a1c; letter-spacing: 0; }

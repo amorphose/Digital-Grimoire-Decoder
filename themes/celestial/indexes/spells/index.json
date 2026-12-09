@@ -1,0 +1,20 @@
+{
+  "kind": "cases",
+  "frame": [1086, 362],
+  "body": [8, 80, 1051, 194],
+  "metals": [
+    { "id": "gold", "body": "gold-body.webp", "lid": "gold-lid.webp", "pin": "gold-pin.webp", "mouth": "gold-mouth.webp", "ink": "#2a1a08", "shine": "rgba(255, 228, 160, .55)" },
+    { "id": "bronze", "body": "bronze-body.webp", "lid": "bronze-lid.webp", "pin": "bronze-pin.webp", "mouth": "bronze-mouth.webp", "ink": "#2a1206", "shine": "rgba(255, 196, 140, .5)" },
+    { "id": "silver", "body": "silver-body.webp", "lid": "silver-lid.webp", "pin": "silver-pin.webp", "mouth": "silver-mouth.webp", "ink": "#1d1b22", "shine": "rgba(255, 252, 244, .55)" }
+  ],
+  "hinge": [952.5, 98],
+  "lid": { "open": 70, "ms": 260 },
+  "nameplate": [350, 150, 390, 52],
+  "label": { "minSize": 14, "maxSize": 34, "lines": 2 },
+  "scroll": { "image": "scroll.webp", "scale": 0.5, "peek": 100, "drop": 25, "mouthRight": 982, "centerY": 177.5, "after": 0.6, "ms": 220 },
+  "column": { "width": 0.5, "gap": 0.04, "top": 0.07, "bottom": 0.07, "stagger": 90 },
+  "fallbackLabel": "Spells",
+  "emptyLabel": "No spells yet",
+  "paper": "../alchemy/card-a.png",
+  "sounds": { "open": "box", "close": "back", "hover": "page", "click": "click", "turn": "page" }
+}

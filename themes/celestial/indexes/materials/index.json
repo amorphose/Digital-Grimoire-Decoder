@@ -1,0 +1,25 @@
+{
+  "kind": "cabinet",
+  "cabinet": "cabinet.webp",
+  "drawer": "drawer.webp",
+  "inside": "drawer-inside.webp",
+  "drawers": [
+    [160, 244, 306, 224], [491, 244, 300, 224], [817, 244, 304, 224],
+    [160, 491, 306, 224], [491, 491, 300, 224], [817, 491, 304, 224],
+    [160, 738, 306, 227], [491, 738, 300, 227], [817, 738, 304, 227]
+  ],
+  "columns": 3,
+  "card": [97, 55, 110, 44],
+  "place": { "width": 0.62, "height": 0.84, "bottom": 0.95 },
+  "slide": { "drop": 62, "grow": 0.06, "hover": 0.55, "rate": 9, "shadow": 0.55 },
+  "opening": { "pullMs": 420, "dim": 0.45 },
+  "label": { "color": "#40281a", "weight": 700, "pad": 0.12, "maxHeight": 0.62, "minSize": 0.2 },
+  "look": "garnet",
+  "list": "pictures",
+  "perRow": 2,
+  "frames": false,
+  "fallbackLabel": "Materials",
+  "emptyLabel": "No materials yet",
+  "paper": "../alchemy/card-a.png",
+  "sounds": { "rise": "box", "open": "box", "close": "back", "hover": "page", "click": "click", "turn": "page" }
+}

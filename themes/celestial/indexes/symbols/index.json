@@ -1,0 +1,22 @@
+{
+  "kind": "chest",
+  "closed": "chest-closed.webp",
+  "open": "chest-open.webp",
+  "anchor": [746.5, 857],
+  "seam": [57, 436, 1434],
+  "mouth": [746.5, 436],
+  "waiting": { "width": 0.56, "height": 0.6, "bottom": 0.86 },
+  "settled": { "width": 0.66, "height": 0.66, "bottom": 0.985 },
+  "idle": { "every": [2.5, 4], "hover": 2, "hop": 26, "rattle": 2.2, "hopMs": 460, "rattleMs": 520 },
+  "opening": { "rattleMs": 380, "rattle": 2.2, "burstMs": 620, "swapAt": 0.3, "settleMs": 520 },
+  "closing": { "riseMs": 480, "flashMs": 450, "flash": 0.55 },
+  "light": { "color": "#ffcf6e", "burst": "#fff2cf", "seam": 0.9, "pulse": 0.75, "period": 3.2, "bloom": 1.5 },
+  "look": "emerald",
+  "list": "pictures",
+  "perRow": 2,
+  "frames": false,
+  "fallbackLabel": "Symbols",
+  "emptyLabel": "No symbols yet",
+  "paper": "../alchemy/card-a.png",
+  "sounds": { "rise": "box", "open": "box", "close": "back", "hover": "hover", "click": "click", "turn": "page" }
+}

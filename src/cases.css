@@ -1,0 +1,29 @@
+/* The scroll cases (engine/cases.ts): metal cases in a column over the softened room. */
+.cases-index { position: fixed; inset: 0; pointer-events: none; }
+.cases-index.live { pointer-events: auto; }
+.cases-index.live.pointing { cursor: var(--cur-interact); }
+.cases-column { position: absolute; inset: 0; }
+.case { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+.case > img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; user-select: none; }
+.case > img.case-scroll { width: auto; height: auto; }
+/* Each case casts its own shadow on the room; the open lid and the scroll cast theirs too. */
+.case > img.case-body { filter: drop-shadow(0 7px 7px rgba(0, 0, 0, .55)); }
+.case > img.case-lid { filter: drop-shadow(0 5px 5px rgba(0, 0, 0, .4)); }
+.case > img.case-scroll { filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .45)); }
+.case-plate {
+  position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-family: var(--font, serif); font-weight: 700; text-align: center; white-space: nowrap;
+  pointer-events: none; opacity: .88;
+}
+.case-line { display: block; }
+.cases-empty, .chest-empty {
+  position: absolute; left: 50%; top: 50%;
+  font-family: var(--font, serif); font-weight: 700; font-size: clamp(22px, 2.4vw, 44px); letter-spacing: .16em;
+  text-transform: uppercase; color: var(--text); white-space: nowrap;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, .9), 0 0 22px rgba(255, 200, 110, .35);
+}
+.cases-empty::before, .cases-empty::after, .chest-empty::before, .chest-empty::after { content: "\2726"; font-size: .55em; color: var(--accent); margin: 0 .9em; vertical-align: .25em; }
+/* The cabinet's drawers as buttons for the keyboard and screen readers: present, not seen
+   (the painted drawers are what is seen). */
+.cabinet-controls { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.cabinet-controls[hidden] { display: none; }

@@ -1,0 +1,211 @@
+/* The sky's buttons, its stone tablets and its body cards (engine/sky.ts, tablet.ts, bodycard.ts).
+   The carving's colors come from the theme (tablets.carve, set as --carve-* on each tablet); the
+   card wears its element's reader look (theme.json looks) through --look-paper and the rest. */
+
+#sky-host { position: fixed; inset: 0; pointer-events: none; }
+
+/* Starlight lettering in a thin starlit box, like the Back button. */
+.sky-button {
+  position: absolute; transform: translate(-50%, -50%);
+  font-family: var(--font, serif); font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+  font-size: clamp(11px, .9vw, 15px); white-space: nowrap;
+  color: var(--sky-label, #eef3ff);
+  text-shadow: 0 0 6px var(--sky-glow, rgba(170,200,255,.9)), 0 0 14px var(--sky-glow, rgba(170,200,255,.6));
+  background: rgba(6, 10, 24, .45);
+  border: 1px solid rgba(200, 220, 255, .5);
+  box-shadow: 0 0 10px rgba(150, 185, 255, .18), inset 0 0 10px rgba(150, 185, 255, .08);
+  padding: 7px 22px; cursor: var(--cur-interact);
+  opacity: 0; pointer-events: none; transition: opacity 600ms ease, background 200ms ease, box-shadow 200ms ease;
+}
+.sky-button.on { opacity: .8; pointer-events: auto; }
+.sky-button.on:hover, .sky-button.on:focus-visible {
+  opacity: 1; outline: none; background: rgba(150, 185, 255, .12);
+  box-shadow: 0 0 18px rgba(150, 185, 255, .35), inset 0 0 12px rgba(150, 185, 255, .12);
+}
+.sky-buttons.blocked .sky-button { pointer-events: none; }
+
+/* The cartouche's words over its starlight frame (engine/cartouche.ts places them for the screen):
+   the birth details on the plaque, then the links, each between two starlit dashes. They fade in
+   once the frame has traced (--shown) and breathe with its light (--breath). */
+.cartouche {
+  position: absolute; pointer-events: none;
+  color: var(--sky-label, #eef3ff);
+  text-shadow: 0 0 6px var(--sky-glow, rgba(170,200,255,.9)), 0 0 14px rgba(170, 200, 255, .5);
+  opacity: 0; transition: opacity 300ms ease;
+}
+.cartouche.on { opacity: calc(var(--shown, 0) * var(--breath, 1)); }
+.cartouche-plaque {
+  position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; font-family: var(--body-font, serif); font-weight: 600; letter-spacing: .02em;
+}
+.cartouche-plaque .when { white-space: nowrap; }
+.cartouche-plaque .place { white-space: nowrap; max-width: 100%; }
+.cartouche-plaque .place.wrap { white-space: normal; }
+.cartouche-plaque .place.clip { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.cartouche-link {
+  position: absolute; display: flex; align-items: center; justify-content: center; gap: var(--dash-gap, 12px);
+  background: none; border: none; padding: 0; margin: 0; color: inherit; text-shadow: inherit;
+  font-family: var(--font, serif); font-weight: 700; text-transform: uppercase; white-space: nowrap;
+  opacity: .9; cursor: var(--cur-interact); transition: opacity 200ms ease, text-shadow 200ms ease;
+}
+.cartouche.shown .cartouche-link:not(:disabled) { pointer-events: auto; }
+.cartouche-link .word { min-width: 0; overflow: hidden; text-overflow: ellipsis; margin-right: -.2em; }
+.cartouche-link.clip .word { margin-right: 0; }
+.cartouche-dash { flex: none; width: var(--dash, 36px); height: calc(var(--dash, 36px) / 3); filter: drop-shadow(0 0 1.5px rgba(170, 200, 255, .9)) drop-shadow(0 0 4px rgba(150, 185, 255, .6)); }
+.cartouche-dash.right { transform: scaleX(-1); }
+.cartouche-link.lit, .cartouche-link:focus-visible { outline: none; opacity: 1; text-shadow: 0 0 8px var(--sky-glow, rgba(170,200,255,.95)), 0 0 18px rgba(170, 200, 255, .7), 0 0 30px rgba(150, 185, 255, .45); }
+
+/* A tablet: the sky dims and blurs a little behind it; the stone and its face are in the art's pixels. */
+.tablet-layer { position: absolute; inset: 0; pointer-events: auto; overflow: hidden; }
+.tablet-backdrop {
+  position: absolute; inset: 0; opacity: 0;
+  background: radial-gradient(ellipse at 50% 55%, rgba(4, 7, 18, .38), rgba(2, 4, 12, .66));
+  backdrop-filter: blur(2.5px);
+}
+.tablet {
+  position: absolute; left: 0; top: 0; transform-origin: 0 0; outline: none;
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .7));
+  color: var(--carve-ink);
+}
+.tablet-art { position: absolute; inset: 0; width: 100%; height: 100%; user-select: none; pointer-events: none; }
+.tablet-face { position: absolute; overflow: hidden; }
+
+/* Incised: the cut's pale stone with a dark edge above and a light edge below. */
+.tablet .tablet-text, .tablet .carved-grid text {
+  text-shadow: 0 -1px 0 var(--carve-dark), 0 1.5px 0 var(--carve-light);
+}
+.tablet .carved-grid { display: block; width: 100%; height: 100%; overflow: visible; }
+.tablet .carved-grid polygon, .tablet .carved-grid rect { filter: drop-shadow(0 1.2px 0 var(--carve-light)) drop-shadow(0 -1px 0 var(--carve-dark)); }
+
+/* The report: it scrolls inside the border, fading where more lies that way. */
+.tablet-scroll {
+  position: absolute; inset: 0; overflow-y: auto; overflow-x: hidden; outline: none;
+  scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--carve-ink) 45%, transparent) transparent;
+  --fade-top: 0px; --fade-bottom: 0px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade-top), #000 calc(100% - var(--fade-bottom)), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 var(--fade-top), #000 calc(100% - var(--fade-bottom)), transparent 100%);
+}
+.tablet-face.more-above .tablet-scroll { --fade-top: 70px; }
+.tablet-face.more-below .tablet-scroll { --fade-bottom: 90px; }
+.tablet-scroll::-webkit-scrollbar { width: 10px; }
+.tablet-scroll::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--carve-ink) 35%, transparent); border-radius: 5px; }
+
+.tablet-text {
+  padding: 26px 34px 60px;
+  font-family: var(--body-font, serif); font-size: var(--carve-body); line-height: 1.5;
+  font-variant-numeric: oldstyle-nums; user-select: text; cursor: var(--cur-default);
+}
+.tablet-text ::selection { background: color-mix(in srgb, var(--carve-ink) 25%, transparent); }
+.tablet-chart { display: block; margin: 0 auto 30px; height: auto; user-select: none; pointer-events: none; }
+.tablet-note { margin: 0 0 28px; }
+.tablet-note h3 {
+  margin: 0 0 10px; font-family: var(--font, serif); font-weight: 700;
+  font-size: var(--carve-heading); letter-spacing: .08em; line-height: 1.2;
+}
+.tablet-section {
+  display: flex; align-items: center; gap: 18px; margin: 46px 0 24px;
+  font-family: var(--font, serif); font-weight: 700; font-size: var(--carve-title); letter-spacing: .2em; text-transform: uppercase;
+}
+.tablet-section::before, .tablet-section::after { content: ""; flex: 1; height: 0; border-top: 2px solid var(--carve-ink); opacity: .55; box-shadow: 0 1.5px 0 var(--carve-light), 0 -1px 0 var(--carve-dark); }
+.tablet-text p { margin: 0 0 .7em; }
+.tablet-text em { font-style: italic; }
+.tablet-text strong { font-weight: 600; }
+.tablet-text ul { margin: 0 0 .7em; padding-left: 1.3em; }
+.tablet-text blockquote { margin: 0 0 .7em; padding-left: 18px; border-left: 2px solid color-mix(in srgb, var(--carve-ink) 45%, transparent); font-style: italic; }
+.tablet-text .ref-inert, .body-card .ref-inert { color: inherit; }
+/* A link to a page: carved like the words around it, a fine cut under it, lit under the pointer. It opens the reader over the tablet. */
+.tablet-text a.ref { color: inherit; text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--carve-ink) 70%, transparent); cursor: var(--cur-interact); }
+.tablet-text a.ref:hover, .tablet-text a.ref:focus-visible { outline: none; color: color-mix(in srgb, var(--carve-ink) 55%, white); text-shadow: 0 0 8px rgba(200, 214, 232, .55); }
+.tablet-text .ref-later { color: inherit; }
+/* Set aside while the reader is open over it: it keeps its place, and takes nothing. */
+.tablet-layer.suspended, .body-card-layer.suspended { pointer-events: none; }
+/* "In my chart" stays a fold: a carved line with a small ▸ that turns. */
+.tablet-text details { margin: 0 0 .7em; }
+.tablet-text summary {
+  list-style: none; cursor: var(--cur-interact); display: inline-flex; align-items: center; gap: .5em;
+  font-family: var(--font, serif); font-weight: 700; font-size: .78em; letter-spacing: .14em; text-transform: uppercase;
+  padding: 2px 0; border-bottom: 1px solid color-mix(in srgb, var(--carve-ink) 40%, transparent);
+}
+.tablet-text summary::-webkit-details-marker { display: none; }
+.tablet-text summary::before { content: "\25B8"; display: inline-block; transition: transform 200ms ease; }
+.tablet-text details[open] summary::before { transform: rotate(90deg); }
+.tablet-text details[open] summary { margin-bottom: 10px; }
+.tablet-text summary:hover, .tablet-text summary:focus-visible { outline: none; border-bottom-color: var(--carve-ink); border-bottom-width: 2px; }
+.tablet-grid { display: block; margin: 40px auto 0; height: auto; }
+
+/* The dust as the stone settles. */
+.tablet-mote {
+  position: absolute; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(225, 232, 245, .95), rgba(190, 205, 230, 0) 70%);
+  opacity: 0; animation: tablet-mote 1.4s ease-out forwards;
+}
+@keyframes tablet-mote {
+  0% { opacity: 0; transform: translate(0, 0) scale(.6); }
+  15% { opacity: .9; }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(1.4); }
+}
+
+/* A body's card: the reader's page look, in its element's colors, small. */
+.body-card-layer { position: absolute; inset: 0; pointer-events: auto; }
+.body-card-backdrop { position: absolute; inset: 0; opacity: 0; background: rgba(2, 4, 12, .35); }
+.body-card {
+  position: absolute; left: 0; top: 0; transform-origin: 0 0; box-sizing: border-box; outline: none;
+  display: flex; flex-direction: column;
+  border: var(--page-edge, 34px) solid transparent;
+  border-image-source: var(--look-paper, var(--page-paper));
+  border-image-slice: var(--page-slice);
+  border-image-width: var(--page-edge, 34px);
+  border-image-repeat: round;
+  background:
+    radial-gradient(ellipse 60% 40% at 30% 25%, rgba(var(--light-rgb, 255,246,222),.4), transparent 70%),
+    radial-gradient(ellipse 45% 30% at 80% 80%, rgba(var(--shade-rgb, 196,150,90),.2), transparent 70%),
+    var(--page-fill, none),
+    var(--page-color, #ebcea4);
+  background-size: 100% 100%, 100% 100%, var(--page-fill-size, auto), auto;
+  background-clip: padding-box;
+  filter: drop-shadow(0 20px 34px rgba(0, 0, 0, .75));
+  color: var(--ink, #2e1d10);
+}
+.body-card::before {
+  content: ""; position: absolute; inset: -4px; pointer-events: none; z-index: 0;
+  background: var(--grain), radial-gradient(ellipse at 50% 45%, rgba(var(--vignette-rgb, 120,70,20),0) 60%, rgba(var(--vignette-rgb, 110,62,16),.25) 100%);
+  background-size: 220px 220px, 100% 100%;
+  mix-blend-mode: var(--grain-blend, multiply); opacity: var(--grain-opacity, .55);
+}
+.body-card::after {
+  content: ""; position: absolute; inset: -12px; pointer-events: none; z-index: 0;
+  border: 1px solid rgba(var(--edge-rgb, 150,105,35),.7);
+  box-shadow: inset 0 0 0 4px rgba(var(--edge-rgb, 150,105,35),.3);
+}
+.body-card-scroll {
+  position: relative; z-index: 1; min-height: 0; overflow-y: auto; padding: 6px 14px 10px;
+  font-size: clamp(15px, 1vw, 18px);
+  scrollbar-width: thin; scrollbar-color: rgba(var(--line-rgb, 120,84,30),.55) transparent;
+}
+.page-content h3.body-card-title {
+  margin: 2px 0 10px; text-align: center; font-size: clamp(16px, 1.15vw, 21px); font-weight: 700;
+  letter-spacing: .1em; color: var(--ink-strong, #7a4c0c);
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; column-gap: .8em;
+}
+/* The title line's glyphs: the body's on the left, its sign's on the right, in the title's gold. */
+.body-card-glyph { font-size: 1.55em; font-weight: 400; letter-spacing: 0; line-height: 1; }
+.body-card-glyph.left { justify-self: start; }
+.body-card-glyph.right { justify-self: end; }
+.body-card-glyph.axis { font-size: 1em; font-weight: 700; letter-spacing: .08em; }
+/* The arrows either side of a card: starlight lettering in a thin starlit box, like Back. */
+.body-card-arrow {
+  position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); opacity: 0;
+  font-family: var(--font, serif); font-size: clamp(26px, 2vw, 36px); line-height: 1;
+  color: var(--sky-label, #eef3ff);
+  text-shadow: 0 0 6px var(--sky-glow, rgba(170,200,255,.9)), 0 0 14px var(--sky-glow, rgba(170,200,255,.6));
+  background: rgba(6, 10, 24, .45);
+  border: 1px solid rgba(200, 220, 255, .5);
+  box-shadow: 0 0 10px rgba(150, 185, 255, .18), inset 0 0 10px rgba(150, 185, 255, .08);
+  padding: 6px 13px 9px; cursor: var(--cur-interact);
+  transition: background 200ms ease, box-shadow 200ms ease;
+}
+.body-card-arrow:hover, .body-card-arrow:focus-visible {
+  outline: none; background: rgba(150, 185, 255, .12);
+  box-shadow: 0 0 18px rgba(150, 185, 255, .35), inset 0 0 12px rgba(150, 185, 255, .12);
+}
+.body-card-scroll p:last-child { margin-bottom: 0; }

@@ -1,0 +1,18 @@
+{
+  "kind": "scroll",
+  "rolled": { "image": "rolled.webp", "band": [13, 154] },
+  "top": { "image": "roller-top.webp", "band": [20, 160], "cut": 324 },
+  "bottom": { "image": "roller-bottom.webp", "band": [58, 215], "feather": 12 },
+  "strip": { "image": "strip.webp", "height": 695 },
+  "width": 1086,
+  "text": [240, 845],
+  "fontSize": 23,
+  "columns": [
+    { "field": "title" },
+    { "field": "offered_to" },
+    { "field": "materials", "merge": true }
+  ],
+  "fallbackLabel": "Rites",
+  "paper": "../alchemy/card-a.png",
+  "sounds": { "open": "box", "close": "back", "click": "page", "turn": "page" }
+}

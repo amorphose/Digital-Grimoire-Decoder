@@ -1,0 +1,44 @@
+{
+  "kind": "cardBox",
+  "box": {
+    "back": "box-back.webp",
+    "front": "box-front.webp",
+    "frontTop": 595
+  },
+  "dividers": [
+    { "image": "divider-left.webp", "tabTop": 0, "bodyTop": 90, "tab": [95, 459], "plate": [120, 29, 315, 56] },
+    { "image": "divider-center.webp", "tabTop": 0, "bodyTop": 90, "tab": [314, 678], "plate": [339, 29, 315, 56] },
+    { "image": "divider-right.webp", "tabTop": 0, "bodyTop": 90, "tab": [543, 908], "plate": [569, 29, 314, 56] }
+  ],
+  "cards": ["card-a.webp", "card-b.webp"],
+  "stack": {
+    "centerX": 638,
+    "cardWidth": 1000,
+    "frontBottom": 800,
+    "backBottom": 568,
+    "backScale": 0.92,
+    "maxGap": 30,
+    "minGap": 3,
+    "tilt": 0.25,
+    "jitter": 4
+  },
+  "label": {
+    "color": "#4a300c",
+    "weight": 700,
+    "fill": 0.86,
+    "maxHeight": 0.6,
+    "minSize": 0.3
+  },
+  "look": "lapis",
+  "list": "pictures",
+  "perRow": 2,
+  "fallbackLabel": "Entities",
+  "paper": "../alchemy/card-a.png",
+  "sounds": {
+    "open": "box",
+    "close": "back",
+    "hover": "page",
+    "click": "click",
+    "turn": "page"
+  }
+}

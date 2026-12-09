@@ -1,0 +1,86 @@
+{
+  "kind": "cardBox",
+  "box": {
+    "back": "box-back.png",
+    "front": "box-front.png",
+    "frontTop": 684
+  },
+  "dividers": [
+    {
+      "image": "divider-left.png",
+      "tabTop": 0,
+      "bodyTop": 57,
+      "tab": [
+        24,
+        301
+      ],
+      "plate": [
+        61,
+        20,
+        205,
+        41
+      ]
+    },
+    {
+      "image": "divider-center.png",
+      "tabTop": 0,
+      "bodyTop": 60,
+      "tab": [
+        196,
+        488
+      ],
+      "plate": [
+        237,
+        20,
+        213,
+        43
+      ]
+    },
+    {
+      "image": "divider-right.png",
+      "tabTop": 0,
+      "bodyTop": 61,
+      "tab": [
+        387,
+        664
+      ],
+      "plate": [
+        422,
+        20,
+        206,
+        43
+      ]
+    }
+  ],
+  "cards": [
+    "card-a.png",
+    "card-b.png"
+  ],
+  "stack": {
+    "centerX": 646,
+    "cardWidth": 980,
+    "frontBottom": 900,
+    "backBottom": 620,
+    "backScale": 0.92,
+    "maxGap": 34,
+    "minGap": 3,
+    "tilt": 0.25,
+    "jitter": 4
+  },
+  "label": {
+    "color": "#40281a",
+    "weight": 700,
+    "fill": 0.86,
+    "maxHeight": 0.6,
+    "minSize": 0.3
+  },
+  "fallbackLabel": "Recipes",
+  "paper": "card-a.png",
+  "sounds": {
+    "open": "box",
+    "close": "back",
+    "hover": "page",
+    "click": "click",
+    "turn": "page"
+  }
+}

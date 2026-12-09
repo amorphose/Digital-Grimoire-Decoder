@@ -1,0 +1,378 @@
+{
+ "id": "celestial",
+ "name": "Celestial",
+ "colors": {
+  "accent": "#e7c47a",
+  "glow": "#ffd37a",
+  "text": "#f3e6c4",
+  "plaque": "#1b1626",
+  "shadow": "#05040a"
+ },
+ "font": {
+  "family": "Cinzel",
+  "files": [
+   {
+    "weight": 500,
+    "url": "fonts/cinzel-latin-500-normal.woff2"
+   },
+   {
+    "weight": 700,
+    "url": "fonts/cinzel-latin-700-normal.woff2"
+   }
+  ]
+ },
+ "fonts": [
+  {
+   "family": "Astrology Glyphs",
+   "files": [
+    { "url": "fonts/astromoony-serif-chart.woff2", "unicodeRange": "U+2609, U+263E-263F, U+2640, U+2642-2644, U+2646, U+26B3-26B6" },
+    { "url": "fonts/astromoony-sans-chart.woff2", "unicodeRange": "U+2BD3, U+2BF0" },
+    { "url": "fonts/quivira-chart.woff2", "unicodeRange": "U+2645, U+2648-2653, U+26B7-26B8, U+260A, U+211E, U+260C-260D, U+25A1, U+25B3, U+26B9" }
+   ]
+  },
+  {
+   "family": "Homemade Apple",
+   "glyphFallback": false,
+   "files": [
+    { "url": "fonts/homemade-apple-latin-400-normal.woff2" }
+   ]
+  }
+ ],
+ "bodyFont": {
+  "family": "EB Garamond",
+  "files": [
+   {
+    "weight": 400,
+    "style": "normal",
+    "url": "fonts/eb-garamond-latin-400-normal.woff2",
+    "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+   },
+   {
+    "weight": 400,
+    "style": "italic",
+    "url": "fonts/eb-garamond-latin-400-italic.woff2",
+    "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+   },
+   {
+    "weight": 600,
+    "style": "normal",
+    "url": "fonts/eb-garamond-latin-600-normal.woff2",
+    "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+   },
+   {
+    "weight": 600,
+    "style": "italic",
+    "url": "fonts/eb-garamond-latin-600-italic.woff2",
+    "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+   },
+   {
+    "weight": 400,
+    "style": "normal",
+    "url": "fonts/eb-garamond-latin-ext-400-normal.woff2",
+    "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+   },
+   {
+    "weight": 400,
+    "style": "italic",
+    "url": "fonts/eb-garamond-latin-ext-400-italic.woff2",
+    "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+   },
+   {
+    "weight": 600,
+    "style": "normal",
+    "url": "fonts/eb-garamond-latin-ext-600-normal.woff2",
+    "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+   },
+   {
+    "weight": 600,
+    "style": "italic",
+    "url": "fonts/eb-garamond-latin-ext-600-italic.woff2",
+    "unicodeRange": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
+   },
+   {
+    "weight": 400,
+    "style": "normal",
+    "url": "fonts/eb-garamond-greek-400-normal.woff2",
+    "unicodeRange": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF"
+   },
+   {
+    "weight": 400,
+    "style": "italic",
+    "url": "fonts/eb-garamond-greek-400-italic.woff2",
+    "unicodeRange": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF"
+   },
+   {
+    "weight": 600,
+    "style": "normal",
+    "url": "fonts/eb-garamond-greek-600-normal.woff2",
+    "unicodeRange": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF"
+   },
+   {
+    "weight": 600,
+    "style": "italic",
+    "url": "fonts/eb-garamond-greek-600-italic.woff2",
+    "unicodeRange": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF"
+   },
+   {
+    "weight": 400,
+    "style": "normal",
+    "url": "fonts/eb-garamond-greek-ext-400-normal.woff2",
+    "unicodeRange": "U+1F00-1FFF"
+   },
+   {
+    "weight": 400,
+    "style": "italic",
+    "url": "fonts/eb-garamond-greek-ext-400-italic.woff2",
+    "unicodeRange": "U+1F00-1FFF"
+   },
+   {
+    "weight": 600,
+    "style": "normal",
+    "url": "fonts/eb-garamond-greek-ext-600-normal.woff2",
+    "unicodeRange": "U+1F00-1FFF"
+   },
+   {
+    "weight": 600,
+    "style": "italic",
+    "url": "fonts/eb-garamond-greek-ext-600-italic.woff2",
+    "unicodeRange": "U+1F00-1FFF"
+   },
+   {
+    "weight": 400,
+    "style": "normal",
+    "url": "fonts/noto-sans-coptic-coptic-400-normal.woff2",
+    "unicodeRange": "U+03E2-03EF,U+2C80-2CFF,U+102E0-102FB"
+   },
+   {
+    "weight": 400,
+    "style": "italic",
+    "url": "fonts/noto-sans-coptic-coptic-400-normal.woff2",
+    "unicodeRange": "U+03E2-03EF,U+2C80-2CFF,U+102E0-102FB"
+   },
+   {
+    "weight": 600,
+    "style": "normal",
+    "url": "fonts/noto-sans-coptic-coptic-400-normal.woff2",
+    "unicodeRange": "U+03E2-03EF,U+2C80-2CFF,U+102E0-102FB"
+   },
+   {
+    "weight": 600,
+    "style": "italic",
+    "url": "fonts/noto-sans-coptic-coptic-400-normal.woff2",
+    "unicodeRange": "U+03E2-03EF,U+2C80-2CFF,U+102E0-102FB"
+   }
+  ]
+ },
+ "looks": {
+  "lapis": {
+   "paper": "looks/lapis/lapis-frame.webp",
+   "paperSlice": [100, 100, 100, 100],
+   "fill": "looks/lapis/lapis-fill.webp",
+   "fillSize": 400,
+   "edge": 44,
+   "sheetEdge": 34,
+   "colors": {
+    "page-color": "#16224a",
+    "ink": "#efe3c4",
+    "ink-soft": "#cdbb92",
+    "ink-strong": "#f3d68a",
+    "ink-deep": "#fff3d6",
+    "ink-orig": "#e6dcc0",
+    "gold": "#d4ae5e",
+    "gold-bright": "#e9c877",
+    "link": "#f0d48e",
+    "link-strong": "#fff0c8",
+    "rule": "rgba(212,174,94,.45)",
+    "line-rgb": "212,174,94",
+    "gold-rgb": "212,174,94",
+    "edge-rgb": "212,174,94",
+    "ring-rgb": "212,174,94",
+    "select-rgb": "212,174,94",
+    "light-rgb": "90,120,200",
+    "shade-rgb": "4,8,26",
+    "vignette-rgb": "2,4,16",
+    "shadow-rgb": "2,4,16",
+    "grain-blend": "soft-light",
+    "grain-opacity": ".35"
+   }
+  },
+  "emerald": {
+   "paper": "looks/emerald/emerald-frame.webp",
+   "paperSlice": [100, 100, 100, 100],
+   "fill": "looks/emerald/emerald-fill.webp",
+   "fillSize": 400,
+   "edge": 44,
+   "sheetEdge": 34,
+   "colors": {
+    "page-color": "#0b2a1b",
+    "ink": "#efe3c4",
+    "ink-soft": "#cdbb92",
+    "ink-strong": "#f3d68a",
+    "ink-deep": "#fff3d6",
+    "ink-orig": "#e6dcc0",
+    "gold": "#d4ae5e",
+    "gold-bright": "#e9c877",
+    "link": "#f0d48e",
+    "link-strong": "#fff0c8",
+    "rule": "rgba(212,174,94,.45)",
+    "line-rgb": "212,174,94",
+    "gold-rgb": "212,174,94",
+    "edge-rgb": "212,174,94",
+    "ring-rgb": "212,174,94",
+    "select-rgb": "212,174,94",
+    "light-rgb": "60,160,110",
+    "shade-rgb": "2,18,10",
+    "vignette-rgb": "1,10,5",
+    "shadow-rgb": "1,10,5",
+    "grain-blend": "soft-light",
+    "grain-opacity": ".35"
+   }
+  },
+  "garnet": {
+   "paper": "looks/garnet/garnet-frame.webp",
+   "paperSlice": [100, 100, 100, 100],
+   "fill": "looks/garnet/garnet-fill.webp",
+   "fillSize": 400,
+   "edge": 44,
+   "sheetEdge": 34,
+   "colors": {
+    "page-color": "#2a0b14",
+    "ink": "#efe3c4",
+    "ink-soft": "#cdbb92",
+    "ink-strong": "#f3d68a",
+    "ink-deep": "#fff3d6",
+    "ink-orig": "#e6dcc0",
+    "gold": "#d4ae5e",
+    "gold-bright": "#e9c877",
+    "link": "#f0d48e",
+    "link-strong": "#fff0c8",
+    "rule": "rgba(212,174,94,.45)",
+    "line-rgb": "212,174,94",
+    "gold-rgb": "212,174,94",
+    "edge-rgb": "212,174,94",
+    "ring-rgb": "212,174,94",
+    "select-rgb": "212,174,94",
+    "light-rgb": "190,60,95",
+    "shade-rgb": "22,2,8",
+    "vignette-rgb": "12,1,4",
+    "shadow-rgb": "12,1,4",
+    "grain-blend": "soft-light",
+    "grain-opacity": ".35"
+   }
+  },
+  "topaz": {
+   "paper": "looks/topaz/topaz-frame.webp",
+   "paperSlice": [100, 100, 100, 100],
+   "fill": "looks/topaz/topaz-fill.webp",
+   "fillSize": 400,
+   "edge": 44,
+   "sheetEdge": 34,
+   "colors": {
+    "page-color": "#4a3508",
+    "ink": "#f3e8cc",
+    "ink-soft": "#dccb9e",
+    "ink-strong": "#fbe3a0",
+    "ink-deep": "#fff6dc",
+    "ink-orig": "#ece2c6",
+    "gold": "#e0bd6c",
+    "gold-bright": "#f0d488",
+    "link": "#f6dc9c",
+    "link-strong": "#fff3d0",
+    "rule": "rgba(224,189,108,.45)",
+    "line-rgb": "224,189,108",
+    "gold-rgb": "224,189,108",
+    "edge-rgb": "224,189,108",
+    "ring-rgb": "224,189,108",
+    "select-rgb": "224,189,108",
+    "light-rgb": "200,150,40",
+    "shade-rgb": "24,15,2",
+    "vignette-rgb": "14,8,1",
+    "shadow-rgb": "14,8,1",
+    "grain-blend": "soft-light",
+    "grain-opacity": ".35"
+   }
+  },
+  "midnight": {
+   "paper": "looks/midnight/midnight-paper.webp",
+   "paperSlice": [60, 70, 60, 70],
+   "colors": {
+    "page-color": "#2c4070",
+    "ink": "#e8edf6",
+    "ink-soft": "#b9c5db",
+    "ink-strong": "#f2f5fb",
+    "ink-deep": "#ffffff",
+    "ink-orig": "#dde4f0",
+    "gold": "#c4cfe2",
+    "gold-bright": "#e6ecf6",
+    "ornament": "#c4cfe2",
+    "link": "#dbe4f5",
+    "link-strong": "#ffffff",
+    "rule": "rgba(196,207,226,.45)",
+    "line-rgb": "196,207,226",
+    "gold-rgb": "196,207,226",
+    "edge-rgb": "196,207,226",
+    "ring-rgb": "196,207,226",
+    "select-rgb": "196,207,226",
+    "light-rgb": "110,140,210",
+    "shade-rgb": "8,14,36",
+    "vignette-rgb": "4,8,24",
+    "shadow-rgb": "4,8,24",
+    "grain-blend": "soft-light",
+    "grain-opacity": ".4"
+   }
+  }
+ },
+ "hover": {
+  "glowColor": "#ffd37a",
+  "glowStrength": 2.6,
+  "brighten": 1.12
+ },
+ "surround": {
+  "top": "#0b0c1f",
+  "bottom": "#04040a",
+  "stars": "#cfd8ff",
+  "starCount": 160
+ },
+ "audio": {
+  "music": [
+   { "file": "audio/ambience.ogg", "volume": 0.45, "group": "ambience" },
+   { "file": "music/celestial-ambient.ogg", "volume": 1, "group": "music" }
+  ],
+  "sounds": {
+   "hover": "audio/hover.ogg",
+   "click": "audio/click.ogg",
+   "back": "audio/back.ogg",
+   "box": "audio/box.ogg",
+   "page": "audio/page.ogg",
+   "flight-up": { "file": "audio/flight-up.ogg", "group": "ambience", "volume": 0.45 },
+   "flight-back": { "file": "audio/flight-back.ogg", "group": "ambience", "volume": 0.45 },
+   "title-write": "audio/title-write.ogg",
+   "title-dissolve": "audio/title-dissolve.ogg"
+  },
+  "soundVolume": 0.5
+ },
+ "cursors": {
+  "size": 32,
+  "hotspot": [5, 5],
+  "sets": {
+   "gold": { "default": "cursors/default.png", "interact": "cursors/interact.png", "pressed": "cursors/pressed.png" },
+   "starlight": { "default": "cursors/sky-default.png", "interact": "cursors/sky-interact.png", "pressed": "cursors/sky-pressed.png" }
+  },
+  "room": "gold"
+ },
+ "startScene": "home",
+ "reader": {
+  "paper": "indexes/alchemy/card-a.png",
+  "paperSlice": [
+   60,
+   70,
+   60,
+   70
+  ],
+  "ink": "#2e1d10",
+  "soft": "#6b4a1c",
+  "gold": "#a37a2c",
+  "link": "#8a5a10",
+  "rule": "rgba(120,84,30,.45)"
+ }
+}

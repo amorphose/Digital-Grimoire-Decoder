@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: grim:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; worker-src 'self' blob:">
+  <title>Digital Grimoire</title>
+  <link rel="stylesheet" href="/src/ui.css">
+  <link rel="stylesheet" href="/src/reader.css">
+  <link rel="stylesheet" href="/src/scroll.css">
+  <link rel="stylesheet" href="/src/cases.css">
+  <link rel="stylesheet" href="/src/tablet.css">
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="labels"></div>
+  <div id="book-host"></div>
+  <div id="scroll-host"></div>
+  <div id="sky-host"></div>
+  <div id="reader-host"></div>
+  <button id="index-back" type="button" hidden>Back</button>
+  <div id="fade"></div>
+  <div id="card" hidden>
+    <div class="card-inner">
+      <div class="card-title"></div>
+      <div class="card-sub">This chamber opens in a later prototype.</div>
+      <button class="card-back" type="button">Return</button>
+    </div>
+  </div>
+  <div id="controls">
+    <button id="mute" type="button" title="Sound (M mutes)" aria-label="Sound" aria-haspopup="dialog" aria-expanded="false">&#9835;</button>
+    <button id="exit" type="button" title="Exit (Esc)" aria-label="Exit">&#10005;</button>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "kind": "orb",
+  "plate": { "image": "plate.jpg", "size": [1920, 1440], "home": [907, 537, 562, 422] },
+  "points": {
+    "at": [
+      [1016, 622], [938, 614], [950, 675], [1063, 662], [1068, 550],
+      [957, 501], [837, 675], [869, 612], [903, 709], [1004, 675]
+    ],
+    "radius": 15,
+    "hit": 24,
+    "color": "#ffd88f",
+    "intensity": 0.85,
+    "flare": 2.2
+  },
+  "effects": [
+    { "type": "glow", "layer": "back", "x": 1835, "y": 440, "radius": 330, "color": "#ff9a3c", "intensity": 0.2, "flicker": 0.45 },
+    { "type": "glow", "layer": "back", "x": 1570, "y": 578, "radius": 34, "color": "#ffb35c", "intensity": 0.32, "flicker": 0.35 },
+    { "type": "glow", "layer": "back", "x": 1480, "y": 680, "radius": 34, "color": "#ffb35c", "intensity": 0.32, "flicker": 0.35 }
+  ],
+  "haze": { "color": "#7c4fc6", "deep": "#170b2a", "density": 0.32, "from": ["left", "right", "top"], "reach": 0.42, "drift": 1 },
+  "scroll": {
+    "rolled": { "image": "rolled.webp", "band": [13, 154] },
+    "top": { "image": "roller-top.webp", "band": [20, 160], "cut": 324 },
+    "bottom": { "image": "roller-bottom.webp", "band": [58, 215], "feather": 12 },
+    "strip": { "image": "../rituals/strip.webp", "height": 695 },
+    "width": 1086,
+    "text": [240, 845],
+    "fontSize": 23
+  },
+  "book": {
+    "closed": "book-closed.webp",
+    "open": "book-open.webp",
+    "inside": "book-inside.webp",
+    "hinge": 139,
+    "pages": [[168, 89, 655, 930], [913, 89, 655, 930]],
+    "height": 0.86,
+    "fontSize": 25
+  },
+  "paper": "../alchemy/card-a.png",
+  "sounds": { "open": "box", "close": "back", "hover": "hover", "click": "click", "turn": "page" }
+}

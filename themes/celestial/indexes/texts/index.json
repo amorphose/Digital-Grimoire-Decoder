@@ -1,0 +1,440 @@
+{
+  "kind": "shelf",
+  "plate": {
+    "image": "plate.jpg",
+    "size": [
+      3072,
+      2048
+    ],
+    "home": [
+      270,
+      362,
+      420,
+      280
+    ]
+  },
+  "slots": {
+    "b1": {
+      "image": "b1.png",
+      "at": [
+        380,
+        468
+      ],
+      "size": [
+        183,
+        958
+      ],
+      "shadow": {
+        "image": "b1-shadow.png",
+        "at": [
+          272,
+          396
+        ]
+      },
+      "title": {
+        "rect": [
+          37,
+          306,
+          110,
+          336
+        ],
+        "run": "down",
+        "ink": "gilt"
+      }
+    },
+    "b2": {
+      "image": "b2.png",
+      "at": [
+        568,
+        402
+      ],
+      "size": [
+        240,
+        1024
+      ],
+      "shadow": {
+        "image": "b2-shadow.png",
+        "at": [
+          460,
+          330
+        ]
+      },
+      "title": {
+        "rect": [
+          48,
+          265,
+          144,
+          514
+        ],
+        "run": "down",
+        "ink": "gilt"
+      }
+    },
+    "b3": {
+      "image": "b3.png",
+      "at": [
+        812,
+        475
+      ],
+      "size": [
+        204,
+        951
+      ],
+      "shadow": {
+        "image": "b3-shadow.png",
+        "at": [
+          704,
+          403
+        ]
+      },
+      "title": {
+        "rect": [
+          41,
+          263,
+          122,
+          508
+        ],
+        "run": "down",
+        "ink": "gilt"
+      }
+    },
+    "b4": {
+      "image": "b4.png",
+      "at": [
+        1021,
+        534
+      ],
+      "size": [
+        129,
+        892
+      ],
+      "shadow": {
+        "image": "b4-shadow.png",
+        "at": [
+          913,
+          462
+        ]
+      },
+      "title": {
+        "rect": [
+          26,
+          282,
+          77,
+          518
+        ],
+        "run": "down",
+        "ink": "gilt"
+      }
+    },
+    "b5": {
+      "image": "b5.png",
+      "at": [
+        1154,
+        592
+      ],
+      "size": [
+        212,
+        834
+      ],
+      "shadow": {
+        "image": "b5-shadow.png",
+        "at": [
+          1046,
+          520
+        ]
+      },
+      "title": {
+        "rect": [
+          42,
+          209,
+          127,
+          432
+        ],
+        "run": "down",
+        "ink": "gilt"
+      }
+    },
+    "b6": {
+      "image": "b6.png",
+      "at": [
+        1370,
+        512
+      ],
+      "size": [
+        110,
+        914
+      ],
+      "shadow": {
+        "image": "b6-shadow.png",
+        "at": [
+          1262,
+          440
+        ]
+      },
+      "title": {
+        "rect": [
+          22,
+          304,
+          66,
+          315
+        ],
+        "run": "down",
+        "ink": "gilt"
+      }
+    },
+    "b7": {
+      "image": "b7.png",
+      "at": [
+        1485,
+        570
+      ],
+      "size": [
+        181,
+        856
+      ],
+      "shadow": {
+        "image": "b7-shadow.png",
+        "at": [
+          1377,
+          498
+        ]
+      },
+      "title": {
+        "rect": [
+          36,
+          253,
+          109,
+          428
+        ],
+        "run": "down",
+        "ink": "gilt"
+      }
+    },
+    "h1": {
+      "image": "h1.png",
+      "at": [
+        1668,
+        835
+      ],
+      "size": [
+        815,
+        163
+      ],
+      "shadow": {
+        "image": "h1-shadow.png",
+        "at": [
+          1560,
+          763
+        ]
+      },
+      "title": {
+        "rect": [
+          130,
+          30,
+          460,
+          105
+        ],
+        "run": "across",
+        "ink": "gilt"
+      }
+    },
+    "h2": {
+      "image": "h2.png",
+      "at": [
+        1664,
+        990
+      ],
+      "size": [
+        803,
+        205
+      ],
+      "shadow": {
+        "image": "h2-shadow.png",
+        "at": [
+          1556,
+          918
+        ]
+      },
+      "title": {
+        "rect": [
+          205,
+          35,
+          480,
+          140
+        ],
+        "run": "across",
+        "ink": "gilt"
+      }
+    },
+    "scroll": {
+      "image": "scroll.png",
+      "at": [
+        1529,
+        1167
+      ],
+      "size": [
+        994,
+        267
+      ],
+      "shadow": {
+        "image": "scroll-shadow.png",
+        "at": [
+          1421,
+          1095
+        ]
+      },
+      "title": {
+        "rect": [
+          215,
+          45,
+          420,
+          115
+        ],
+        "run": "across",
+        "ink": "bronze",
+        "face": "script"
+      }
+    }
+  },
+  "layers": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "h1",
+    "h2",
+    "scroll"
+  ],
+  "row": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7"
+  ],
+  "rowClip": [
+    250,
+    1700
+  ],
+  "rowGap": 4.4,
+  "moreY": 1488,
+  "accepts": {
+    "collections": [
+      "scroll",
+      "b1",
+      "b2",
+      "b3",
+      "b4",
+      "b5",
+      "b6",
+      "b7"
+    ],
+    "standalone": [
+      "b1",
+      "b2",
+      "b3",
+      "b4",
+      "b5",
+      "b6",
+      "b7",
+      "h1",
+      "h2"
+    ]
+  },
+  "order": {
+    "collections": [
+      "scroll",
+      "b2",
+      "b3",
+      "b1",
+      "b4"
+    ],
+    "standalone": [
+      "b5",
+      "b6",
+      "h1",
+      "b7",
+      "h2"
+    ]
+  },
+  "fallback": {
+    "collections": [
+      "b5",
+      "b6",
+      "b7"
+    ],
+    "standalone": [
+      "b1",
+      "b4",
+      "b2",
+      "b3"
+    ]
+  },
+  "title": {
+    "color": "#d9ac52",
+    "minSize": 22,
+    "maxSize": 60
+  },
+  "book": {
+    "closed": "book-closed.webp",
+    "open": "book-open.webp",
+    "inside": "book-inside.webp",
+    "hinge": 139,
+    "pages": [
+      [
+        168,
+        89,
+        655,
+        930
+      ],
+      [
+        913,
+        89,
+        655,
+        930
+      ]
+    ],
+    "height": 0.86,
+    "fontSize": 25
+  },
+  "paper": "../alchemy/card-a.png",
+  "sounds": {
+    "open": "box",
+    "close": "back",
+    "hover": "page",
+    "click": "click",
+    "turn": "page"
+  },
+  "effects": [
+    {
+      "type": "glow",
+      "layer": "front",
+      "x": 2633,
+      "y": 775,
+      "radius": 269,
+      "color": "#ffb35c",
+      "intensity": 0.32,
+      "flicker": 0.35
+    },
+    {
+      "type": "flame",
+      "layer": "front",
+      "x": 2633,
+      "y": 805,
+      "width": 29,
+      "height": 94,
+      "rate": 28,
+      "size": 41,
+      "colors": [
+        "#fff6d8",
+        "#ffc061",
+        "#ff7a1a"
+      ]
+    }
+  ]
+}

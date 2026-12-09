@@ -1,0 +1,6293 @@
+{
+  "database_version": 6,
+  "generated_at": "2026-12-08T01:05:50Z",
+  "groups": {
+    "alchemy": [
+      {
+        "name": "Elixirs and Potions",
+        "entries": [
+          "alchemy/aurum-potabile"
+        ]
+      },
+      {
+        "name": "Colors",
+        "entries": [
+          "alchemy/gold-ink"
+        ]
+      }
+    ],
+    "rituals": [
+      {
+        "name": "Hymns",
+        "entries": [
+          "rituals/hymn-to-hermes",
+          "rituals/hymn-to-chthonic-hermes"
+        ],
+        "variants": {
+          "rituals/hymn-to-hermes": [
+            "rituals/hymn-to-chthonic-hermes"
+          ]
+        }
+      }
+    ]
+  },
+  "collections": {
+    "texts": {
+      "collections": [
+        {
+          "id": "texts/orphic-gold-tablets",
+          "title": "Orphic Gold Tablets",
+          "summary": "Instructions for the dead, written on gold",
+          "traditions": [
+            {
+              "name": "Greek"
+            },
+            {
+              "name": "Orphic"
+            },
+            {
+              "name": "Bacchic Mysteries"
+            }
+          ],
+          "fields": [
+            {
+              "label": "Also called",
+              "items": [
+                {
+                  "name": "Bacchic gold tablets"
+                },
+                {
+                  "name": "Orphic gold leaves"
+                },
+                {
+                  "name": "lamellae aureae"
+                }
+              ]
+            },
+            {
+              "label": "Date",
+              "items": [
+                {
+                  "name": "late 5th century BCE to 2nd–3rd century CE"
+                }
+              ]
+            },
+            {
+              "label": "Language",
+              "items": [
+                {
+                  "name": "Ancient Greek"
+                },
+                {
+                  "name": "hexameter verse, with some prose formulas"
+                }
+              ]
+            },
+            {
+              "label": "Genre",
+              "items": [
+                {
+                  "name": "funerary text"
+                },
+                {
+                  "name": "ritual instructions"
+                }
+              ]
+            },
+            {
+              "label": "Found",
+              "items": [
+                {
+                  "name": "graves in southern Italy, Sicily, Thessaly, Crete, Macedonia, the Peloponnese and Rome"
+                }
+              ]
+            }
+          ],
+          "intro": [
+            "About forty small gold leaves, folded or rolled and buried with initiates, telling the soul which spring to avoid, which to drink from, and what to say to the guardians and the queen of the dead."
+          ],
+          "contents": [
+            {
+              "name": null,
+              "entries": [
+                {
+                  "id": "texts/orphic-gold-tablets/petelia",
+                  "note": "the first to be found, now in the British Museum"
+                }
+              ]
+            }
+          ],
+          "body": [
+            {
+              "heading": "Groups",
+              "level": 3,
+              "anchor": "groups",
+              "blocks": [
+                {
+                  "type": "table",
+                  "header": [
+                    "Group",
+                    "Content",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "A",
+                      "\"Pure I come from the pure, queen of those below\"",
+                      "Thurii, Rome"
+                    ],
+                    [
+                      "**B**",
+                      "**The two springs, the guardians, and the lake of Mnemosyne**",
+                      "Hipponion, Petelia, Pharsalos, Entella, Crete"
+                    ],
+                    [
+                      "C",
+                      "One long, obscure text",
+                      "Thurii"
+                    ],
+                    [
+                      "D",
+                      "Names Dionysos, Brimo and Demeter",
+                      "Pelinna, Pherai"
+                    ],
+                    [
+                      "E",
+                      "Greetings to Plouton and Persephone",
+                      "various"
+                    ],
+                    [
+                      "F",
+                      "Only a name, or the word *mystes*",
+                      "various"
+                    ]
+                  ]
+                },
+                {
+                  "type": "note",
+                  "text": "Edmonds 2011, after Zuntz 1971."
+                }
+              ]
+            },
+            {
+              "heading": "Lethe and Mnemosyne",
+              "level": 3,
+              "anchor": "lethe-and-mnemosyne",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "No tablet names Lethe. The pairing of a water of forgetting with a water of memory comes from beside them: Plato's Myth of Er, the oracle of Trophonius in Pausanias, and Virgil's underworld."
+                }
+              ]
+            },
+            {
+              "heading": "Related texts",
+              "level": 3,
+              "anchor": "related-texts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "rows": [
+                    [
+                      "**Hesiod, *Theogony***",
+                      "Mnemosyne as mother of the Muses; Lethe as child of Eris"
+                    ],
+                    [
+                      "**Plato, *Republic* 10**",
+                      "the Myth of Er and the Plain of Lethe"
+                    ],
+                    [
+                      "**Pausanias 9.39**",
+                      "the springs of Lethe and Mnemosyne at the oracle of Trophonius"
+                    ],
+                    [
+                      "**Virgil, *Aeneid* 6**",
+                      "souls drinking Lethe before rebirth"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Key sources",
+              "level": 3,
+              "anchor": "key-sources",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Graf & Johnston, *Ritual Texts for the Afterlife* (2013) · Bernabé, *Poetae Epici Graeci* II (2004–07) · Bernabé & Jiménez San Cristóbal, *Instructions for the Netherworld* (2008) · Edmonds, ed., *The \"Orphic\" Gold Tablets and Greek Religion* (2011) · Zuntz, *Persephone* (1971)"
+                }
+              ]
+            }
+          ],
+          "image": {
+            "src": "images/placeholder.png",
+            "alt": "The gold case and chain of the Petelia tablet",
+            "caption": "The Petelia tablet's gold case and chain. British Museum, London."
+          }
+        }
+      ],
+      "standalone": []
+    }
+  },
+  "readmes": {
+    "astrology": {
+      "id": "astrology",
+      "title": "Astrology",
+      "traditions": [
+        {
+          "name": "Western Tropical"
+        },
+        {
+          "name": "Placidus"
+        }
+      ],
+      "fields": [
+        {
+          "label": "See more",
+          "items": [
+            {
+              "name": "Signs"
+            },
+            {
+              "name": "Planets"
+            },
+            {
+              "name": "Houses"
+            },
+            {
+              "name": "Fixed Stars"
+            },
+            {
+              "name": "Observations"
+            }
+          ]
+        }
+      ],
+      "intro": [
+        "Astrology in this grimoire is Western tropical astrology with Placidus houses, read through my own natal chart. The signs, planets and houses each have their own section, and the tables below link each part of my chart to its notes."
+      ],
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "category": "astrology/charts"
+            },
+            {
+              "category": "astrology/fixed-stars"
+            },
+            {
+              "category": "astrology/houses"
+            },
+            {
+              "category": "astrology/observations"
+            },
+            {
+              "category": "astrology/planets"
+            },
+            {
+              "category": "astrology/signs"
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "My natal chart",
+          "level": 3,
+          "anchor": "my-natal-chart",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<img src=\"charts/images/natal-chart.svg\" width=\"570\" alt=\"My natal chart wheel: the twelve signs around the outside, the twelve Placidus houses numbered in Roman numerals, my planets and points placed by degree, and the aspects between them drawn as colored lines across the center\">\n\n<img src=\"charts/images/aspect-grid.svg\" width=\"570\" alt=\"My aspect grid: a triangular grid of every pair of bodies and angles in my chart, with the aspect glyph and orb in each square, and keys to the aspects and bodies\">"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "text": "Tropical zodiac, Placidus houses, true node, mean Black Moon Lilith. Positions from Cafe Astrology; non-standard minor bodies and dwarf planets computed with the Swiss Ephemeris."
+            }
+          ]
+        },
+        {
+          "heading": "My placements",
+          "level": 3,
+          "anchor": "my-placements",
+          "blocks": [
+            {
+              "type": "table",
+              "header": [
+                "",
+                "Position",
+                "House",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "Midheaven",
+                  "Capricorn 9°27′",
+                  "X",
+                  "[Capricorn Midheaven](grimoire:astrology/signs/capricorn#capricorn-midheaven)"
+                ],
+                [
+                  "Sun ☉︎",
+                  "Capricorn 10°23′",
+                  "X",
+                  "[Sun in Capricorn](grimoire:astrology/signs/capricorn#sun-in-capricorn)"
+                ],
+                [
+                  "Moon ☾︎",
+                  "Scorpio 13°19′",
+                  "VII",
+                  "[Moon in Scorpio](grimoire:astrology/signs/scorpio#moon-in-scorpio)"
+                ],
+                [
+                  "Mercury ☿︎",
+                  "Capricorn 1°54′",
+                  "IX",
+                  "[Mercury in Capricorn](grimoire:astrology/signs/capricorn#mercury-in-capricorn)"
+                ],
+                [
+                  "Juno ⚵︎",
+                  "Capricorn 8°00′",
+                  "IX",
+                  "[Juno in Capricorn](grimoire:astrology/signs/capricorn#juno-in-capricorn)"
+                ],
+                [
+                  "Pallas ⚴︎",
+                  "Leo 14°03′ ℞",
+                  "V",
+                  "[Pallas in Leo](grimoire:astrology/signs/leo#pallas-in-leo)"
+                ],
+                [
+                  "[Jupiter ♃︎](grimoire:astrology/planets/jupiter)",
+                  "Aries 25°16′",
+                  "I",
+                  ""
+                ],
+                [
+                  "North Node ☊︎",
+                  "Leo 3°54′",
+                  "V",
+                  "[North Node in Leo](grimoire:astrology/signs/leo#north-node-in-leo)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "My houses",
+          "level": 3,
+          "anchor": "my-houses",
+          "blocks": [
+            {
+              "type": "table",
+              "header": [
+                "House",
+                "Cusp",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "[X](grimoire:astrology/houses/tenth)",
+                  "Capricorn 9°27′",
+                  "[Saturn Ruling the 10th](grimoire:astrology/houses/tenth#saturn-ruling-the-10th)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Synastry",
+          "level": 3,
+          "anchor": "synastry",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "[Lover's Moon in Capricorn](grimoire:astrology/signs/capricorn#lovers-moon-in-capricorn)"
+            }
+          ]
+        }
+      ]
+    },
+    "astrology/fixed-stars": {
+      "id": "astrology/fixed-stars",
+      "title": "Fixed Stars",
+      "traditions": [
+        {
+          "name": "Western Tropical"
+        }
+      ],
+      "intro": [
+        "The fixed stars are the lights that keep their places against one another. Each shares the nature of one or more planets, and in a chart a star lying close to a planet or angle lends it that nature."
+      ],
+      "index": "grid",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "astrology/fixed-stars/regulus",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Regulus"
+              },
+              "text": [
+                "[Regulus](grimoire:astrology/fixed-stars/regulus)"
+              ]
+            },
+            {
+              "id": "astrology/fixed-stars/spica",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Spica"
+              },
+              "text": [
+                "[Spica](grimoire:astrology/fixed-stars/spica)"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "In this grimoire",
+          "level": 3,
+          "anchor": "in-this-grimoire",
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        }
+      ]
+    },
+    "astrology/houses": {
+      "id": "astrology/houses",
+      "title": "The Houses",
+      "traditions": [
+        {
+          "name": "Placidus"
+        }
+      ],
+      "intro": [
+        "The houses begin at the eastern horizon and run counterclockwise, below the Earth and back up through the sky. Each house rules an area of life, and the sign on its cusp colors how that area is lived."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "astrology/houses/tenth",
+              "text": [
+                "**[X](grimoire:astrology/houses/tenth)**\n[Tenth](grimoire:astrology/houses/tenth)"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "In this grimoire",
+          "level": 3,
+          "anchor": "in-this-grimoire",
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        },
+        {
+          "heading": "The horoscope diagram",
+          "level": 3,
+          "anchor": "the-horoscope-diagram",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<img src=\"../../images/placeholder.jpg\" width=\"480\" alt=\"William Parron's horoscope diagram: a green Earth in a blue ocean, with four wind faces at its corners, ringed by twelve painted triangles of scenes for the twelve houses, from a birth to a prison tower, inside a gilt border of flowers\">"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "text": "Horoscope diagram from William Parron's treatise, England, 1502–1503. British Library, Royal MS 12 B VI, f. 1."
+            }
+          ]
+        }
+      ]
+    },
+    "astrology/observations": {
+      "id": "astrology/observations",
+      "title": "Observations",
+      "intro": [
+        "Sky events I have watched for myself, one page for each kind of event, with every sighting dated on its page."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "astrology/observations/lunar-occultation-of-jupiter",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "The waning crescent Moon's bright edge with Jupiter a small point of light right at it"
+              },
+              "text": [
+                "**[Lunar Occultation of Jupiter](grimoire:astrology/observations/lunar-occultation-of-jupiter)**\nThe Moon passes in front of Jupiter and hides it from view"
+              ],
+              "notes": [
+                "October 6, 2026 · Steubenville, Ohio"
+              ]
+            },
+            {
+              "id": "astrology/observations/alignment-of-mars-jupiter-regulus",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Three points of light in a dark sky, nearly in a vertical line: Mars at the top, Jupiter in the middle, Regulus at the bottom"
+              },
+              "text": [
+                "**[Alignment of Mars, Jupiter and Regulus](grimoire:astrology/observations/alignment-of-mars-jupiter-regulus)**\nJupiter stands between Mars and Regulus, nearly in a line in Leo"
+              ],
+              "notes": [
+                "November 6, 2026 · Steubenville, Ohio"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "In this grimoire",
+          "level": 3,
+          "anchor": "in-this-grimoire",
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        }
+      ]
+    },
+    "astrology/planets": {
+      "id": "astrology/planets",
+      "title": "The Planets",
+      "traditions": [
+        {
+          "name": "Western Tropical"
+        }
+      ],
+      "intro": [
+        "The planets are the wandering lights of the sky, the Sun and Moon among them. In a chart each one is a force, colored by the sign it stands in and the house it falls in. This grimoire counts the minor planets, such as Vesta, as planets too."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "astrology/planets/jupiter",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Jupiter"
+              },
+              "text": [
+                "[Jupiter ♃︎](grimoire:astrology/planets/jupiter)"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "In this grimoire",
+          "level": 3,
+          "anchor": "in-this-grimoire",
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        },
+        {
+          "heading": "*De Sphaera*",
+          "level": 3,
+          "anchor": "de-sphaera",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<img src=\"../../images/placeholder.jpg\" width=\"360\" alt=\"Venus from De Sphaera, Milan, about 1470: a naked woman with long golden hair, crowned with flowers, holds up a rose and a mirror inside a sphere ringed with a red chain, between roundels of scales for Libra and a bull for Taurus; below, her children in a grove of slender trees, couples sitting and courting while a youth plays music in a tree\">"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "text": "*Venus*, *De Sphaera*, Milan, c. 1470, traditionally attributed to Cristoforo de Predis. Biblioteca Estense Universitaria, Modena, Lat. 209, fol. 9v."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "<img src=\"../../images/placeholder.jpg\" width=\"150\" alt=\"Sol from De Sphaera, Milan, about 1470\">\n\n<sub>Sol</sub>",
+                  "<img src=\"../../images/placeholder.jpg\" width=\"150\" alt=\"Luna from De Sphaera, Milan, about 1470\">\n\n<sub>Luna</sub>",
+                  "<img src=\"../../images/placeholder.jpg\" width=\"150\" alt=\"Mercury from De Sphaera, Milan, about 1470\">\n\n<sub>Mercury</sub>"
+                ],
+                [
+                  "<img src=\"../../images/placeholder.jpg\" width=\"150\" alt=\"Mars from De Sphaera, Milan, about 1470\">\n\n<sub>Mars</sub>",
+                  "<img src=\"../../images/placeholder.jpg\" width=\"150\" alt=\"Jupiter from De Sphaera, Milan, about 1470\">\n\n<sub>Jupiter</sub>",
+                  "<img src=\"../../images/placeholder.jpg\" width=\"150\" alt=\"Saturn from De Sphaera, Milan, about 1470\">\n\n<sub>Saturn</sub>"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "text": "*De Sphaera*, Milan, c. 1470, traditionally attributed to Cristoforo de Predis. Biblioteca Estense Universitaria, Modena, Lat. 209, fols. 5v–8v, 10v–11v."
+            }
+          ]
+        }
+      ]
+    },
+    "astrology/signs": {
+      "id": "astrology/signs",
+      "title": "Signs of the Zodiac",
+      "traditions": [
+        {
+          "name": "Western Tropical"
+        }
+      ],
+      "intro": [
+        "The zodiac starts at the spring equinox and is divided into twelve equal signs, counted from the equinox rather than from the stars. Each sign has an element, a modality and a ruling planet."
+      ],
+      "index": "grid",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "astrology/signs/leo",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Leo from a Milanese Book of Hours"
+              },
+              "text": [
+                "[Leo ♌︎](grimoire:astrology/signs/leo)"
+              ]
+            },
+            {
+              "id": "astrology/signs/scorpio",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Scorpio from a Milanese Book of Hours"
+              },
+              "text": [
+                "[Scorpio ♏︎](grimoire:astrology/signs/scorpio)"
+              ]
+            },
+            {
+              "id": "astrology/signs/capricorn",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Capricorn from a Milanese Book of Hours"
+              },
+              "text": [
+                "[Capricorn ♑︎](grimoire:astrology/signs/capricorn)"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "In this grimoire",
+          "level": 3,
+          "anchor": "in-this-grimoire",
+          "blocks": [
+            {
+              "type": "contents"
+            },
+            {
+              "type": "note",
+              "text": "Images from a Book of Hours, Italy, probably Milan, 1470–1480. The Morgan Library & Museum, MS G.14."
+            }
+          ]
+        }
+      ]
+    },
+    "divination": {
+      "id": "divination",
+      "title": "Divination",
+      "intro": [
+        "Systems for reading what is hidden and what is to come, each with its own set of pages."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "category": "divination/tarot",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Papus's wheel of the tarot: the four suits, the twelve months and signs, and the planets set around a circle"
+              },
+              "text": [
+                "**[Tarot](grimoire:divination/tarot)**\nGuidance drawn from the cards, read upright and reversed"
+              ],
+              "notes": [
+                "The tarot set against the zodiac and the four seasons, from Papus, *The Tarot of the Bohemians*, 1889."
+              ]
+            },
+            {
+              "category": "divination/numerology",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "A wheel of letters and numbers around a table of the days of the month, divided into life and death"
+              },
+              "text": [
+                "**[Numerology](grimoire:divination/numerology)**\nA person read through the numbers of their birth date and name"
+              ],
+              "notes": [
+                "A sphere of life and death, a wheel for divining by the numbers of a name. Engraving. Deutsche Fotothek, Dresden."
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "Systems",
+          "level": 3,
+          "anchor": "systems",
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        }
+      ]
+    },
+    "divination/numerology": {
+      "id": "divination/numerology",
+      "title": "Numerology",
+      "intro": [
+        "Numerology reads a person through the numbers hidden in their birth date and their name. Every number is reduced to a single digit or to one of three master numbers, and each of these has a character of its own. A reading is always a number in a position."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "divination/numerology/soul-urge",
+              "text": [
+                "**[Soul Urge](grimoire:divination/numerology/soul-urge)**",
+                "from the vowels of the birth name",
+                "what you want most"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "In this grimoire",
+          "level": 3,
+          "anchor": "in-this-grimoire",
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        },
+        {
+          "heading": "The numbers",
+          "level": 3,
+          "anchor": "the-numbers",
+          "blocks": [
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "**1**",
+                  "the leader · beginnings · independence"
+                ],
+                [
+                  "**2**",
+                  "the partner · balance · sensitivity"
+                ],
+                [
+                  "**3**",
+                  "the creator · expression · joy"
+                ],
+                [
+                  "**4**",
+                  "the builder · order · hard work"
+                ],
+                [
+                  "**5**",
+                  "the wanderer · freedom · change"
+                ],
+                [
+                  "**6**",
+                  "the nurturer · home · responsibility"
+                ],
+                [
+                  "**7**",
+                  "the seeker · study · solitude"
+                ],
+                [
+                  "**8**",
+                  "the achiever · power · money"
+                ],
+                [
+                  "**9**",
+                  "the humanitarian · endings · compassion"
+                ],
+                [
+                  "**11**",
+                  "the visionary · intuition · a heightened 2"
+                ],
+                [
+                  "**22**",
+                  "the master builder · great works · a heightened 4"
+                ],
+                [
+                  "**33**",
+                  "the master teacher · selfless service · a heightened 6"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Reducing a number",
+          "level": 3,
+          "anchor": "reducing-a-number",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Add the digits of the number together, and repeat until a single digit is left. For 1 January 1900, the year becomes 1 + 9 + 0 + 0 = 10, then 1 + 0 = 1. The date as a whole is then 1 + 1 + 1 = 3."
+            },
+            {
+              "type": "paragraph",
+              "text": "The master numbers 11, 22 and 33 are the exception. When one of them appears, even partway through a sum, it is kept as it is, and any adding that is left carries on with it."
+            }
+          ]
+        }
+      ]
+    },
+    "divination/tarot": {
+      "id": "divination/tarot",
+      "title": "Tarot",
+      "intro": [
+        "The Major Arcana are the twenty-two named cards of the tarot, running from the Fool to the World. Each card is read upright or reversed, and each one corresponds to a planet, a sign or an element."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "divination/tarot/magician",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "The Magician, Rider-Waite-Smith deck"
+              },
+              "text": [
+                "**I**\n[The Magician](grimoire:divination/tarot/magician)"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "In this grimoire",
+          "level": 3,
+          "anchor": "in-this-grimoire",
+          "blocks": [
+            {
+              "type": "contents"
+            },
+            {
+              "type": "note",
+              "text": "Images from the Rider-Waite-Smith deck, drawn by Pamela Colman Smith, 1909."
+            }
+          ]
+        }
+      ]
+    },
+    "entities": {
+      "id": "entities",
+      "title": "Entities",
+      "intro": [
+        "Gods, powers and legendary figures, grouped by tradition."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": "Greek",
+          "entries": [
+            {
+              "id": "entities/hermes",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Souls on the Banks of the Acheron by Adolf Hirémy-Hirschl, 1898, detail"
+              },
+              "text": [
+                "**[Hermes](grimoire:entities/hermes)**"
+              ]
+            },
+            {
+              "id": "entities/mnemosyne",
+              "image": {
+                "src": "images/placeholder.jpg",
+                "alt": "Mnemosyne by Dante Gabriel Rossetti, 1875–81"
+              },
+              "text": [
+                "**[Mnemosyne](grimoire:entities/mnemosyne)**"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Gnostic",
+          "entries": [
+            {
+              "id": "entities/yaldabaoth",
+              "image": {
+                "src": "images/placeholder.png",
+                "alt": "Engraving of an oval gem"
+              },
+              "text": [
+                "**[Yaldabaoth](grimoire:entities/yaldabaoth)**"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "Greek",
+          "level": 3,
+          "anchor": "greek",
+          "blocks": [
+            {
+              "type": "contents",
+              "group": "Greek"
+            }
+          ]
+        },
+        {
+          "heading": "Gnostic",
+          "level": 3,
+          "anchor": "gnostic",
+          "blocks": [
+            {
+              "type": "contents",
+              "group": "Gnostic"
+            }
+          ]
+        }
+      ]
+    },
+    "materials": {
+      "id": "materials",
+      "title": "Materials",
+      "intro": [
+        "Ingredients for offerings, rituals and recipes, grouped by type."
+      ],
+      "index": "grid",
+      "contents": [
+        {
+          "name": "Metals",
+          "entries": [
+            {
+              "id": "materials/gold",
+              "image": {
+                "src": "images/placeholder.png",
+                "alt": "Gold"
+              },
+              "text": [
+                "**[Gold](grimoire:materials/gold)**"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Resins",
+          "entries": [
+            {
+              "id": "materials/frankincense",
+              "image": {
+                "src": "images/placeholder.png",
+                "alt": "Frankincense"
+              },
+              "text": [
+                "**[Frankincense](grimoire:materials/frankincense)**"
+              ]
+            },
+            {
+              "id": "materials/storax",
+              "image": {
+                "src": "images/placeholder.png",
+                "alt": "Storax"
+              },
+              "text": [
+                "**[Storax](grimoire:materials/storax)**"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "heading": "Metals",
+          "level": 3,
+          "anchor": "metals",
+          "blocks": [
+            {
+              "type": "contents",
+              "group": "Metals"
+            }
+          ]
+        },
+        {
+          "heading": "Resins",
+          "level": 3,
+          "anchor": "resins",
+          "blocks": [
+            {
+              "type": "contents",
+              "group": "Resins"
+            }
+          ]
+        }
+      ]
+    },
+    "spells": {
+      "id": "spells",
+      "title": "Spells",
+      "intro": [
+        "Workings that ask the powers for a result, with what each is for and who it calls on."
+      ],
+      "index": "rows",
+      "columns": [
+        "Spell",
+        "Purpose",
+        "Called on"
+      ],
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "spells/dream-request-hermes",
+              "text": [
+                "**[Dream Request to Hermes](grimoire:spells/dream-request-hermes)**",
+                "To receive an answer to a question in a dream",
+                "Hermes"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "level": 3,
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        }
+      ]
+    },
+    "symbols": {
+      "id": "symbols",
+      "title": "Symbols",
+      "intro": [
+        "Objects, animals and signs carried by or linked to the figures in this grimoire."
+      ],
+      "index": "rows",
+      "contents": [
+        {
+          "name": null,
+          "entries": [
+            {
+              "id": "symbols/heralds-staff",
+              "image": {
+                "src": "images/placeholder.png",
+                "alt": "Herald's staff"
+              },
+              "text": [
+                "**[Herald's Staff](grimoire:symbols/heralds-staff)**"
+              ]
+            },
+            {
+              "id": "symbols/white-cypress",
+              "image": {
+                "src": "images/placeholder.png",
+                "alt": "White cypress"
+              },
+              "text": [
+                "**[White Cypress](grimoire:symbols/white-cypress)**"
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        {
+          "level": 3,
+          "blocks": [
+            {
+              "type": "contents"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "alchemy": {
+    "aurum-potabile": {
+      "id": "alchemy/aurum-potabile",
+      "path": "alchemy/pages/aurum-potabile.md",
+      "title": "Aurum Potabile",
+      "image": {
+        "src": "images/placeholder.jpg",
+        "alt": "Aurum Potabile: a round flask on a tripod over a fire, a red substance inside under a shining sun with a face, beside a furnace",
+        "caption": "Alchemical emblem. Universitätsbibliothek Kassel, 4° Ms. chem. 81."
+      },
+      "sections": [
+        "Correspondences",
+        "Materials",
+        "Equipment",
+        "Method",
+        "Operations",
+        "Key sources",
+        "Notes"
+      ],
+      "body": [
+        {
+          "heading": "Equipment",
+          "level": 3,
+          "anchor": "equipment",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "A kitchen blowtorch or gas burner",
+                "Metal tongs",
+                "A glass or ceramic bowl"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Method",
+          "level": 3,
+          "anchor": "method",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Pour the white wine into the bowl.",
+                "Hold the gold in the tongs and heat it in the flame until it glows.",
+                "Drop it into the wine, then fish it out with the tongs.",
+                "Repeat fifty times or more; the more often, the better. The wine draws out the virtue of the gold.",
+                "Mix the gilded wine with the quintessence of wine, and use it.",
+                "The gold comes out almost as heavy as it went in, so it can be kept and used again."
+              ]
+            }
+          ]
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Hermetic"
+        }
+      ],
+      "also_called": [
+        {
+          "name": "drinkable gold"
+        },
+        {
+          "name": "gilded wine"
+        }
+      ],
+      "made_from": [
+        {
+          "name": "Gold",
+          "ref": "materials/gold"
+        },
+        {
+          "name": "Wine"
+        },
+        {
+          "name": "Quintessence of Wine"
+        }
+      ],
+      "type": "elixir",
+      "uses": [
+        {
+          "name": "making whole"
+        },
+        {
+          "name": "gladdening"
+        },
+        {
+          "name": "restoring youth"
+        }
+      ],
+      "correspondences": {
+        "astrology": [
+          {
+            "name": "Sun"
+          }
+        ],
+        "attributed_to": [
+          {
+            "name": "Hermes",
+            "ref": "entities/hermes"
+          }
+        ]
+      },
+      "materials": [
+        {
+          "name": "Gold",
+          "ref": "materials/gold",
+          "description": "a small piece of pure (24k) gold"
+        },
+        {
+          "name": "Wine",
+          "description": "white wine, the best you can find"
+        },
+        {
+          "name": "Quintessence of Wine",
+          "description": "to mix in at the end"
+        }
+      ],
+      "operations": [
+        {
+          "name": "Annealing",
+          "description": "heating the gold until it glows"
+        },
+        {
+          "name": "Quenching",
+          "description": "plunging it into the liquid, fifty times or more"
+        },
+        {
+          "name": "Fixing",
+          "description": "binding the sun's virtue into the quintessence, \"the sun fixed in our heaven\""
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*The Book of Quinte Essence*, ed. F. J. Furnivall (EETS OS 16, 1866, rev. 1889), pp. 3 and 6–7, from British Library MS Sloane 73 (c. 1460–70), an English version of John of Rupescissa, *De consideratione quintae essentiae* (c. 1351)"
+        }
+      ]
+    },
+    "gold-ink": {
+      "id": "alchemy/gold-ink",
+      "path": "alchemy/pages/gold-ink.md",
+      "title": "Gold Ink",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "Gold Ink: two sides of a leaf of the Blue Qur'an, Kufic letters of gold on indigo-dyed parchment",
+        "caption": "Folio from the *Blue Qur'an*, possibly Qairawan, Tunisia, 9th–10th century. Gold and silver on indigo-dyed parchment. Metropolitan Museum of Art, New York, 2004.88."
+      },
+      "sections": [
+        "Materials",
+        "Equipment",
+        "Method",
+        "Operations",
+        "Key sources",
+        "Notes"
+      ],
+      "body": [
+        {
+          "heading": "Equipment",
+          "level": 3,
+          "anchor": "equipment",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "A small glass or porcelain mortar and pestle",
+                "A small dish or a shell to dry the ink in",
+                "A fine brush or a dip pen",
+                "An agate burnisher, or a smooth tooth"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Method",
+          "level": 3,
+          "anchor": "method",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Dissolve the gum in a little warm water.",
+                "Put a drop of the gum water in the mortar and lay a leaf of gold on it. Grind until the leaf breaks apart, then add the next.",
+                "Keep grinding until the gold and gum become a smooth, even paste, adding a drop more gum water if it dries out.",
+                "Spread the paste in the dish or shell and let it dry hard.",
+                "To write, wet the dry ink with a brush and use it like ordinary black ink.",
+                "When the letters are dry, polish them with the burnisher or tooth until they shine."
+              ]
+            }
+          ]
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Egyptian"
+        }
+      ],
+      "also_called": [
+        {
+          "name": "letters of gold"
+        },
+        {
+          "name": "chrysography"
+        }
+      ],
+      "made_from": [
+        {
+          "name": "Gold",
+          "ref": "materials/gold"
+        },
+        {
+          "name": "Acacia Gum"
+        }
+      ],
+      "type": "ink",
+      "uses": [
+        {
+          "name": "writing"
+        },
+        {
+          "name": "illuminating"
+        }
+      ],
+      "materials": [
+        {
+          "name": "Gold",
+          "ref": "materials/gold",
+          "description": "a few leaves of genuine gold leaf, 22 to 24 karat"
+        },
+        {
+          "name": "Acacia Gum",
+          "description": "powdered, dissolved in warm water to a thin syrup"
+        },
+        {
+          "name": "Water",
+          "description": "distilled water"
+        }
+      ],
+      "operations": [
+        {
+          "name": "Grinding",
+          "description": "breaking the gold leaf into powder in the gum"
+        },
+        {
+          "name": "Drying",
+          "description": "setting the ink into a cake"
+        },
+        {
+          "name": "Burnishing",
+          "description": "polishing the letters with a tooth"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*Leiden Papyrus X* (Egypt, c. AD 300), recipes 53 and 78, with the polishing from recipes 58 and 70, trans. E. R. Caley (1926)"
+        }
+      ]
+    }
+  },
+  "astrology": {
+    "charts": {
+      "natal-chart": {
+        "chart_version": 1,
+        "type": "natal",
+        "name": "Alex",
+        "birth": {
+          "date": "2000-01-01",
+          "time": "12:00",
+          "utc_offset": "+00:00",
+          "timezone": "Europe/London",
+          "place": "London, England, United Kingdom",
+          "latitude": 51.5074,
+          "longitude": -0.1278
+        },
+        "system": {
+          "zodiac": "tropical",
+          "house_system": "placidus",
+          "node": "true",
+          "lilith": "mean (Black Moon)"
+        },
+        "sources": {
+          "cafe-astrology": "Cafe Astrology natal chart report (astro.cafeastrology.com): planets, Lilith, North Node, angles and house cusps, exactly as printed.",
+          "swiss-ephemeris": "Computed 2026 with the Swiss Ephemeris (pyswisseph) for the same birth data; its planets and cusps match the report within 1–2 arcminutes."
+        },
+        "bodies": [
+          {
+            "id": "sun",
+            "name": "Sun",
+            "longitude": 280.3833,
+            "sign": "Capricorn",
+            "degree": 10,
+            "minute": 23,
+            "retrograde": false,
+            "house": 10,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "moon",
+            "name": "Moon",
+            "longitude": 223.3167,
+            "sign": "Scorpio",
+            "degree": 13,
+            "minute": 19,
+            "retrograde": false,
+            "house": 7,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "mercury",
+            "name": "Mercury",
+            "longitude": 271.9,
+            "sign": "Capricorn",
+            "degree": 1,
+            "minute": 54,
+            "retrograde": false,
+            "house": 9,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "venus",
+            "name": "Venus",
+            "longitude": 241.5833,
+            "sign": "Sagittarius",
+            "degree": 1,
+            "minute": 35,
+            "retrograde": false,
+            "house": 8,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "mars",
+            "name": "Mars",
+            "longitude": 327.9833,
+            "sign": "Aquarius",
+            "degree": 27,
+            "minute": 59,
+            "retrograde": false,
+            "house": 12,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "vesta",
+            "name": "Vesta",
+            "longitude": 245.9667,
+            "sign": "Sagittarius",
+            "degree": 5,
+            "minute": 58,
+            "retrograde": false,
+            "house": 8,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "id": "juno",
+            "name": "Juno",
+            "longitude": 278.0,
+            "sign": "Capricorn",
+            "degree": 8,
+            "minute": 0,
+            "retrograde": false,
+            "house": 9,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "id": "ceres",
+            "name": "Ceres",
+            "longitude": 184.45,
+            "sign": "Libra",
+            "degree": 4,
+            "minute": 27,
+            "retrograde": false,
+            "house": 6,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "id": "pallas",
+            "name": "Pallas",
+            "longitude": 134.05,
+            "sign": "Leo",
+            "degree": 14,
+            "minute": 3,
+            "retrograde": true,
+            "house": 5,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "id": "jupiter",
+            "name": "Jupiter",
+            "longitude": 25.2667,
+            "sign": "Aries",
+            "degree": 25,
+            "minute": 16,
+            "retrograde": false,
+            "house": 1,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "saturn",
+            "name": "Saturn",
+            "longitude": 40.4,
+            "sign": "Taurus",
+            "degree": 10,
+            "minute": 24,
+            "retrograde": true,
+            "house": 1,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "chiron",
+            "name": "Chiron",
+            "longitude": 251.6167,
+            "sign": "Sagittarius",
+            "degree": 11,
+            "minute": 37,
+            "retrograde": false,
+            "house": 8,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "id": "uranus",
+            "name": "Uranus",
+            "longitude": 314.8167,
+            "sign": "Aquarius",
+            "degree": 14,
+            "minute": 49,
+            "retrograde": false,
+            "house": 11,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "neptune",
+            "name": "Neptune",
+            "longitude": 303.2167,
+            "sign": "Aquarius",
+            "degree": 3,
+            "minute": 13,
+            "retrograde": false,
+            "house": 11,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "pluto",
+            "name": "Pluto",
+            "longitude": 251.4833,
+            "sign": "Sagittarius",
+            "degree": 11,
+            "minute": 29,
+            "retrograde": true,
+            "house": 8,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "eris",
+            "name": "Eris",
+            "longitude": 18.5833,
+            "sign": "Aries",
+            "degree": 18,
+            "minute": 35,
+            "retrograde": true,
+            "house": 12,
+            "source": "swiss-ephemeris",
+            "approximate": true,
+            "note": "Computed from Keplerian orbital elements (no Eris ephemeris file available); good to about 0.1°."
+          },
+          {
+            "id": "lilith",
+            "name": "Lilith",
+            "also_called": [
+              "Black Moon Lilith"
+            ],
+            "longitude": 263.35,
+            "sign": "Sagittarius",
+            "degree": 23,
+            "minute": 21,
+            "retrograde": false,
+            "house": 9,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "north-node",
+            "name": "North Node",
+            "longitude": 123.9,
+            "sign": "Leo",
+            "degree": 3,
+            "minute": 54,
+            "retrograde": false,
+            "house": 5,
+            "source": "cafe-astrology"
+          }
+        ],
+        "angles": [
+          {
+            "id": "ascendant",
+            "name": "Ascendant",
+            "also_called": [
+              "Rising"
+            ],
+            "longitude": 23.9333,
+            "sign": "Aries",
+            "degree": 23,
+            "minute": 56,
+            "source": "cafe-astrology"
+          },
+          {
+            "id": "midheaven",
+            "name": "Midheaven",
+            "longitude": 279.45,
+            "sign": "Capricorn",
+            "degree": 9,
+            "minute": 27,
+            "source": "cafe-astrology"
+          }
+        ],
+        "houses": [
+          {
+            "house": 1,
+            "sign": "Aries",
+            "degree": 23,
+            "minute": 56,
+            "longitude": 23.9333
+          },
+          {
+            "house": 2,
+            "sign": "Gemini",
+            "degree": 0,
+            "minute": 57,
+            "longitude": 60.95
+          },
+          {
+            "house": 3,
+            "sign": "Gemini",
+            "degree": 21,
+            "minute": 52,
+            "longitude": 81.8667
+          },
+          {
+            "house": 4,
+            "sign": "Cancer",
+            "degree": 9,
+            "minute": 27,
+            "longitude": 99.45
+          },
+          {
+            "house": 5,
+            "sign": "Cancer",
+            "degree": 28,
+            "minute": 52,
+            "longitude": 118.8667
+          },
+          {
+            "house": 6,
+            "sign": "Leo",
+            "degree": 27,
+            "minute": 26,
+            "longitude": 147.4333
+          },
+          {
+            "house": 7,
+            "sign": "Libra",
+            "degree": 23,
+            "minute": 56,
+            "longitude": 203.9333
+          },
+          {
+            "house": 8,
+            "sign": "Sagittarius",
+            "degree": 0,
+            "minute": 57,
+            "longitude": 240.95
+          },
+          {
+            "house": 9,
+            "sign": "Sagittarius",
+            "degree": 21,
+            "minute": 52,
+            "longitude": 261.8667
+          },
+          {
+            "house": 10,
+            "sign": "Capricorn",
+            "degree": 9,
+            "minute": 27,
+            "longitude": 279.45
+          },
+          {
+            "house": 11,
+            "sign": "Capricorn",
+            "degree": 28,
+            "minute": 52,
+            "longitude": 298.8667
+          },
+          {
+            "house": 12,
+            "sign": "Aquarius",
+            "degree": 27,
+            "minute": 26,
+            "longitude": 327.4333
+          }
+        ],
+        "intercepted_signs": [
+          "Taurus",
+          "Virgo",
+          "Scorpio",
+          "Pisces"
+        ],
+        "aspect_notes": "Aspects between report bodies (planets, Lilith, North Node, Ascendant, Midheaven) are copied from the report with its orbs. Aspects involving Chiron, Ceres, Pallas, Juno, Vesta or Eris are computed: conjunction, opposition, trine and square within 5°, sextile within 3°.",
+        "aspects": [
+          {
+            "a": "sun",
+            "b": "moon",
+            "aspect": "sextile",
+            "orb": 2.95,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "sun",
+            "b": "mercury",
+            "aspect": "conjunction",
+            "orb": 8.47,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "sun",
+            "b": "saturn",
+            "aspect": "trine",
+            "orb": 0.02,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "sun",
+            "b": "midheaven",
+            "aspect": "conjunction",
+            "orb": 0.92,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "sun",
+            "b": "juno",
+            "aspect": "conjunction",
+            "orb": 2.38,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "moon",
+            "b": "saturn",
+            "aspect": "opposition",
+            "orb": 2.93,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "moon",
+            "b": "uranus",
+            "aspect": "square",
+            "orb": 1.5,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "moon",
+            "b": "midheaven",
+            "aspect": "sextile",
+            "orb": 3.87,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "moon",
+            "b": "pallas",
+            "aspect": "square",
+            "orb": 0.73,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "mercury",
+            "b": "mars",
+            "aspect": "sextile",
+            "orb": 3.93,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "mercury",
+            "b": "jupiter",
+            "aspect": "trine",
+            "orb": 6.63,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "mercury",
+            "b": "lilith",
+            "aspect": "conjunction",
+            "orb": 8.55,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "mercury",
+            "b": "ascendant",
+            "aspect": "trine",
+            "orb": 7.97,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "mercury",
+            "b": "midheaven",
+            "aspect": "conjunction",
+            "orb": 7.55,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "mercury",
+            "b": "ceres",
+            "aspect": "square",
+            "orb": 2.55,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "venus",
+            "b": "mars",
+            "aspect": "square",
+            "orb": 3.6,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "venus",
+            "b": "neptune",
+            "aspect": "sextile",
+            "orb": 1.65,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "venus",
+            "b": "pluto",
+            "aspect": "conjunction",
+            "orb": 9.92,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "venus",
+            "b": "north-node",
+            "aspect": "trine",
+            "orb": 2.32,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "venus",
+            "b": "ceres",
+            "aspect": "sextile",
+            "orb": 2.87,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "venus",
+            "b": "vesta",
+            "aspect": "conjunction",
+            "orb": 4.38,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "mars",
+            "b": "jupiter",
+            "aspect": "sextile",
+            "orb": 2.72,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "mars",
+            "b": "lilith",
+            "aspect": "sextile",
+            "orb": 4.62,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "mars",
+            "b": "ascendant",
+            "aspect": "sextile",
+            "orb": 4.03,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "juno",
+            "b": "midheaven",
+            "aspect": "conjunction",
+            "orb": 1.45,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "ceres",
+            "b": "juno",
+            "aspect": "square",
+            "orb": 3.55,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "ceres",
+            "b": "vesta",
+            "aspect": "sextile",
+            "orb": 1.52,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "ceres",
+            "b": "midheaven",
+            "aspect": "square",
+            "orb": 5.0,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "pallas",
+            "b": "eris",
+            "aspect": "trine",
+            "orb": 4.53,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "jupiter",
+            "b": "lilith",
+            "aspect": "trine",
+            "orb": 1.92,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "jupiter",
+            "b": "ascendant",
+            "aspect": "conjunction",
+            "orb": 1.32,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "saturn",
+            "b": "uranus",
+            "aspect": "square",
+            "orb": 4.43,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "saturn",
+            "b": "midheaven",
+            "aspect": "trine",
+            "orb": 0.93,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "saturn",
+            "b": "pallas",
+            "aspect": "square",
+            "orb": 3.65,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "saturn",
+            "b": "juno",
+            "aspect": "trine",
+            "orb": 2.4,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "chiron",
+            "b": "pallas",
+            "aspect": "trine",
+            "orb": 2.43,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "uranus",
+            "b": "pluto",
+            "aspect": "sextile",
+            "orb": 3.33,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "uranus",
+            "b": "pallas",
+            "aspect": "opposition",
+            "orb": 0.77,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "neptune",
+            "b": "north-node",
+            "aspect": "opposition",
+            "orb": 0.68,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "neptune",
+            "b": "ceres",
+            "aspect": "trine",
+            "orb": 1.23,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "neptune",
+            "b": "vesta",
+            "aspect": "sextile",
+            "orb": 2.75,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "pluto",
+            "b": "north-node",
+            "aspect": "trine",
+            "orb": 7.58,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "pluto",
+            "b": "chiron",
+            "aspect": "conjunction",
+            "orb": 0.13,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "pluto",
+            "b": "pallas",
+            "aspect": "trine",
+            "orb": 2.57,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "lilith",
+            "b": "ascendant",
+            "aspect": "trine",
+            "orb": 0.58,
+            "source": "cafe-astrology"
+          },
+          {
+            "a": "lilith",
+            "b": "eris",
+            "aspect": "trine",
+            "orb": 4.77,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "north-node",
+            "b": "ceres",
+            "aspect": "sextile",
+            "orb": 0.55,
+            "source": "swiss-ephemeris"
+          },
+          {
+            "a": "north-node",
+            "b": "vesta",
+            "aspect": "trine",
+            "orb": 2.07,
+            "source": "swiss-ephemeris"
+          }
+        ]
+      }
+    },
+    "fixed-stars": {
+      "regulus": {
+        "id": "astrology/fixed-stars/regulus",
+        "path": "astrology/fixed-stars/pages/regulus.md",
+        "title": "Regulus",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "A bright blue-white star with a soft glow, low in a dark field of small stars, with the faint grainy smudge of the Leo I dwarf galaxy above it",
+          "caption": "*Regulus and the Leo I dwarf galaxy*, Giuseppe Donatiello."
+        },
+        "sections": [
+          "Correspondences",
+          "Lore",
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Lore",
+            "level": 3,
+            "anchor": "lore",
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**One of the fifteen.** Medieval Hermetic star magic set apart fifteen fixed stars, later called the Behenian stars, each with its own stone, plants and image for engraving talismans. Regulus was the seventh, and its image was a lion or a cat, or an honorable person sitting in a chair."
+                ]
+              }
+            ]
+          }
+        ],
+        "subtitle": {
+          "original": "Βασιλίσκος",
+          "meanings": [
+            "the little king"
+          ]
+        },
+        "summary": "The bright star on the Lion's heart, lying almost on the path of the Sun",
+        "also_called": [
+          {
+            "name": "Cor Leonis",
+            "qualifier": "Latin"
+          },
+          {
+            "name": "Qalb al-Asad",
+            "qualifier": "Arabic"
+          }
+        ],
+        "constellation": "Leo, on the Lion's heart",
+        "position": "Virgo 0°",
+        "brightness": "magnitude 1.4, blue-white",
+        "nature": "Of Mars and Jupiter",
+        "keywords": [
+          "honor",
+          "success",
+          "ambition",
+          "power",
+          "high ideals",
+          "fall from glory"
+        ],
+        "correspondences": {
+          "stones": [
+            {
+              "name": "Garnet"
+            }
+          ],
+          "plants": [
+            {
+              "name": "Celandine"
+            },
+            {
+              "name": "Mugwort"
+            },
+            {
+              "name": "Mastic"
+            }
+          ]
+        },
+        "key_sources": [
+          {
+            "text": "Ptolemy, *Almagest* 7, *Tetrabiblos* 1.9"
+          },
+          {
+            "text": "Hermes, *On the Fifteen Stars*"
+          },
+          {
+            "text": "Agrippa, *Three Books of Occult Philosophy* 1.32, 2.47"
+          },
+          {
+            "text": "Robson, *The Fixed Stars and Constellations in Astrology*"
+          }
+        ]
+      },
+      "spica": {
+        "id": "astrology/fixed-stars/spica",
+        "path": "astrology/fixed-stars/pages/spica.md",
+        "title": "Spica",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "A brilliant blue-white star with a soft glow and thin diffraction spikes, in a dense field of small white and orange stars",
+          "caption": "*Spica*, Greg Parker."
+        },
+        "sections": [
+          "Correspondences",
+          "Lore",
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Lore",
+            "level": 3,
+            "anchor": "lore",
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**One of the fifteen.** Medieval Hermetic star magic set apart fifteen fixed stars, later called the Behenian stars, each with its own stone, plants and image for engraving talismans. Spica was the tenth, and its image was a bird, or a man laden with merchandise."
+                ]
+              }
+            ]
+          }
+        ],
+        "subtitle": {
+          "original": "Στάχυς",
+          "meanings": [
+            "the ear of grain"
+          ]
+        },
+        "summary": "The bright star in the Virgin's left hand, the ear of grain she carries",
+        "also_called": [
+          {
+            "name": "Arista",
+            "qualifier": "Latin"
+          },
+          {
+            "name": "Simak al-Azal",
+            "qualifier": "Arabic"
+          }
+        ],
+        "constellation": "Virgo, the ear of grain in the Virgin's left hand",
+        "position": "Libra 24°",
+        "brightness": "magnitude 1.0, blue-white",
+        "nature": "Of Venus and Mars",
+        "keywords": [
+          "success",
+          "renown",
+          "riches",
+          "sweet disposition",
+          "love of art and science",
+          "unscrupulousness"
+        ],
+        "correspondences": {
+          "stones": [
+            {
+              "name": "Emerald"
+            }
+          ],
+          "plants": [
+            {
+              "name": "Sage"
+            },
+            {
+              "name": "Trefoil"
+            },
+            {
+              "name": "Periwinkle"
+            },
+            {
+              "name": "Mugwort"
+            },
+            {
+              "name": "Mandrake"
+            }
+          ]
+        },
+        "key_sources": [
+          {
+            "text": "Ptolemy, *Almagest* 7, *Tetrabiblos* 1.9"
+          },
+          {
+            "text": "Hermes, *On the Fifteen Stars*"
+          },
+          {
+            "text": "Agrippa, *Three Books of Occult Philosophy* 1.32, 2.47"
+          },
+          {
+            "text": "Robson, *The Fixed Stars and Constellations in Astrology*"
+          }
+        ]
+      }
+    },
+    "houses": {
+      "tenth": {
+        "id": "astrology/houses/tenth",
+        "path": "astrology/houses/pages/tenth.md",
+        "title": "The Tenth House",
+        "image": {
+          "src": "images/placeholder.png",
+          "alt": "The tenth house from William Parron's horoscope diagram: a king in red enthroned under a canopy, holding an orb, flanked by two crowned figures and courtiers",
+          "caption": "*The tenth house*, from William Parron's horoscope diagram, England, 1502–1503. British Library, Royal MS 12 B VI, f. 1."
+        },
+        "sections": [
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Notes",
+            "level": 3,
+            "anchor": "notes",
+            "personal": true,
+            "subsections": [
+              {
+                "heading": "Saturn Ruling the 10th",
+                "level": 4,
+                "anchor": "saturn-ruling-the-10th",
+                "placement": {
+                  "body": "Saturn",
+                  "rules": 10
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "When the ruler of the 10th stands in the 1st, career and reputation are tied to the person themselves: the work is built on character, bearing and personal effort, and public standing rests on who they are more than on connections. Ambition is self-driven and easy to see. The risk is taking every setback at work as a personal failure; the gift is a reputation that is entirely one's own."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "My 10th house begins at the Midheaven, 9°27' Capricorn, and runs to 28°52' Capricorn, so Saturn rules it, and my Saturn is retrograde in Taurus in the 1st. The Sun sits in the 10th itself, close to the Midheaven, so my identity and my work are bound together. Saturn's exact trine to the Sun and close trine to the Midheaven make that bond easy to build on, though its square to Uranus can make me resist change at work."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "My Sun is in the 10th house. See [Capricorn Midheaven](grimoire:astrology/signs/capricorn#capricorn-midheaven) and [Sun in Capricorn](grimoire:astrology/signs/capricorn#sun-in-capricorn)."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "number": 10,
+        "subtitle": {
+          "original": "Μεσουράνημα",
+          "meanings": [
+            "the Midheaven"
+          ]
+        },
+        "summary": "The tenth of the twelve, at the top of the sky, where the planets culminate",
+        "also_called": [
+          {
+            "name": "Regnum, \"the kingdom\""
+          },
+          {
+            "name": "Medium Coeli, \"the middle of the sky\"",
+            "qualifier": "Latin"
+          }
+        ],
+        "angularity": "Angular",
+        "natural_sign": {
+          "name": "Capricorn",
+          "ref": "astrology/signs/capricorn"
+        },
+        "keywords": [
+          "career",
+          "reputation",
+          "honor",
+          "authority",
+          "public life",
+          "achievement",
+          "vocation"
+        ],
+        "key_sources": [
+          {
+            "text": "Paulus Alexandrinus, *Introduction* 24"
+          },
+          {
+            "text": "Firmicus Maternus, *Mathesis* 2.19"
+          },
+          {
+            "text": "Lilly, *Christian Astrology* 1"
+          }
+        ]
+      }
+    },
+    "observations": {
+      "alignment-of-mars-jupiter-regulus": {
+        "id": "astrology/observations/alignment-of-mars-jupiter-regulus",
+        "path": "astrology/observations/pages/alignment-of-mars-jupiter-regulus.md",
+        "title": "Alignment of Mars, Jupiter and Regulus",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "Three points of light in a dark sky, nearly in a vertical line: a small orange Mars at the top, bright Jupiter in the middle, and a small bluish-white Regulus at the bottom",
+          "caption": "Mars, Jupiter and Regulus, top to bottom, Steubenville, Ohio, November 6, 2026. My photo."
+        },
+        "sections": [
+          "Viewings",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Notes",
+            "level": 3,
+            "anchor": "notes",
+            "personal": true,
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**November 6, 2026.** Jupiter, Mars and Regulus stood in a line in the eastern sky before dawn, a month after the [Jupiter occultation](grimoire:astrology/observations/lunar-occultation-of-jupiter).\n\nPtolemy gave Regulus the nature of these same two planets: \"the bright star upon the heart, called Regulus,\" acts \"the same as Mars and Jupiter.\"<sup>1</sup>"
+                ]
+              },
+              {
+                "type": "note",
+                "marker": "1",
+                "text": "Ptolemy, *Tetrabiblos* 1.9, trans. F. E. Robbins (Loeb, 1940)."
+              }
+            ]
+          }
+        ],
+        "summary": "Jupiter stands between Mars and Regulus, nearly in a line in Leo",
+        "bodies": [
+          {
+            "name": "Mars"
+          },
+          {
+            "name": "Jupiter",
+            "ref": "astrology/planets/jupiter"
+          },
+          {
+            "name": "Regulus",
+            "ref": "astrology/fixed-stars/regulus"
+          }
+        ],
+        "viewings": [
+          {
+            "date": "2026-11-06",
+            "time": "3:26 AM EST",
+            "in_the_sky": "Mars Leo 21°, Jupiter Leo 25°, Regulus Virgo 0°",
+            "seen_from": "Steubenville, Ohio"
+          }
+        ]
+      },
+      "lunar-occultation-of-jupiter": {
+        "id": "astrology/observations/lunar-occultation-of-jupiter",
+        "path": "astrology/observations/pages/lunar-occultation-of-jupiter.md",
+        "title": "Lunar Occultation of Jupiter",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "A close view of the waning crescent Moon, its bright edge curving along the bottom, with Jupiter a small bluish point of light right at that edge",
+          "caption": "Jupiter at the Moon's bright edge, just before it went behind, Steubenville, Ohio, October 6, 2026. My photo."
+        },
+        "sections": [
+          "Viewings",
+          "Gallery",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Notes",
+            "level": 3,
+            "anchor": "notes",
+            "personal": true,
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**October 6, 2026.** Jupiter sat just beside the waning crescent before dawn, then slipped behind the Moon's bright edge and came back out past the dark side about an hour later.\n\nA report to the Assyrian king reads a planet inside the Moon as an omen for the year ahead: *\"If Jupiter stands inside the moon: in this year the king will die.\"*<sup>1</sup>"
+                ]
+              },
+              {
+                "type": "note",
+                "marker": "1",
+                "text": "[SAA 8 100](https://oracc.museum.upenn.edu/saao/saa08/P336496), in Hermann Hunger, *Astrological Reports to Assyrian Kings* (1992)."
+              }
+            ]
+          }
+        ],
+        "summary": "The Moon passes in front of Jupiter and hides it from view",
+        "bodies": [
+          {
+            "name": "Luna"
+          },
+          {
+            "name": "Jupiter",
+            "ref": "astrology/planets/jupiter"
+          }
+        ],
+        "viewings": [
+          {
+            "date": "2026-10-06",
+            "time": "4:21 to 5:21 AM EDT",
+            "in_the_sky": "Leo 20°, waning crescent Moon",
+            "seen_from": "Steubenville, Ohio"
+          }
+        ],
+        "gallery": [
+          {
+            "src": "images/placeholder.jpg",
+            "alt": "The waning crescent Moon with Jupiter a small point of light below its bright lower edge",
+            "caption": "Before: Jupiter nearing the Moon's bright edge"
+          },
+          {
+            "src": "images/placeholder.jpg",
+            "alt": "The waning crescent Moon with Jupiter a small point of light above its dark side",
+            "caption": "After: Jupiter out past the dark side"
+          }
+        ]
+      }
+    },
+    "planets": {
+      "jupiter": {
+        "id": "astrology/planets/jupiter",
+        "path": "astrology/planets/pages/jupiter.md",
+        "title": "Jupiter",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "Jupiter photographed by the Hubble Space Telescope in January 2024: a cream and white globe banded in orange and brown, with the Great Red Spot low on the right, against black space",
+          "caption": "*Jupiter*, Hubble Space Telescope, January 2024. NASA/STScI."
+        },
+        "sections": [
+          "Correspondences",
+          "Lore",
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Lore",
+            "level": 3,
+            "anchor": "lore",
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Hidden in Crete.** Kronos swallowed each of his children as they were born, so Rhea hid the infant Zeus in a cave on Crete and gave Kronos a stone wrapped in swaddling clothes instead. Zeus grew up in secret and overthrew his father.",
+                  "**The Great Conjunctions.** Jupiter and Saturn meet in the sky about every twenty years, and their meetings move slowly through the elements over some two and a half centuries. Persian and Arab astrologers, Abu Ma'shar above all, read the rise and fall of kingdoms and religions in them.",
+                  "**Marduk and Tiamat.** The Babylonians identified Jupiter with Marduk, patron god of Babylon. In the *Enūma Eliš*, Marduk defeats the primordial sea-goddess Tiamat and fashions the ordered world from her body, and the gods proclaim him king and praise him with fifty names. One of them is Neberu, the star that holds the crossing-place of heaven, which was the Babylonians' own name for the planet Jupiter."
+                ]
+              }
+            ]
+          }
+        ],
+        "glyph": "♃",
+        "subtitle": {
+          "original": "Φαέθων",
+          "meanings": [
+            "the Blazing One"
+          ]
+        },
+        "summary": "The sixth of the wandering stars, the bright and kingly light between Mars and Saturn",
+        "also_called": [
+          {
+            "name": "the star of Zeus",
+            "qualifier": "Greek"
+          },
+          {
+            "name": "Marduk",
+            "qualifier": "Babylonian"
+          },
+          {
+            "name": "Ohrmazd",
+            "qualifier": "Persian"
+          }
+        ],
+        "cycle": "about 12 years around the zodiac, about a year in each sign, retrograde for about 4 months of every year",
+        "nature": "Warm and moist, the greater benefic",
+        "sect": "Diurnal",
+        "joy": {
+          "name": "11th house"
+        },
+        "rules": [
+          {
+            "name": "Sagittarius"
+          },
+          {
+            "name": "Pisces"
+          }
+        ],
+        "exaltation": [
+          {
+            "name": "Cancer"
+          }
+        ],
+        "detriment": [
+          {
+            "name": "Gemini"
+          },
+          {
+            "name": "Virgo"
+          }
+        ],
+        "fall": [
+          {
+            "name": "Capricorn",
+            "ref": "astrology/signs/capricorn"
+          }
+        ],
+        "keywords": [
+          "growth",
+          "faith",
+          "generosity",
+          "wisdom",
+          "fortune",
+          "law",
+          "abundance"
+        ],
+        "correspondences": {
+          "day": [
+            {
+              "name": "Thursday"
+            }
+          ],
+          "metal": [
+            {
+              "name": "Tin"
+            }
+          ],
+          "number": [
+            {
+              "name": "4",
+              "note": "the magic square of four"
+            }
+          ],
+          "color": [
+            {
+              "name": "Blue"
+            },
+            {
+              "name": "Purple"
+            }
+          ],
+          "stones": [
+            {
+              "name": "Hyacinth"
+            },
+            {
+              "name": "Sapphire"
+            },
+            {
+              "name": "Beryl"
+            },
+            {
+              "name": "Green jasper"
+            }
+          ],
+          "plants": [
+            {
+              "name": "Oak"
+            },
+            {
+              "name": "Basil"
+            },
+            {
+              "name": "Mint"
+            },
+            {
+              "name": "Violet"
+            },
+            {
+              "name": "Olive"
+            }
+          ],
+          "animals": [
+            {
+              "name": "Eagle"
+            },
+            {
+              "name": "Stag"
+            },
+            {
+              "name": "Elephant"
+            },
+            {
+              "name": "Sheep"
+            },
+            {
+              "name": "Stork"
+            }
+          ],
+          "body": [
+            {
+              "name": "Lungs"
+            },
+            {
+              "name": "Arteries"
+            }
+          ],
+          "symbols": [
+            {
+              "name": "Thunderbolt"
+            },
+            {
+              "name": "Scepter"
+            }
+          ],
+          "tarot": [
+            {
+              "name": "Wheel of Fortune"
+            }
+          ]
+        },
+        "key_sources": [
+          {
+            "text": "*Enūma Eliš* 4–5, 7"
+          },
+          {
+            "text": "Hesiod, *Theogony* 453–500"
+          },
+          {
+            "text": "Cicero, *On the Nature of the Gods* 2.52"
+          },
+          {
+            "text": "Ptolemy, *Tetrabiblos* 1.4–1.7, 1.17–1.19, 3.12"
+          },
+          {
+            "text": "Vettius Valens, *Anthology* 1.1"
+          },
+          {
+            "text": "Abu Ma'shar, *On the Great Conjunctions*"
+          },
+          {
+            "text": "Agrippa, *Three Books of Occult Philosophy* 1.26, 2.22"
+          },
+          {
+            "text": "Golden Dawn, *Book T*"
+          }
+        ]
+      }
+    },
+    "signs": {
+      "capricorn": {
+        "id": "astrology/signs/capricorn",
+        "path": "astrology/signs/pages/capricorn.md",
+        "title": "Capricorn",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "Capricorn from a Milanese Book of Hours, 1470–1480: a brown sea-goat with long curved horns, its body ending in a coiled fish's tail, leaps forward, dotted with gold stars, on a blue roundel flecked with gold, set in a gilt frame of red and green quarters with golden clouds in the corners",
+          "caption": "*Capricorn*, Book of Hours, Italy, probably Milan, 1470–1480. The Morgan Library & Museum, MS G.14, fol. 18r."
+        },
+        "sections": [
+          "Correspondences",
+          "Decans",
+          "Stars",
+          "Lore",
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Lore",
+            "level": 3,
+            "anchor": "lore",
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**Pan in the Nile.** When the monster Typhon attacked the gods, they fled into Egypt and hid in the shapes of animals. Pan leapt into the Nile and changed as he went, so that he became a goat above the water and a fish below it. Zeus admired the trick and set the Sea-Goat among the stars.",
+                  "**The Gate of the Gods.** Capricorn is the gate through which souls rise again out of birth and return to the heavens, just as Cancer is the gate through which they come down."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Notes",
+            "level": 3,
+            "anchor": "notes",
+            "personal": true,
+            "subsections": [
+              {
+                "heading": "Capricorn Midheaven",
+                "level": 4,
+                "anchor": "capricorn-midheaven",
+                "placement": {
+                  "body": "Midheaven",
+                  "sign": "Capricorn"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "The Midheaven is the degree of the zodiac crossing the meridian, the top of the sky, at birth, the highest and most visible point in the chart. It speaks to vocation, reputation and public life: what a person works toward, how they are seen, and the mark they want to leave. Traditional astrology made the tenth sign from the Ascendant the house of action and honor, the work of one's hands and one's standing among others, and read the Midheaven degree as a separate point of action and rank that need not fall in that sign; in quadrant house systems such as Placidus, the Midheaven becomes the cusp of the 10th house itself. Modern astrology reads the Midheaven as calling and aspiration, a direction that tends to grow clearer with age."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "A Capricorn Midheaven wants a vocation that builds something lasting. It is drawn to work with clear structure and real stakes, where authority is earned step by step and responsibility comes with the role, and its reputation rests on reliability and results more than charm. It is often a late bloomer whose standing grows with each decade. The tensions are measuring worth only by title or status, taking on more duty than is healthy, a fear of failure that keeps it from taking risks, and a public face so composed that no one sees the effort behind it."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "The Midheaven is at 9°27' Capricorn, in the first decan, and my Sun sits less than a degree away in the 10th house, so who I am and what I work toward are hard to pull apart. Juno joins them within about a degree and a half, tying commitment and partnership to my public life. The ruler, Saturn, is retrograde in Taurus in the 1st and trines the Midheaven within a degree, so the climb runs on steady effort and patience rather than leaps, and the way I carry myself is part of how I am seen at work."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "heading": "Sun in Capricorn",
+                "level": 4,
+                "anchor": "sun-in-capricorn",
+                "placement": {
+                  "body": "Sun",
+                  "sign": "Capricorn"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "The Sun is the core of the self: vitality, will, the sense of purpose, and the part of a person that wants to shine and be recognized. Traditional astrology read it as the life force and a sign of honor and standing; modern astrology sees it as the conscious identity someone grows into over a lifetime."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "In Capricorn, the Sun climbs. Identity is built over time through effort, responsibility and what one manages to make last, and the self often feels most real when it is useful and respected. Capricorn is a cardinal earth sign ruled by Saturn, so this Sun is ambitious, patient and self-contained, with a dry wit and a seriousness that can show up early in life and lighten with age. At its best it is dependable, strategic and quietly authoritative, someone others lean on in hard seasons. In shadow it measures itself only by achievement: rest feels unearned, feelings are managed rather than felt, control stands in for trust, and the climb becomes a reason never to arrive."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "My Sun is at 10°23' Capricorn, in the second decan, in the 10th house and less than a degree from the Midheaven, so my sense of self is lived out in public, through work and responsibility. Its trine to Saturn in Taurus in the 1st is exact to the minute, and Saturn rules this Sun, so the two agree on patience, discipline and building slowly. Juno sits beside the Sun within a few degrees, Mercury follows it into Capricorn, and a sextile to the Moon in Scorpio gives the ambition a deep, loyal feeling underneath."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "heading": "Mercury in Capricorn",
+                "level": 4,
+                "anchor": "mercury-in-capricorn",
+                "placement": {
+                  "body": "Mercury",
+                  "sign": "Capricorn"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "Mercury governs the mind in motion: perception, speech, learning, reasoning, writing, skill of hand and the exchange of information. To the ancients he was the messenger and interpreter, changeable and taking on the color of whatever he touched, and the patron of craft, commerce and calculation; modern astrology reads him as a person's style of thinking and communicating."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "In Capricorn, the mind is practical, methodical and serious. Thinking is organized around goals: what works, what lasts, what can be built step by step. Ideas are tested against reality before they are trusted, and speech tends to be careful and to the point, often with a dry, deadpan humor. The strengths are concentration, sound judgment, planning and a gift for structure and management. The shadow is rigidity, a pessimism that dismisses ideas too soon, a habit of worry, and a coolness in conversation that can come across as criticism."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "Mercury is at 1°54' Capricorn, at the very start of the sign, in the 9th house of study, travel and belief, so my thinking turns toward big questions but approaches them practically. A sextile to Mars in Aquarius in the 12th lends the mind quick, independent energy that often works out of sight, and a wide trine to Jupiter in Aries in the 1st adds confidence and a readiness to speak up. A square to Ceres in Libra in the 6th can let daily routines and other people's needs pull my attention away from the plans in my head."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "heading": "Juno in Capricorn",
+                "level": 4,
+                "anchor": "juno-in-capricorn",
+                "placement": {
+                  "body": "Juno",
+                  "sign": "Capricorn"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "Juno was the third asteroid discovered, and like the other major asteroids she belongs to modern astrology alone, taken up in the 1970s. She is named for the queen of the gods, the wife of Jupiter and the goddess of marriage, and she governs committed partnership: what a person needs from a long-term bond, the promises they make and expect, loyalty and fairness between partners, and the jealousy, betrayal and struggles over power that commitment can bring. Where Venus shows what attracts, Juno shows what makes a bond worth keeping."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "In Capricorn, Juno keeps a vow that is meant to last. Commitment is taken seriously and built over time: what matters in a partner is reliability, shared ambition, mutual respect and someone who keeps their word, and the partnership is a structure two people build together. Love can grow stronger with age, and a partner may be older, established or ambitious. The strengths are loyalty, patience through hard seasons, and a partnership that is a true foundation. The shadow is treating love as a duty or a contract, choosing a partner for status or security, coldness when feelings are hard to show, and staying out of obligation long after the warmth has gone."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "Juno is at 8°00' Capricorn, in the 9th house but right on the cusp of the 10th and within a degree and a half of the Midheaven, so partnership and public life run together for me: I look for a partner who shares my ambitions and shows commitment in what they do. Juno sits close to my Sun, and its trine to Saturn in Taurus in the 1st asks for a bond built slowly and meant to last. A square to Ceres in Libra in the 6th can turn care into duty when daily life gets heavy."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "heading": "Lover's Moon in Capricorn",
+                "level": 4,
+                "anchor": "lovers-moon-in-capricorn",
+                "placement": {
+                  "body": "Moon",
+                  "sign": "Capricorn",
+                  "person": "lover"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "In synastry, a partner's Moon shows what they need in order to feel safe: how they take in feeling, how they show it, and what home means to them. The house it lands in shows where in one's own life they look for comfort and belonging, and contacts between the two Moons, or between their Moon and one's own planets, show how easily two people's emotional weather can share a sky."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "A Capricorn Moon feels most at home when life is steady and everyone pulls their weight. A partner with this Moon shows care by doing: keeping promises, solving problems, turning up on time and planning for a shared future, often more than by saying what they feel. They need respect and reliability to feel safe, and their feelings run deeper and warmer than their composure suggests, opening slowly once trust is earned. In shadow, they can keep emotions under lock and key, treat their own needs as weakness, and retreat into work or duty when closeness gets hard."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "Their Moon is at 12°40' Capricorn, in my 10th house, about two degrees from my Sun and three from my Midheaven, so they find their sense of home in the part of my life given to work and reputation, and their steadiness backs my ambitions directly. It sextiles my Moon in Scorpio within a degree, an easy tie between two private, loyal temperaments, and it trines my Saturn in Taurus in the 1st, so the bond feels dependable from both sides. We share an earthy caution about feelings, which keeps things calm but can leave things unsaid."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glyph": "♑",
+        "subtitle": {
+          "original": "Αἰγόκερως",
+          "meanings": [
+            "the Goat-horned"
+          ]
+        },
+        "summary": "The tenth sign, where the Sun turns back at midwinter",
+        "sun_dates": "about December 22 to January 19, opening at the winter solstice",
+        "modality": "Cardinal",
+        "polarity": "Feminine, nocturnal",
+        "ruler": [
+          {
+            "name": "Saturn"
+          }
+        ],
+        "exaltation": [
+          {
+            "name": "Mars"
+          }
+        ],
+        "detriment": [
+          {
+            "name": "Moon"
+          }
+        ],
+        "fall": [
+          {
+            "name": "Jupiter",
+            "ref": "astrology/planets/jupiter"
+          }
+        ],
+        "keywords": [
+          "ambition",
+          "discipline",
+          "responsibility",
+          "patience",
+          "structure",
+          "authority",
+          "endurance"
+        ],
+        "correspondences": {
+          "element": [
+            {
+              "name": "Earth"
+            }
+          ],
+          "color": [
+            {
+              "name": "Black"
+            },
+            {
+              "name": "Brown"
+            }
+          ],
+          "animals": [
+            {
+              "name": "Goat"
+            }
+          ],
+          "stones": [
+            {
+              "name": "Garnet"
+            },
+            {
+              "name": "Onyx"
+            }
+          ],
+          "body": [
+            {
+              "name": "Knees"
+            },
+            {
+              "name": "Bones"
+            },
+            {
+              "name": "Skin"
+            }
+          ],
+          "tarot": [
+            {
+              "name": "The Devil"
+            }
+          ]
+        },
+        "decans": [
+          {
+            "position": "First",
+            "start_degree": 0,
+            "end_degree": 10,
+            "ruler": {
+              "name": "Jupiter",
+              "ref": "astrology/planets/jupiter"
+            },
+            "modern_ruler": {
+              "name": "Saturn"
+            },
+            "tarot": {
+              "name": "Two of Pentacles"
+            }
+          },
+          {
+            "position": "Second",
+            "start_degree": 10,
+            "end_degree": 20,
+            "ruler": {
+              "name": "Mars"
+            },
+            "modern_ruler": {
+              "name": "Venus"
+            },
+            "tarot": {
+              "name": "Three of Pentacles"
+            }
+          },
+          {
+            "position": "Third",
+            "start_degree": 20,
+            "end_degree": 30,
+            "ruler": {
+              "name": "Sun"
+            },
+            "modern_ruler": {
+              "name": "Mercury"
+            },
+            "tarot": {
+              "name": "Four of Pentacles"
+            }
+          }
+        ],
+        "stars": [
+          {
+            "name": "Deneb Algedi",
+            "meaning": "the tail of the goat"
+          },
+          {
+            "name": "Algedi",
+            "meaning": "the goat",
+            "description": "on the horns"
+          },
+          {
+            "name": "Nashira",
+            "meaning": "the bringer of good news"
+          }
+        ],
+        "key_sources": [
+          {
+            "text": "Aratus, *Phaenomena*"
+          },
+          {
+            "text": "Eratosthenes, *Catasterisms* 27"
+          },
+          {
+            "text": "Manilius, *Astronomica* 2"
+          },
+          {
+            "text": "Ptolemy, *Tetrabiblos* 1.11–1.19"
+          },
+          {
+            "text": "Vettius Valens, *Anthology* 1.2"
+          },
+          {
+            "text": "Hyginus, *Astronomica* 2.28"
+          },
+          {
+            "text": "Porphyry, *On the Cave of the Nymphs* 22–24"
+          },
+          {
+            "text": "Macrobius, *Commentary on the Dream of Scipio* 1.12"
+          },
+          {
+            "text": "Golden Dawn, *Book T*"
+          }
+        ]
+      },
+      "leo": {
+        "id": "astrology/signs/leo",
+        "path": "astrology/signs/pages/leo.md",
+        "title": "Leo",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "Leo from a Milanese Book of Hours, 1470–1480: a golden maned lion bounds left across a blue roundel flecked with gold, its body dotted with the stars of the constellation and a star at the tip of its tail, set in a gilt frame of red and green quarters with golden clouds in the corners",
+          "caption": "*Leo*, Book of Hours, Italy, probably Milan, 1470–1480. The Morgan Library & Museum, MS G.14, fol. 10v."
+        },
+        "sections": [
+          "Correspondences",
+          "Decans",
+          "Stars",
+          "Lore",
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Lore",
+            "level": 3,
+            "anchor": "lore",
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**The Nemean Lion.** Hera raised a lion that ravaged the hills of Nemea, and no weapon could pierce its hide. Heracles strangled it with his bare hands as the first of his labors and wore its skin ever after, and the Lion was set among the stars.",
+                  "**The Lion and the Nile.** The Nile began its flood when the Sun entered the Lion, so the Egyptians honored the lion and carved gaping lions' mouths on the doors of their temples."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Notes",
+            "level": 3,
+            "anchor": "notes",
+            "personal": true,
+            "subsections": [
+              {
+                "heading": "Pallas in Leo",
+                "level": 4,
+                "anchor": "pallas-in-leo",
+                "placement": {
+                  "body": "Pallas",
+                  "sign": "Leo"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "Pallas, found in 1802, was the second asteroid ever discovered, and modern astrology took her up alongside Ceres, Juno and Vesta. She is named for Pallas Athena, goddess of wisdom, strategy and crafts, born fully armed from the head of Zeus, and she governs intelligence that works through pattern: strategy, problem-solving, seeing the whole shape of a situation, creative and practical skill, and the defense of a just cause. Where Mercury shows how a person thinks and speaks, Pallas shows how they plan, solve and fight for what they see."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "In Leo, Pallas thinks in performance and design. Intelligence works through creative vision: seeing how a whole should look and feel, staging ideas so they move people, and solving problems with flair and confidence. It defends its causes with warmth and courage, and often leads by inspiring others to follow a plan. The strengths are creative strategy, generosity with ideas and a gift for presentation. The shadow is needing credit for every solution, a pride that won't revise a plan once it has been announced, and favoring the impressive answer over the right one."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "Pallas is at 14°03' Leo, retrograde, in the 5th house of creativity and play, so my problem-solving works best when it can be inventive, even playful, and I tend to rethink a plan privately before I show it. It opposes Uranus in Aquarius in the 11th within a degree, setting my own creative vision against the group's ideas of progress, and it squares my Moon and Saturn, so strategy can feel at odds with both feeling and caution. Trines to Chiron and Pluto in Sagittarius in the 8th give it a knack for seeing what lies under a problem."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "heading": "North Node in Leo",
+                "level": 4,
+                "anchor": "north-node-in-leo",
+                "placement": {
+                  "body": "North Node",
+                  "sign": "Leo"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "The Moon's nodes are the two points where the Moon's path crosses the Sun's, the places where eclipses happen. Ancient astrology called them the head and tail of the dragon and counted the North Node, the head, as a point of increase. Modern astrology reads the pair as a line of growth: the South Node as the familiar ground a person falls back on, and the North Node as the direction that asks for effort and brings fulfillment."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "With the North Node in Leo, the South Node lies in Aquarius, and the path runs from the crowd toward the heart. The familiar ground is the group, the cause, detached thinking and staying one of many; the growth lies in creative self-expression, letting oneself be seen, taking the lead, and risking the vulnerability of wanting things openly. The trap is hiding behind ideals or other people's approval, or overcorrecting into a need for attention; the gift, once the path is walked, is a warm, generous presence that lifts the group it came from."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "The North Node is at 3°54' Leo in the 5th house, with the South Node at 3°54' Aquarius in the 11th, so my path runs from friends and causes toward creativity, play and the courage to stand out on my own. It opposes Neptune in Aquarius within a degree, which can blur the way forward with ideals that belong to the crowd. A trine to Venus in Sagittarius in the 8th and a close sextile to Ceres in Libra make warmth and care the easier route, and a trine to Vesta adds devotion to whatever I choose to make."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glyph": "♌",
+        "subtitle": {
+          "original": "Λέων",
+          "meanings": [
+            "the Lion"
+          ]
+        },
+        "summary": "The fifth sign, the Sun's own house at the height of summer",
+        "sun_dates": "about July 23 to August 22",
+        "modality": "Fixed",
+        "polarity": "Masculine, diurnal",
+        "ruler": [
+          {
+            "name": "Sun"
+          }
+        ],
+        "detriment": [
+          {
+            "name": "Saturn"
+          }
+        ],
+        "keywords": [
+          "pride",
+          "creativity",
+          "generosity",
+          "play",
+          "courage",
+          "leadership",
+          "loyalty"
+        ],
+        "correspondences": {
+          "element": [
+            {
+              "name": "Fire"
+            }
+          ],
+          "color": [
+            {
+              "name": "Gold"
+            },
+            {
+              "name": "Orange"
+            }
+          ],
+          "animals": [
+            {
+              "name": "Lion"
+            }
+          ],
+          "stones": [
+            {
+              "name": "Ruby"
+            },
+            {
+              "name": "Carnelian"
+            }
+          ],
+          "body": [
+            {
+              "name": "Heart"
+            },
+            {
+              "name": "Back"
+            },
+            {
+              "name": "Spine"
+            }
+          ],
+          "tarot": [
+            {
+              "name": "Strength"
+            }
+          ]
+        },
+        "decans": [
+          {
+            "position": "First",
+            "start_degree": 0,
+            "end_degree": 10,
+            "ruler": {
+              "name": "Saturn"
+            },
+            "modern_ruler": {
+              "name": "Sun"
+            },
+            "tarot": {
+              "name": "Five of Wands"
+            }
+          },
+          {
+            "position": "Second",
+            "start_degree": 10,
+            "end_degree": 20,
+            "ruler": {
+              "name": "Jupiter",
+              "ref": "astrology/planets/jupiter"
+            },
+            "modern_ruler": {
+              "name": "Jupiter",
+              "ref": "astrology/planets/jupiter"
+            },
+            "tarot": {
+              "name": "Six of Wands"
+            }
+          },
+          {
+            "position": "Third",
+            "start_degree": 20,
+            "end_degree": 30,
+            "ruler": {
+              "name": "Mars"
+            },
+            "modern_ruler": {
+              "name": "Mars"
+            },
+            "tarot": {
+              "name": "Seven of Wands"
+            }
+          }
+        ],
+        "stars": [
+          {
+            "name": "Regulus",
+            "meaning": "the little king",
+            "description": "the Lion's heart"
+          },
+          {
+            "name": "Denebola",
+            "meaning": "the Lion's tail"
+          },
+          {
+            "name": "Zosma",
+            "meaning": "the girdle",
+            "description": "on the Lion's back"
+          }
+        ],
+        "key_sources": [
+          {
+            "text": "Hesiod, *Theogony* 326–332"
+          },
+          {
+            "text": "Aratus, *Phaenomena*"
+          },
+          {
+            "text": "Eratosthenes, *Catasterisms* 12"
+          },
+          {
+            "text": "Manilius, *Astronomica* 2"
+          },
+          {
+            "text": "Plutarch, *On Isis and Osiris* 38"
+          },
+          {
+            "text": "Ptolemy, *Tetrabiblos* 1.11–1.19"
+          },
+          {
+            "text": "Vettius Valens, *Anthology* 1.2"
+          },
+          {
+            "text": "Hyginus, *Astronomica* 2.24"
+          },
+          {
+            "text": "Apollodorus, *Library* 2.5.1"
+          },
+          {
+            "text": "Golden Dawn, *Book T*"
+          }
+        ]
+      },
+      "scorpio": {
+        "id": "astrology/signs/scorpio",
+        "path": "astrology/signs/pages/scorpio.md",
+        "title": "Scorpio",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "Scorpio from a Milanese Book of Hours, 1470–1480: a large black scorpion with raised claws and a curled tail, dotted with gold stars, on a blue roundel flecked with gold, set in a gilt frame of red and green quarters with golden clouds in the corners",
+          "caption": "*Scorpio*, Book of Hours, Italy, probably Milan, 1470–1480. The Morgan Library & Museum, MS G.14, fol. 15r."
+        },
+        "sections": [
+          "Correspondences",
+          "Decans",
+          "Stars",
+          "Lore",
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "Lore",
+            "level": 3,
+            "anchor": "lore",
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": false,
+                "items": [
+                  "**The Death of Orion.** The hunter Orion boasted that he would kill every beast on earth, so the Earth sent up a scorpion that stung him to death. Both were set in the sky on opposite sides, so that Orion still sinks below the horizon as the Scorpion rises.",
+                  "**Phaethon's Fall.** When Phaethon drove his father's chariot of the Sun across the sky, the sight of the Scorpion with its sting raised terrified him. He dropped the reins, and the horses ran wild until Zeus struck him down."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Notes",
+            "level": 3,
+            "anchor": "notes",
+            "personal": true,
+            "subsections": [
+              {
+                "heading": "Moon in Scorpio",
+                "level": 4,
+                "anchor": "moon-in-scorpio",
+                "placement": {
+                  "body": "Moon",
+                  "sign": "Scorpio"
+                },
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "The Moon governs the instinctive life: feelings and moods, the body's rhythms, habits, memory, and what a person needs in order to feel safe and nourished. Traditional astrology gave it the body, health, the mother and the ebb and flow of daily fortune; modern astrology reads it as emotional needs and the automatic responses that run beneath conscious choice."
+                  },
+                  {
+                    "type": "paragraph",
+                    "text": "In Scorpio, the Moon feels everything at depth and shows little of it. Emotional life is intense, private and all-or-nothing: it bonds slowly and completely, remembers every slight and every kindness, and needs absolute trust before it lets anyone see what lies underneath. It reads moods and motives with uncanny accuracy and can sit with grief, crisis and the parts of life others avoid. Traditional astrology counted the Moon in fall here, uneasy in a sign of hidden things. In shadow it guards itself with secrecy and control, tests the people it loves, holds on to old hurts, and swings between merging completely and shutting a door for good."
+                  },
+                  {
+                    "type": "collapsible",
+                    "label": "In my chart",
+                    "chart": true,
+                    "blocks": [
+                      {
+                        "type": "quote",
+                        "blocks": [
+                          {
+                            "type": "paragraph",
+                            "text": "My Moon is at 13°19' Scorpio, in the second decan, in the 7th house of partnership, so my deepest needs come alive in one-to-one bonds, and I look for a closeness that can hold real intensity. It opposes Saturn in Taurus in the 1st, which puts a wall of self-control between what I feel and what I show, and it squares Uranus in Aquarius in the 11th, so I can crave closeness and freedom at once. A tight square to Pallas in Leo mixes feeling with strategy, while the sextiles to my Sun and Midheaven help me turn that depth into steady purpose."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glyph": "♏",
+        "subtitle": {
+          "original": "Σκορπίος",
+          "meanings": [
+            "the Scorpion"
+          ]
+        },
+        "summary": "The eighth sign, deep autumn, as the year dies back",
+        "sun_dates": "about October 23 to November 21",
+        "modality": "Fixed",
+        "polarity": "Feminine, nocturnal",
+        "ruler": [
+          {
+            "name": "Mars"
+          }
+        ],
+        "modern_ruler": [
+          {
+            "name": "Pluto"
+          }
+        ],
+        "detriment": [
+          {
+            "name": "Venus"
+          }
+        ],
+        "fall": [
+          {
+            "name": "Moon"
+          }
+        ],
+        "keywords": [
+          "intensity",
+          "depth",
+          "desire",
+          "secrecy",
+          "transformation",
+          "loyalty",
+          "power"
+        ],
+        "correspondences": {
+          "element": [
+            {
+              "name": "Water"
+            }
+          ],
+          "color": [
+            {
+              "name": "Crimson"
+            },
+            {
+              "name": "Black"
+            }
+          ],
+          "animals": [
+            {
+              "name": "Scorpion"
+            }
+          ],
+          "stones": [
+            {
+              "name": "Topaz"
+            },
+            {
+              "name": "Obsidian"
+            }
+          ],
+          "body": [
+            {
+              "name": "Groin"
+            },
+            {
+              "name": "Genitals"
+            }
+          ],
+          "tarot": [
+            {
+              "name": "Death"
+            }
+          ]
+        },
+        "decans": [
+          {
+            "position": "First",
+            "start_degree": 0,
+            "end_degree": 10,
+            "ruler": {
+              "name": "Mars"
+            },
+            "modern_ruler": {
+              "name": "Pluto"
+            },
+            "tarot": {
+              "name": "Five of Cups"
+            }
+          },
+          {
+            "position": "Second",
+            "start_degree": 10,
+            "end_degree": 20,
+            "ruler": {
+              "name": "Sun"
+            },
+            "modern_ruler": {
+              "name": "Neptune"
+            },
+            "tarot": {
+              "name": "Six of Cups"
+            }
+          },
+          {
+            "position": "Third",
+            "start_degree": 20,
+            "end_degree": 30,
+            "ruler": {
+              "name": "Venus"
+            },
+            "modern_ruler": {
+              "name": "Moon"
+            },
+            "tarot": {
+              "name": "Seven of Cups"
+            }
+          }
+        ],
+        "stars": [
+          {
+            "name": "Antares",
+            "meaning": "rival of Mars",
+            "description": "the Scorpion's heart"
+          },
+          {
+            "name": "Shaula",
+            "meaning": "the raised tail",
+            "description": "at the sting"
+          },
+          {
+            "name": "Acrab",
+            "meaning": "the scorpion",
+            "description": "on the head"
+          }
+        ],
+        "key_sources": [
+          {
+            "text": "Aratus, *Phaenomena* 634–646"
+          },
+          {
+            "text": "Eratosthenes, *Catasterisms* 7"
+          },
+          {
+            "text": "Ovid, *Metamorphoses* 2.195–200"
+          },
+          {
+            "text": "Manilius, *Astronomica* 2"
+          },
+          {
+            "text": "Ptolemy, *Tetrabiblos* 1.11–1.19"
+          },
+          {
+            "text": "Vettius Valens, *Anthology* 1.2"
+          },
+          {
+            "text": "Hyginus, *Astronomica* 2.26"
+          },
+          {
+            "text": "Golden Dawn, *Book T*"
+          }
+        ]
+      }
+    }
+  },
+  "divination": {
+    "numerology": {
+      "soul-urge": {
+        "id": "divination/numerology/soul-urge",
+        "path": "divination/numerology/pages/soul-urge.md",
+        "title": "Soul Urge",
+        "sections": [
+          "How to find it",
+          "The letter chart",
+          "Reading the number",
+          "Key sources",
+          "Notes"
+        ],
+        "body": [
+          {
+            "heading": "How to find it",
+            "level": 3,
+            "anchor": "how-to-find-it",
+            "blocks": [
+              {
+                "type": "list",
+                "ordered": true,
+                "items": [
+                  "Write out the full birth name and give each vowel (A, E, I, O, U) its number from the letter chart below.",
+                  "Count Y as a vowel only where it makes the vowel sound of its syllable, as in Lynn or Mary.",
+                  "Add the vowels of each name and reduce each total to a single digit or a master number.",
+                  "Add the results and reduce the total the same way.",
+                  "The master numbers 11, 22 and 33 are never reduced. If one appears for a single name or for the final total, keep it as it is and carry on with any adding that is left."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "The letter chart",
+            "level": 3,
+            "anchor": "the-letter-chart",
+            "blocks": [
+              {
+                "type": "table",
+                "header": [
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5",
+                  "6",
+                  "7",
+                  "8",
+                  "9"
+                ],
+                "rows": [
+                  [
+                    "A",
+                    "B",
+                    "C",
+                    "D",
+                    "E",
+                    "F",
+                    "G",
+                    "H",
+                    "I"
+                  ],
+                  [
+                    "J",
+                    "K",
+                    "L",
+                    "M",
+                    "N",
+                    "O",
+                    "P",
+                    "Q",
+                    "R"
+                  ],
+                  [
+                    "S",
+                    "T",
+                    "U",
+                    "V",
+                    "W",
+                    "X",
+                    "Y",
+                    "Z",
+                    ""
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "traditions": [
+          {
+            "name": "Pythagorean"
+          }
+        ],
+        "also_called": [
+          {
+            "name": "Heart's Desire"
+          }
+        ],
+        "found_from": "the vowels of the full name given at birth",
+        "shows": [
+          {
+            "name": "what you want most"
+          },
+          {
+            "name": "your inner motives"
+          },
+          {
+            "name": "what you value in private"
+          }
+        ],
+        "readings": [
+          {
+            "number": "1",
+            "meanings": [
+              "to lead",
+              "to be independent",
+              "to be first"
+            ]
+          },
+          {
+            "number": "2",
+            "meanings": [
+              "peace",
+              "companionship",
+              "to be loved and needed"
+            ]
+          },
+          {
+            "number": "3",
+            "meanings": [
+              "joy",
+              "to create",
+              "to be heard and admired"
+            ]
+          },
+          {
+            "number": "4",
+            "meanings": [
+              "order",
+              "security",
+              "a stable foundation"
+            ]
+          },
+          {
+            "number": "5",
+            "meanings": [
+              "freedom",
+              "variety",
+              "new experiences"
+            ]
+          },
+          {
+            "number": "6",
+            "meanings": [
+              "a loving home",
+              "harmony",
+              "to care for others"
+            ]
+          },
+          {
+            "number": "7",
+            "meanings": [
+              "quiet",
+              "knowledge",
+              "time alone to think"
+            ]
+          },
+          {
+            "number": "8",
+            "meanings": [
+              "success",
+              "recognition",
+              "control of your own affairs"
+            ]
+          },
+          {
+            "number": "9",
+            "meanings": [
+              "to serve humanity",
+              "to love widely",
+              "ideals to live for"
+            ]
+          },
+          {
+            "number": "11",
+            "meanings": [
+              "to uplift others",
+              "illumination",
+              "a spiritual purpose"
+            ]
+          },
+          {
+            "number": "22",
+            "meanings": [
+              "to build something lasting",
+              "to make ideals real"
+            ]
+          },
+          {
+            "number": "33",
+            "meanings": [
+              "to heal",
+              "to nurture the world",
+              "to give without limit"
+            ]
+          }
+        ],
+        "key_sources": [
+          {
+            "text": "Juno Jordan, *Numerology: The Romance in Your Name*"
+          }
+        ]
+      }
+    },
+    "tarot": {
+      "magician": {
+        "id": "divination/tarot/magician",
+        "path": "divination/tarot/pages/magician.md",
+        "title": "The Magician",
+        "image": {
+          "src": "images/placeholder.jpg",
+          "alt": "The Magician: a young man in a white robe and red cloak raises a white wand to the sky and points his other hand to the earth; an infinity sign floats above his head, and on the table before him lie a cup, a coin, a sword and a wand, with roses and lilies growing below",
+          "caption": "*The Magician*, Pamela Colman Smith, 1909. Rider-Waite-Smith deck."
+        },
+        "sections": [
+          "Correspondences",
+          "Key sources",
+          "Notes"
+        ],
+        "traditions": [
+          {
+            "name": "Golden Dawn"
+          }
+        ],
+        "number": "I",
+        "also_called": [
+          {
+            "name": "the Magus"
+          },
+          {
+            "name": "the Juggler"
+          }
+        ],
+        "golden_dawn_title": "The Magus of Power",
+        "upright": [
+          {
+            "name": "willpower"
+          },
+          {
+            "name": "skill"
+          },
+          {
+            "name": "resourcefulness"
+          },
+          {
+            "name": "concentration"
+          },
+          {
+            "name": "turning ideas into action"
+          }
+        ],
+        "reversed": [
+          {
+            "name": "manipulation"
+          },
+          {
+            "name": "trickery"
+          },
+          {
+            "name": "scattered focus"
+          },
+          {
+            "name": "talents left unused"
+          }
+        ],
+        "correspondences": {
+          "astrology": [
+            {
+              "name": "Mercury"
+            }
+          ],
+          "symbols": [
+            {
+              "name": "Wand"
+            },
+            {
+              "name": "Cup"
+            },
+            {
+              "name": "Coin"
+            },
+            {
+              "name": "Sword"
+            }
+          ]
+        },
+        "key_sources": [
+          {
+            "text": "Golden Dawn, *Book T*"
+          }
+        ]
+      }
+    }
+  },
+  "entities": {
+    "hermes": {
+      "id": "entities/hermes",
+      "path": "entities/pages/hermes.md",
+      "title": "Hermes",
+      "image": {
+        "src": "images/placeholder.jpg",
+        "alt": "Souls on the Banks of the Acheron by Adolf Hirémy-Hirschl, 1898, detail: Hermes in a dark blue cloak and winged hat, holding his golden staff, turns away from the pale souls of the dead who reach and clutch at him",
+        "caption": "*Souls on the Banks of the Acheron*, Adolf Hirémy-Hirschl, 1898 (detail). Belvedere, Vienna."
+      },
+      "sections": [
+        "Epithets",
+        "Correspondences",
+        "Invoked in",
+        "Sacred places",
+        "Related figures",
+        "Key sources",
+        "Notes"
+      ],
+      "subtitle": {
+        "original": "Ἑρμῆς",
+        "meanings": [
+          "he of the cairn",
+          "the interpreter"
+        ],
+        "meanings_are": "alternatives"
+      },
+      "summary": "Herald of the gods, guide of souls to the underworld",
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Orphic"
+        },
+        {
+          "name": "Roman"
+        },
+        {
+          "name": "Hermetic"
+        }
+      ],
+      "also_called": [
+        {
+          "name": "Hermeias",
+          "qualifier": "Homeric"
+        },
+        {
+          "name": "Mercurius",
+          "qualifier": "Latin"
+        }
+      ],
+      "domains": [
+        {
+          "name": "roads and boundaries"
+        },
+        {
+          "name": "travelers"
+        },
+        {
+          "name": "heralds and messengers"
+        },
+        {
+          "name": "guiding the dead"
+        },
+        {
+          "name": "sleep and dreams"
+        },
+        {
+          "name": "trade"
+        },
+        {
+          "name": "luck and gain"
+        },
+        {
+          "name": "thieves and trickery"
+        },
+        {
+          "name": "herds and flocks"
+        },
+        {
+          "name": "eloquence"
+        },
+        {
+          "name": "magic"
+        }
+      ],
+      "family": [
+        {
+          "relation": "son of",
+          "members": [
+            {
+              "name": "Zeus"
+            },
+            {
+              "name": "Maia"
+            }
+          ],
+          "qualifier": "(of **Dionysus** and **Aphrodite**, as Chthonic Hermes, Orphic)"
+        },
+        {
+          "relation": "father of",
+          "members": [
+            {
+              "name": "Pan"
+            },
+            {
+              "name": "Hermaphroditus"
+            },
+            {
+              "name": "Autolycus"
+            },
+            {
+              "name": "Eudoros"
+            }
+          ]
+        }
+      ],
+      "epithets": [
+        {
+          "epithet": "guide, Argos-slayer",
+          "original": "διάκτορος Ἀργεϊφόντης",
+          "source": "Homer, *Iliad* 2.103",
+          "note": "Both words are old and uncertain; Argeiphontes was understood as \"slayer of Argos,\" the hundred-eyed watchman of Io."
+        },
+        {
+          "epithet": "luck-bringer",
+          "original": "ἐριούνιος",
+          "source": "Homer, *Iliad* 20.34"
+        },
+        {
+          "epithet": "giver of good things",
+          "original": "δώτωρ ἐάων",
+          "source": "Homer, *Odyssey* 8.335"
+        },
+        {
+          "epithet": "of the golden wand",
+          "original": "χρυσόρραπις",
+          "source": "Homer, *Odyssey* 10.277"
+        },
+        {
+          "epithet": "of Kyllene",
+          "original": "Κυλλήνιος",
+          "source": "Homer, *Odyssey* 24.1",
+          "note": "As he calls the suitors' souls from their bodies with his golden wand and leads them, squeaking like bats, down to the meadow of asphodel."
+        },
+        {
+          "epithet": "of many turns, wily-minded",
+          "original": "πολύτροπος, αἱμυλομήτης",
+          "source": "*Homeric Hymn to Hermes* 13"
+        },
+        {
+          "epithet": "leader of dreams, watcher by night, waiter at the gates",
+          "original": "ἡγήτωρ ὀνείρων, νυκτὸς ὀπωπητήρ, πυληδόκος",
+          "source": "*Homeric Hymn to Hermes* 14–15"
+        },
+        {
+          "epithet": "sole appointed messenger to Hades",
+          "original": "εἰς Ἀΐδην τετελεσμένος ἄγγελος",
+          "source": "*Homeric Hymn to Hermes* 572"
+        },
+        {
+          "epithet": "of the underworld",
+          "original": "χθόνιος",
+          "source": "Aeschylus, *Libation Bearers* 1"
+        },
+        {
+          "epithet": "the escort",
+          "original": "πομπαῖος",
+          "source": "Sophocles, *Ajax* 832"
+        },
+        {
+          "epithet": "of the hinge, of trade, of guile, the leader, of the games",
+          "original": "Στροφαῖος, Ἐμπολαῖος, Δόλιος, Ἡγεμόνιος, Ἐναγώνιος",
+          "source": "Aristophanes, *Wealth* 1153–1161",
+          "note": "Hermes runs through his titles one after another, looking for work in Wealth's new household."
+        },
+        {
+          "epithet": "conductor of souls",
+          "original": "ψυχοπομπός",
+          "source": "Diodorus, *Library* 1.96.6"
+        },
+        {
+          "epithet": "dwelling on Cocytus' road of no return",
+          "original": "Κωκυτοῦ ναίων ἀνυπόστροφον οἶμον",
+          "source": "*Orphic Hymn* 57"
+        },
+        {
+          "epithet": "the restrainer",
+          "original": "κάτοχος",
+          "source": "Attic curse tablets",
+          "note": "Called on to hold the victims of binding curses fast below, often beside Persephone and Earth."
+        }
+      ],
+      "correspondences": {
+        "number": [
+          {
+            "name": "4",
+            "note": "born on the fourth of the month; the four-square herm"
+          }
+        ],
+        "animals": [
+          {
+            "name": "Ram"
+          },
+          {
+            "name": "Tortoise"
+          },
+          {
+            "name": "Rooster"
+          },
+          {
+            "name": "Goat"
+          }
+        ],
+        "materials": [
+          {
+            "name": "Quicksilver"
+          },
+          {
+            "name": "Tin"
+          }
+        ],
+        "symbols": [
+          {
+            "name": "Herald's staff",
+            "ref": "symbols/heralds-staff"
+          },
+          {
+            "name": "Golden wand"
+          },
+          {
+            "name": "Winged sandals"
+          },
+          {
+            "name": "Traveler's hat"
+          },
+          {
+            "name": "Herm"
+          },
+          {
+            "name": "Cairn"
+          },
+          {
+            "name": "Lyre"
+          },
+          {
+            "name": "Shepherd's pipe"
+          },
+          {
+            "name": "Purse"
+          },
+          {
+            "name": "Moly"
+          }
+        ],
+        "offerings": [
+          {
+            "name": "Tongues of sacrifice"
+          },
+          {
+            "name": "Cakes on the fourth of the month"
+          },
+          {
+            "name": "Last cup of wine before sleep"
+          },
+          {
+            "name": "Pot of seeds for the dead"
+          },
+          {
+            "name": "Stones added to his cairn"
+          },
+          {
+            "name": "Frankincense",
+            "ref": "materials/frankincense"
+          },
+          {
+            "name": "Storax",
+            "ref": "materials/storax"
+          }
+        ],
+        "astrology": [
+          {
+            "name": "Mercury"
+          },
+          {
+            "name": "Gemini"
+          },
+          {
+            "name": "Virgo"
+          },
+          {
+            "name": "Wednesday"
+          },
+          {
+            "name": "Asteroid 69230 Hermes",
+            "modern": true
+          }
+        ]
+      },
+      "correspondences_footnote": "Everything here is attested in ancient sources except items marked ✦, which are modern.",
+      "invoked_in": [
+        {
+          "name": "Dream Request to Hermes",
+          "ref": "spells/dream-request-hermes",
+          "kind": "spell"
+        },
+        {
+          "name": "Hermes's Chytroi"
+        },
+        {
+          "name": "Hymn to Chthonic Hermes",
+          "ref": "rituals/hymn-to-chthonic-hermes",
+          "kind": "ritual"
+        },
+        {
+          "name": "Hymn to Hermes",
+          "ref": "rituals/hymn-to-hermes",
+          "kind": "ritual"
+        }
+      ],
+      "sacred_places": [
+        "Mount Kyllene in Arcadia, the cave of his birth and his temple on the summit",
+        "Pheneus below Kyllene, his chief temple and the games of the Hermaia",
+        "the cave by the Alpheios near Pylos, where he hid Apollo's cattle",
+        "Pharai in Achaea, where his market statue gave oracles through the first words heard",
+        "Tanagra, where he carried a ram around the walls to turn away plague",
+        "Samothrace, where his image belonged to the mysteries",
+        "Athens, with a herm at every doorway and crossroads",
+        "Lebadeia, where boys called Hermai washed those going down to Trophonius",
+        "the banks of the Acheron, where he hands the dead to Charon",
+        "the road of the dead, past the White Rock, the gates of the Sun and the land of dreams, to the meadow of asphodel"
+      ],
+      "related_figures": [
+        {
+          "name": "Maia",
+          "description": "his mother, who bore him in a cave on Mount Kyllene"
+        },
+        {
+          "name": "Zeus",
+          "description": "his father, whose messages he carries"
+        },
+        {
+          "name": "Apollo",
+          "description": "whose cattle he stole on his first day; traded him the lyre for the golden wand"
+        },
+        {
+          "name": "Persephone",
+          "description": "he went down to Hades and brought her back to her mother"
+        },
+        {
+          "name": "Charon",
+          "description": "the ferryman to whom he hands over the dead"
+        },
+        {
+          "name": "Hecate",
+          "description": "shares the crossroads with him, and is called on beside him in curses"
+        },
+        {
+          "name": "Dionysus",
+          "description": "he carried the infant to the nymphs of Nysa; his father in the Orphic hymn"
+        },
+        {
+          "name": "Priam",
+          "description": "led by him through the Greek camp at night to ransom Hector"
+        },
+        {
+          "name": "Orpheus and Eurydice",
+          "members": [
+            {
+              "name": "Orpheus"
+            },
+            {
+              "name": "Eurydice"
+            }
+          ],
+          "description": "on the famous relief, Hermes takes Eurydice by the wrist to lead her back down"
+        },
+        {
+          "name": "Mnemosyne",
+          "ref": "entities/mnemosyne",
+          "description": "the first of the gods he honored in song"
+        },
+        {
+          "name": "Thoth",
+          "description": "the Egyptian god the Greeks called Hermes; the two became Hermes Trismegistus"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "Homer, *Iliad* 24 and *Odyssey* 5, 10 and 24"
+        },
+        {
+          "text": "Hesiod, *Theogony* 938–939 and *Works and Days* 67–80"
+        },
+        {
+          "text": "*Homeric Hymn to Hermes* and *Homeric Hymn to Demeter*"
+        },
+        {
+          "text": "Aeschylus, *Persians* and *Libation Bearers*"
+        },
+        {
+          "text": "Sophocles, *Ajax* and *Oedipus at Colonus*"
+        },
+        {
+          "text": "Aristophanes, *Peace* and *Wealth*"
+        },
+        {
+          "text": "Herodotus, *Histories* 2.51"
+        },
+        {
+          "text": "Thucydides, *History* 6.27"
+        },
+        {
+          "text": "Plato, *Cratylus* 407e–408b"
+        },
+        {
+          "text": "*Orphic Hymns* 28 and 57"
+        },
+        {
+          "text": "Attic curse tablets"
+        },
+        {
+          "text": "Diodorus, *Library* 1"
+        },
+        {
+          "text": "Virgil, *Aeneid* 4.242–246"
+        },
+        {
+          "text": "Ovid, *Metamorphoses* 1–2"
+        },
+        {
+          "text": "Cornutus, *Greek Theology* 16"
+        },
+        {
+          "text": "Lucian, *Dialogues of the Dead* and *Charon*"
+        },
+        {
+          "text": "Pausanias, *Description of Greece*"
+        },
+        {
+          "text": "the Greek Magical Papyri"
+        },
+        {
+          "text": "Ptolemy, *Tetrabiblos*"
+        },
+        {
+          "text": "the *Corpus Hermeticum*"
+        }
+      ]
+    },
+    "mnemosyne": {
+      "id": "entities/mnemosyne",
+      "path": "entities/pages/mnemosyne.md",
+      "title": "Mnemosyne",
+      "image": {
+        "src": "images/placeholder.jpg",
+        "alt": "Mnemosyne by Dante Gabriel Rossetti, 1875–81: a woman in green holding a lamp and a winged cup",
+        "caption": "*Mnemosyne*, Dante Gabriel Rossetti, 1875–81. Delaware Art Museum."
+      },
+      "sections": [
+        "Epithets",
+        "Correspondences",
+        "Invoked in",
+        "Sacred places",
+        "Related figures",
+        "Referenced in",
+        "Key sources",
+        "Notes"
+      ],
+      "subtitle": {
+        "original": "Μνημοσύνη",
+        "meanings": [
+          "Memory",
+          "Remembrance"
+        ],
+        "meanings_are": "together"
+      },
+      "summary": "Titaness of memory, mother of the Muses",
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Orphic"
+        },
+        {
+          "name": "Roman"
+        }
+      ],
+      "also_called": [
+        {
+          "name": "Mnamosyna",
+          "qualifier": "Doric"
+        },
+        {
+          "name": "Mneme"
+        },
+        {
+          "name": "Moneta",
+          "qualifier": "Latin"
+        },
+        {
+          "name": "Memoria",
+          "qualifier": "Latin"
+        }
+      ],
+      "domains": [
+        {
+          "name": "memory"
+        },
+        {
+          "name": "recollection"
+        },
+        {
+          "name": "poetry"
+        },
+        {
+          "name": "language"
+        },
+        {
+          "name": "naming"
+        },
+        {
+          "name": "oracles"
+        },
+        {
+          "name": "dreams"
+        },
+        {
+          "name": "the afterlife"
+        },
+        {
+          "name": "initiation"
+        }
+      ],
+      "family": [
+        {
+          "relation": "daughter of",
+          "members": [
+            {
+              "name": "Ouranos"
+            },
+            {
+              "name": "Gaia"
+            }
+          ]
+        },
+        {
+          "relation": "consort of",
+          "members": [
+            {
+              "name": "Zeus"
+            }
+          ]
+        },
+        {
+          "relation": "mother of",
+          "members": [
+            {
+              "name": "nine Muses"
+            }
+          ]
+        }
+      ],
+      "epithets": [
+        {
+          "epithet": "who rules the hills of Eleuther",
+          "original": "γουνοῖσιν Ἐλευθῆρος μεδέουσα",
+          "source": "Hesiod, *Theogony* 54"
+        },
+        {
+          "epithet": "lovely-haired",
+          "original": "καλλίκομος",
+          "source": "Hesiod, *Theogony* 915"
+        },
+        {
+          "epithet": "of the shining headband",
+          "original": "λιπάραμπυξ",
+          "source": "Pindar, *Nemean* 7.15"
+        },
+        {
+          "epithet": "golden-robed",
+          "original": "χρυσόπεπλος",
+          "source": "Pindar, *Isthmian* 6.75"
+        },
+        {
+          "epithet": "mother of the Muses",
+          "original": "μήτηρ Μουσάων",
+          "source": "*Homeric Hymn to Hermes* 429–430"
+        },
+        {
+          "epithet": "bedfellow of Zeus",
+          "original": "Ζηνὸς σύλλεκτρος",
+          "source": "*Orphic Hymn* 77.1"
+        },
+        {
+          "epithet": "Muse-mother, worker of all things",
+          "original": "μουσομήτωρ ἐργάνη",
+          "source": "Aeschylus, *Prometheus Bound* 461",
+          "note": "Said of memory itself, among Prometheus' gifts."
+        }
+      ],
+      "correspondences": {
+        "number": [
+          {
+            "name": "9",
+            "note": "nine nights with Zeus, nine Muses, nine-knobbed cakes"
+          }
+        ],
+        "element": [
+          {
+            "name": "Water",
+            "note": "the spring and lake of Memory"
+          }
+        ],
+        "color": [
+          {
+            "name": "Gold",
+            "note": "\"golden-robed\"; the gold tablets"
+          }
+        ],
+        "materials": [
+          {
+            "name": "Frankincense",
+            "ref": "materials/frankincense"
+          },
+          {
+            "name": "Gold",
+            "ref": "materials/gold"
+          },
+          {
+            "name": "Honey"
+          }
+        ],
+        "symbols": [
+          {
+            "name": "Spring"
+          },
+          {
+            "name": "White cypress",
+            "ref": "symbols/white-cypress"
+          },
+          {
+            "name": "Wax tablet"
+          },
+          {
+            "name": "Throne"
+          },
+          {
+            "name": "Lamp and cup",
+            "modern": true
+          }
+        ],
+        "offerings": [
+          {
+            "name": "Honeycomb"
+          },
+          {
+            "name": "Nine-knobbed round cakes"
+          },
+          {
+            "name": "Frankincense",
+            "ref": "materials/frankincense"
+          }
+        ],
+        "astrology": [
+          {
+            "name": "Asteroid 57 Mnemosyne",
+            "modern": true
+          }
+        ]
+      },
+      "correspondences_footnote": "Everything here is attested in ancient sources except items marked ✦, which are modern.",
+      "invoked_in": [
+        {
+          "name": "Hymn to Mnemosyne"
+        }
+      ],
+      "sacred_places": [
+        "Pieria, where she bore the Muses",
+        "Eleutherai, whose hills she rules",
+        "Mount Helicon, home of her daughters",
+        "the Oracle of Trophonius at Lebadeia, with her spring and her throne",
+        "Athens, where her statue stood with the Muses",
+        "Tegea, where she was carved with the Muses on Athena's altar",
+        "the dream-healing sanctuaries of Asklepios at Piraeus, Pergamon and Epidauros",
+        "the Lake of Memory in Hades, where the initiate asks to drink"
+      ],
+      "related_figures": [
+        {
+          "name": "Lethe",
+          "description": "her opposite: the water of forgetting"
+        },
+        {
+          "name": "Hermes",
+          "ref": "entities/hermes",
+          "description": "honors her first of all the gods"
+        },
+        {
+          "name": "Trophonius",
+          "description": "shares her oracle at Lebadeia"
+        },
+        {
+          "name": "Asklepios",
+          "description": "shares her dream-healing sanctuaries"
+        },
+        {
+          "name": "Themis",
+          "description": "honored beside her before incubation at Pergamon"
+        },
+        {
+          "name": "Persephone",
+          "description": "queen of the underworld the gold tablets lead into"
+        }
+      ],
+      "referenced_in": [
+        {
+          "name": "Hipponion Gold Tablet"
+        },
+        {
+          "name": "Petelia Gold Tablet",
+          "ref": "texts/orphic-gold-tablets/petelia"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "Hesiod, *Theogony* 53–62, 135 and 915–917"
+        },
+        {
+          "text": "*Homeric Hymn to Hermes* 429–430"
+        },
+        {
+          "text": "Pindar, *Nemean* 7 and *Isthmian* 6"
+        },
+        {
+          "text": "Aeschylus, *Prometheus Bound* 460–461"
+        },
+        {
+          "text": "Plato, *Theaetetus* 191c–d and *Republic* 10.621a–c"
+        },
+        {
+          "text": "the Orphic gold tablets"
+        },
+        {
+          "text": "*Orphic Hymn* 77"
+        },
+        {
+          "text": "the sacred laws of the Asklepieia at Piraeus and Pergamon"
+        },
+        {
+          "text": "Diodorus, *Library* 5.67"
+        },
+        {
+          "text": "Ovid, *Metamorphoses* 5.268 and 6.114"
+        },
+        {
+          "text": "Pausanias, *Description of Greece* 1.2.5, 8.47.3 and 9.39"
+        }
+      ]
+    },
+    "yaldabaoth": {
+      "id": "entities/yaldabaoth",
+      "path": "entities/pages/yaldabaoth.md",
+      "title": "Yaldabaoth",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "Engraving of an oval gem: a lion-headed serpent with a rayed halo rears up from its coils, with a crescent moon on one side and a star on the other",
+        "caption": "Lion-faced serpent copied from an ancient Gnostic gem, in Bernard de Montfaucon, *L'Antiquité expliquée et représentée en figures*, vol. II, part 2, plate 150 (1722)."
+      },
+      "sections": [
+        "Epithets",
+        "Correspondences",
+        "Sacred places",
+        "Related figures",
+        "Referenced in",
+        "Key sources",
+        "Notes"
+      ],
+      "subtitle": {
+        "original": "Ἰαλδαβαώθ",
+        "meanings": [
+          "Child of chaos"
+        ]
+      },
+      "summary": "First archon, maker of the world below, the Demiurge",
+      "traditions": [
+        {
+          "name": "Gnostic"
+        },
+        {
+          "name": "Sethian"
+        },
+        {
+          "name": "Ophite"
+        }
+      ],
+      "also_called": [
+        {
+          "name": "Saklas"
+        },
+        {
+          "name": "Samael"
+        },
+        {
+          "name": "Ariael"
+        },
+        {
+          "name": "Pronoia Sambathas",
+          "qualifier": "On the Origin of the World"
+        },
+        {
+          "name": "Nebro",
+          "qualifier": "Gospel of Judas"
+        }
+      ],
+      "domains": [
+        {
+          "name": "the material world"
+        },
+        {
+          "name": "the seven heavens"
+        },
+        {
+          "name": "the archons"
+        },
+        {
+          "name": "fate"
+        },
+        {
+          "name": "the body"
+        },
+        {
+          "name": "ignorance and arrogance"
+        }
+      ],
+      "family": [
+        {
+          "relation": "son of",
+          "members": [
+            {
+              "name": "Sophia"
+            }
+          ]
+        },
+        {
+          "relation": "father of",
+          "members": [
+            {
+              "name": "archons"
+            },
+            {
+              "name": "Sabaoth"
+            }
+          ]
+        }
+      ],
+      "epithets": [
+        {
+          "epithet": "a lion-faced serpent",
+          "original": "ⲛ̄ⲇⲣⲁⲕⲱⲛ ⲛ̄ϩⲟ ⲙ̄ⲙⲟⲩⲉⲓ",
+          "source": "*Apocryphon of John* II 10.9"
+        },
+        {
+          "epithet": "the first archon",
+          "original": "ⲡϣⲟⲣⲡ ⲛ̄ⲁⲣⲭⲱⲛ",
+          "source": "*Apocryphon of John* II 10.20"
+        },
+        {
+          "epithet": "ignorant darkness",
+          "original": "ⲟⲩⲕⲁⲕⲉ ⲛ̄ⲁⲧⲥⲟⲟⲩⲛⲉ",
+          "source": "*Apocryphon of John* II 11.10"
+        },
+        {
+          "epithet": "a jealous God",
+          "original": "ⲟⲩⲛⲟⲩⲧⲉ ⲛ̄ⲣⲉϥⲕⲱϩ",
+          "source": "*Apocryphon of John* II 13.8–9",
+          "note": "His own boast: \"I am a jealous God and there is no other God beside me.\" The text answers that if there were no other, he would have no one to be jealous of."
+        },
+        {
+          "epithet": "the arrogant one",
+          "original": "ⲡⲁⲩⲑⲁⲇⲏⲥ",
+          "source": "*Apocryphon of John* II 13.27"
+        },
+        {
+          "epithet": "an arrogant beast resembling a lion",
+          "original": "ⲛ̄ⲟⲩⲑⲏⲣⲓⲟⲛ ⲛ̄ⲁⲩⲑⲁⲇⲏⲥ ⲛ̄ⲛⲓⲛⲉ ⲙ̄ⲙⲟⲩⲉⲓ",
+          "source": "*Hypostasis of the Archons* 94.17"
+        },
+        {
+          "epithet": "Samael, the god of the blind",
+          "original": "ⲥⲁⲙⲁⲏⲗ ⲉⲧⲉ ⲡⲁⲉⲓ ⲡⲉ ⲡⲛⲟⲩⲧⲉ ⲛ̄ⲃ̄ⲃⲗ̄ⲗⲉ",
+          "source": "*Hypostasis of the Archons* 94.25–26"
+        },
+        {
+          "epithet": "the first from the mother",
+          "original": "qui a matre primus sit",
+          "source": "Irenaeus, *Against Heresies* 1.30.5",
+          "note": "Irenaeus wrote in Greek, but this passage survives only in the Latin translation."
+        },
+        {
+          "epithet": "the first son of Barbelo",
+          "original": "πρῶτον υἱὸν … τῆς Βαρβηλώ",
+          "source": "Epiphanius, *Panarion* 25.3.4",
+          "note": "One group in Epiphanius' report honored him for this, saying he had revealed many things, and wrote books in his name."
+        }
+      ],
+      "correspondences": {
+        "number": [
+          {
+            "name": "7",
+            "note": "the seven kings he set over the heavens"
+          },
+          {
+            "name": "12",
+            "note": "the authorities he begot"
+          }
+        ],
+        "element": [
+          {
+            "name": "Fire",
+            "note": "his eyes are like lightning fires, and he shares his fire with his archons"
+          }
+        ],
+        "animals": [
+          {
+            "name": "Lion"
+          },
+          {
+            "name": "Serpent"
+          }
+        ],
+        "symbols": [
+          {
+            "name": "Luminous cloud"
+          },
+          {
+            "name": "Throne"
+          }
+        ],
+        "astrology": [
+          {
+            "name": "Saturn"
+          }
+        ]
+      },
+      "correspondences_footnote": "Saturn comes from Origen's report that the Ophites tied the star of Saturn to their lion-shaped first ruler (Against Celsus 6.31); no ancient text names Yaldabaoth as Saturn outright. Everything else here is attested in ancient Gnostic sources or in the Church Fathers' reports of them.",
+      "sacred_places": [
+        "The luminous cloud, where Sophia set his throne so that no immortal would see him",
+        "the aeons he made for himself in a flame of luminous fire, after leaving the place where he was born",
+        "Tartaros below the abyss, where Zoe's fiery angel cast him"
+      ],
+      "related_figures": [
+        {
+          "name": "Sophia",
+          "description": "his mother, who brought him forth without her consort and hid him in a luminous cloud; he stole a great power from her"
+        },
+        {
+          "name": "Barbelo",
+          "description": "his mother in the Nicolaitans' teaching, by Epiphanius' account"
+        },
+        {
+          "name": "The archons",
+          "description": "the twelve authorities he begot and the seven kings he set over the heavens, with the faces of beasts"
+        },
+        {
+          "name": "Sabaoth",
+          "description": "his son, who repented, condemned him, and was set over the seventh heaven by Sophia and Zoe"
+        },
+        {
+          "name": "Zoe",
+          "description": "Sophia's daughter, who called him Sakla; her breath became the fiery angel that bound him"
+        },
+        {
+          "name": "Adam",
+          "description": "the light-powers tricked him into blowing his mother's power into Adam's face, and it left him"
+        },
+        {
+          "name": "Eve",
+          "description": "he defiled her and begot Eloim and Yave, the bear-faced and cat-faced rulers"
+        },
+        {
+          "name": "Authades",
+          "description": "the Self-willed of the Pistis Sophia, whose lion-faced power steals Sophia's light; the Apocryphon of John calls Yaldabaoth by that name"
+        }
+      ],
+      "referenced_in": [
+        {
+          "name": "Apocryphon of John"
+        },
+        {
+          "name": "Gospel of the Egyptians"
+        },
+        {
+          "name": "Hypostasis of the Archons"
+        },
+        {
+          "name": "On the Origin of the World"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*Apocryphon of John*"
+        },
+        {
+          "text": "*Hypostasis of the Archons*"
+        },
+        {
+          "text": "*On the Origin of the World*"
+        },
+        {
+          "text": "*Gospel of Judas*"
+        },
+        {
+          "text": "*Holy Book of the Great Invisible Spirit*"
+        },
+        {
+          "text": "*Trimorphic Protennoia*"
+        },
+        {
+          "text": "Irenaeus, *Against Heresies* 1.30"
+        },
+        {
+          "text": "Origen, *Against Celsus* 6.31"
+        },
+        {
+          "text": "Epiphanius, *Panarion* 25–26"
+        },
+        {
+          "text": "the *Pistis Sophia*"
+        }
+      ]
+    }
+  },
+  "materials": {
+    "frankincense": {
+      "id": "materials/frankincense",
+      "path": "materials/pages/frankincense.md",
+      "title": "Frankincense",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "Frankincense: a heap of rough, pale yellow and amber tears of resin, with a few darker reddish-brown pieces"
+      },
+      "sections": [
+        "Correspondences",
+        "Offered to",
+        "Used in",
+        "Key sources",
+        "Notes"
+      ],
+      "also_called": [
+        {
+          "name": "Olibanum"
+        },
+        {
+          "name": "Tus",
+          "qualifier": "Latin"
+        },
+        {
+          "name": "Manna",
+          "qualifier": "Greek"
+        }
+      ],
+      "from": "Boswellia trees of southern Arabia and the Horn of Africa",
+      "type": "resin",
+      "uses": [
+        {
+          "name": "offerings"
+        },
+        {
+          "name": "fumigation"
+        }
+      ],
+      "correspondences": {
+        "astrology": [
+          {
+            "name": "Sun"
+          },
+          {
+            "name": "Leo",
+            "ref": "astrology/signs/leo"
+          }
+        ]
+      },
+      "offered_to": [
+        {
+          "name": "Mnemosyne",
+          "ref": "entities/mnemosyne",
+          "description": "burned with her Orphic hymn"
+        },
+        {
+          "name": "Hermes",
+          "ref": "entities/hermes",
+          "description": "burned with his Orphic hymn"
+        },
+        {
+          "name": "Dionysus",
+          "description": "burned with his Orphic hymn"
+        },
+        {
+          "name": "Aphrodite",
+          "description": "burned by her servants at Corinth"
+        },
+        {
+          "name": "Thanatos",
+          "description": "burned with his Orphic hymn"
+        },
+        {
+          "name": "Zeus",
+          "description": "burned with his Orphic hymn"
+        }
+      ],
+      "used_in": [
+        {
+          "name": "Hymn to Hermes",
+          "ref": "rituals/hymn-to-hermes",
+          "kind": "ritual"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*Orphic Hymns* 20, 28, 46, 77 and 87"
+        },
+        {
+          "text": "*Greek Magical Papyri* IV.1265–1274 and VII.740–755"
+        },
+        {
+          "text": "Pindar, fr. 122"
+        },
+        {
+          "text": "Agrippa, *Three Books of Occult Philosophy* 1.23 and 1.44"
+        }
+      ]
+    },
+    "gold": {
+      "id": "materials/gold",
+      "path": "materials/pages/gold.md",
+      "title": "Gold",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "Gold: a single rough, craggy gold nugget"
+      },
+      "sections": [
+        "Correspondences",
+        "Used in",
+        "Key sources",
+        "Notes"
+      ],
+      "also_called": [
+        {
+          "name": "Sol",
+          "qualifier": "alchemical"
+        },
+        {
+          "name": "Aurum",
+          "qualifier": "Latin"
+        }
+      ],
+      "from": "mines and river gravel",
+      "type": "metal",
+      "uses": [
+        {
+          "name": "offerings"
+        },
+        {
+          "name": "amulets"
+        },
+        {
+          "name": "alchemy"
+        }
+      ],
+      "correspondences": {
+        "astrology": [
+          {
+            "name": "Sun"
+          }
+        ],
+        "associated_with": [
+          {
+            "name": "Mnemosyne",
+            "ref": "entities/mnemosyne"
+          },
+          {
+            "name": "Eros"
+          }
+        ]
+      },
+      "used_in": [
+        {
+          "name": "Aurum Potabile",
+          "ref": "alchemy/aurum-potabile",
+          "kind": "alchemy"
+        },
+        {
+          "name": "Gold Ink",
+          "ref": "alchemy/gold-ink",
+          "kind": "alchemy"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "Agrippa, *Three Books of Occult Philosophy* 1.23"
+        },
+        {
+          "text": "Aristophanes, *Birds* 697"
+        },
+        {
+          "text": "Ovid, *Metamorphoses* 1.470"
+        }
+      ]
+    },
+    "storax": {
+      "id": "materials/storax",
+      "path": "materials/pages/storax.md",
+      "title": "Storax",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "Storax: a heap of black, glassy chips of resin"
+      },
+      "sections": [
+        "Correspondences",
+        "Offered to",
+        "Used in",
+        "Key sources",
+        "Notes"
+      ],
+      "from": "Styrax trees of the eastern Mediterranean",
+      "type": "resin",
+      "uses": [
+        {
+          "name": "offerings"
+        },
+        {
+          "name": "fumigation"
+        }
+      ],
+      "correspondences": {
+        "astrology": [
+          {
+            "name": "Jupiter",
+            "ref": "astrology/planets/jupiter"
+          }
+        ]
+      },
+      "offered_to": [
+        {
+          "name": "Demeter",
+          "description": "burned with her Orphic hymn"
+        },
+        {
+          "name": "Dionysus",
+          "description": "burned with his Orphic hymn"
+        },
+        {
+          "name": "Hermes",
+          "ref": "entities/hermes",
+          "description": "burned with his Orphic hymn"
+        },
+        {
+          "name": "Zeus",
+          "description": "burned with his Orphic hymn"
+        }
+      ],
+      "used_in": [
+        {
+          "name": "Hymn to Chthonic Hermes",
+          "ref": "rituals/hymn-to-chthonic-hermes",
+          "kind": "ritual"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*Orphic Hymns* 15, 19, 30, 40 and 57"
+        },
+        {
+          "text": "Agrippa, *Three Books of Occult Philosophy* 1.26 and 1.44"
+        }
+      ]
+    }
+  },
+  "rituals": {
+    "hymn-to-chthonic-hermes": {
+      "id": "rituals/hymn-to-chthonic-hermes",
+      "path": "rituals/pages/hymn-to-chthonic-hermes.md",
+      "title": "Hymn to Chthonic Hermes",
+      "sections": [
+        "Materials",
+        "Equipment",
+        "Method",
+        "Hymn",
+        "Key sources",
+        "Notes"
+      ],
+      "body": [
+        {
+          "heading": "Equipment",
+          "level": 3,
+          "anchor": "equipment",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "A heat-proof censer or small bowl half filled with sand",
+                "A self-lighting charcoal disc",
+                "A lighter and tongs"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Method",
+          "level": 3,
+          "anchor": "method",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Set the censer on a heat-proof surface. Hold the charcoal disc with the tongs, light it, and lay it on the sand.",
+                "Wait until the disc stops sparking and turns grey at the edges.",
+                "Place a few grains of storax on the charcoal.",
+                "As the smoke rises, read the hymn aloud.",
+                "Let the incense burn out on its own."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Hymn",
+          "level": 3,
+          "anchor": "hymn",
+          "blocks": [
+            {
+              "type": "verse",
+              "lines": [
+                {
+                  "n": "1",
+                  "text": "Dwelling on Cocytus' road of no return, the road of necessity,"
+                },
+                {
+                  "n": "2",
+                  "text": "you who lead the souls of mortals down beneath the earth,"
+                },
+                {
+                  "n": "3",
+                  "text": "Hermes, child of Dionysus of the Bacchic dance"
+                },
+                {
+                  "n": "4",
+                  "text": "and of the Paphian maiden, Aphrodite of the curving eyelids,"
+                },
+                {
+                  "n": "5",
+                  "text": "you who serve at the holy house of Persephone,"
+                },
+                {
+                  "n": "6",
+                  "text": "escort beneath the earth for souls of grievous fate,"
+                },
+                {
+                  "n": "7",
+                  "text": "whom you lead down when the hour of their destiny comes,"
+                },
+                {
+                  "n": "8",
+                  "text": "charming all things with your holy, sleep-giving wand,"
+                },
+                {
+                  "n": "9",
+                  "text": "and waking the sleepers again. For the goddess Persephone"
+                },
+                {
+                  "n": "10",
+                  "text": "gave you the honor, through wide Tartarus,"
+                },
+                {
+                  "n": "11",
+                  "text": "of leading the way for the ill-fated souls of mortals."
+                },
+                {
+                  "n": "12",
+                  "text": "Now, blessed one, send the initiates a good end to their labors."
+                }
+              ]
+            }
+          ],
+          "original": {
+            "language": "Greek",
+            "blocks": [
+              {
+                "type": "verse",
+                "lines": [
+                  {
+                    "n": "1",
+                    "text": "Κωκυτοῦ ναίων ἀνυπόστροφον οἶμον ἀνάγκης,"
+                  },
+                  {
+                    "n": "2",
+                    "text": "ὃς ψυχὰς θνητῶν κατάγεις ὑπὸ νέρτερα γαίης,"
+                  },
+                  {
+                    "n": "3",
+                    "text": "Ἑρμῆ, βακχεχόροιο Διωνύσοιο γένεθλον"
+                  },
+                  {
+                    "n": "4",
+                    "text": "καὶ Παφίης κούρης, ἑλικοβλεφάρου Ἀφροδίτης,"
+                  },
+                  {
+                    "n": "5",
+                    "text": "ὃς παρὰ Φερσεφόνης ἱερὸν δόμον ἀμφιπολεύεις,"
+                  },
+                  {
+                    "n": "6",
+                    "text": "αἰνομόροις ψυχαῖς πομπὸς κατὰ γαῖαν ὑπάρχων,"
+                  },
+                  {
+                    "n": "7",
+                    "text": "ἃς κατάγεις, ὁπότ᾽ ἂν μοίρης χρόνος εἰσαφίκηται,"
+                  },
+                  {
+                    "n": "8",
+                    "text": "εὐιέρῳ ῥάβδῳ θέλγων ὑπνοδώτιδι πάντα,"
+                  },
+                  {
+                    "n": "9",
+                    "text": "καὶ πάλιν ὑπνώοντας ἐγείρεις· σοὶ γὰρ ἔδωκε"
+                  },
+                  {
+                    "n": "10",
+                    "text": "τιμὴν Φερσεφόνεια θεὰ κατὰ Τάρταρον εὐρὺν"
+                  },
+                  {
+                    "n": "11",
+                    "text": "ψυχαῖς αἰνομόροις θνητῶν ὁδὸν ἡγεμονεύειν."
+                  },
+                  {
+                    "n": "12",
+                    "text": "ἀλλά, μάκαρ, πέμποις μύσταις τέλος ἐσθλὸν ἐπ᾽ ἔργοις."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Orphic"
+        }
+      ],
+      "offered_to": [
+        {
+          "name": "Hermes",
+          "qualifier": "of the underworld",
+          "ref": "entities/hermes"
+        }
+      ],
+      "type": [
+        {
+          "name": "hymn"
+        },
+        {
+          "name": "incense offering"
+        }
+      ],
+      "purpose": "to ask the guide of souls for a good end to one's labors",
+      "materials": [
+        {
+          "name": "Storax",
+          "ref": "materials/storax",
+          "description": "a few grains, burned as the hymn's incense"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*Orphic Hymn* 57, ed. E. Abel, *Orphica* (Leipzig, 1885), pp. 88–89"
+        }
+      ]
+    },
+    "hymn-to-hermes": {
+      "id": "rituals/hymn-to-hermes",
+      "path": "rituals/pages/hymn-to-hermes.md",
+      "title": "Hymn to Hermes",
+      "sections": [
+        "Materials",
+        "Equipment",
+        "Method",
+        "Hymn",
+        "Key sources",
+        "Notes"
+      ],
+      "body": [
+        {
+          "heading": "Equipment",
+          "level": 3,
+          "anchor": "equipment",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "A heat-proof censer or small bowl half filled with sand",
+                "A self-lighting charcoal disc",
+                "A lighter and tongs"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Method",
+          "level": 3,
+          "anchor": "method",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Set the censer on a heat-proof surface. Hold the charcoal disc with the tongs, light it, and lay it on the sand.",
+                "Wait until the disc stops sparking and turns grey at the edges.",
+                "Place a few grains of frankincense on the charcoal.",
+                "As the smoke rises, read the hymn aloud.",
+                "Let the incense burn out on its own."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Hymn",
+          "level": 3,
+          "anchor": "hymn",
+          "blocks": [
+            {
+              "type": "verse",
+              "lines": [
+                {
+                  "n": "1",
+                  "text": "Hear me, Hermes, messenger of Zeus, son of Maia,"
+                },
+                {
+                  "n": "2",
+                  "text": "almighty of heart, lord of the contest, ruler of mortals,"
+                },
+                {
+                  "n": "3",
+                  "text": "kindly, many-minded guide, slayer of Argos,"
+                },
+                {
+                  "n": "4",
+                  "text": "winged of sandal, friend of humankind, prophet of speech to mortals,"
+                },
+                {
+                  "n": "5",
+                  "text": "you who delight in the gymnasium and in cunning tricks, keeper of the door-hinge,"
+                },
+                {
+                  "n": "6",
+                  "text": "interpreter of all, trader in gain, freer from care,"
+                },
+                {
+                  "n": "7",
+                  "text": "who hold in your hands the blameless weapon of peace,"
+                },
+                {
+                  "n": "8",
+                  "text": "Corycian, blessed, bringer of luck, teller of many tales,"
+                },
+                {
+                  "n": "9",
+                  "text": "helper in work, friend of mortals in their need,"
+                },
+                {
+                  "n": "10",
+                  "text": "dread weapon of the tongue, revered among humankind:"
+                },
+                {
+                  "n": "11",
+                  "text": "hear my prayer, and grant my life a good end"
+                },
+                {
+                  "n": "12",
+                  "text": "in work, in the graces of speech, and in memory."
+                }
+              ]
+            }
+          ],
+          "original": {
+            "language": "Greek",
+            "blocks": [
+              {
+                "type": "verse",
+                "lines": [
+                  {
+                    "n": "1",
+                    "text": "Κλῦθί μευ, Ἑρμεία, Διὸς ἄγγελε, Μαιάδος υἱέ,"
+                  },
+                  {
+                    "n": "2",
+                    "text": "παγκρατὲς ἦτορ ἔχων, ἐναγώνιε, κοίρανε θνητῶν,"
+                  },
+                  {
+                    "n": "3",
+                    "text": "εὔφρον, ποικιλόβουλε, διάκτορος Ἀργειφόντα,"
+                  },
+                  {
+                    "n": "4",
+                    "text": "πτηνοπέδιλε, φίλανδρε, λόγου θνητοῖσι προφῆτα,"
+                  },
+                  {
+                    "n": "5",
+                    "text": "γυμνάσιν ὃς χαίρεις δολίαις τ᾽ ἀπάταις, στροφιοῦχε,"
+                  },
+                  {
+                    "n": "6",
+                    "text": "ἑρμηνεῦ πάντων, κερδέμπορε, λυσιμέριμνε,"
+                  },
+                  {
+                    "n": "7",
+                    "text": "ὃς χείρεσσιν ἔχεις εἰρήνης ὅπλον ἀμεμφές,"
+                  },
+                  {
+                    "n": "8",
+                    "text": "Κωρυκιῶτα, μάκαρ, ἐριούνιε, ποικιλόμυθε,"
+                  },
+                  {
+                    "n": "9",
+                    "text": "ἐργασίαις ἐπαρωγέ, φίλε θνητοῖς ἐν ἀνάγκαις,"
+                  },
+                  {
+                    "n": "10",
+                    "text": "γλώσσης δεινὸν ὅπλον, τὸ σεβάσμιον ἀνθρώποισι·"
+                  },
+                  {
+                    "n": "11",
+                    "text": "κλῦθί μευ εὐχομένου, βιότου τέλος ἐσθλὸν ὀπάζων"
+                  },
+                  {
+                    "n": "12",
+                    "text": "ἐργασίῃσι, λόγου χάρισιν καὶ μνημοσύνῃσιν."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Orphic"
+        }
+      ],
+      "offered_to": [
+        {
+          "name": "Hermes",
+          "ref": "entities/hermes"
+        }
+      ],
+      "type": [
+        {
+          "name": "hymn"
+        },
+        {
+          "name": "incense offering"
+        }
+      ],
+      "purpose": "to ask for a good end to life, in work, speech and memory",
+      "materials": [
+        {
+          "name": "Frankincense",
+          "ref": "materials/frankincense",
+          "description": "a few grains, burned as the hymn's incense"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*Orphic Hymn* 28, ed. E. Abel, *Orphica* (Leipzig, 1885), p. 73"
+        }
+      ]
+    }
+  },
+  "spells": {
+    "dream-request-hermes": {
+      "id": "spells/dream-request-hermes",
+      "path": "spells/pages/dream-request-hermes.md",
+      "title": "Dream Request to Hermes",
+      "sections": [
+        "Materials",
+        "Equipment",
+        "Method",
+        "Invocation",
+        "Key sources",
+        "Notes"
+      ],
+      "body": [
+        {
+          "heading": "Equipment",
+          "level": 3,
+          "anchor": "equipment",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "A pen with ink",
+                "An oil lamp"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Method",
+          "level": 3,
+          "anchor": "method",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Keep yourself pure on the day of the spell.",
+                "Write your question on the paper strip.",
+                "Wrap the strip around the olive branch.",
+                "Light the lamp beside your bed.",
+                "Lie down and put the branch beside your head, under the left side.",
+                "Facing the lamp, say the invocation seven times.",
+                "After the seventh time, ask your question aloud, then go to sleep."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Invocation",
+          "level": 3,
+          "anchor": "invocation",
+          "blocks": [
+            {
+              "type": "verse",
+              "lines": [
+                {
+                  "n": "1",
+                  "text": "Hermes, ruler of all, you within the heart, circle of the Moon,"
+                },
+                {
+                  "n": "2",
+                  "text": "round and square, founder of the words of the tongue,"
+                },
+                {
+                  "n": "3",
+                  "text": "persuader for justice, wearer of the cloak, golden-sandalled,"
+                },
+                {
+                  "n": "4",
+                  "text": "who wheel an airy course beneath the depths of earth,"
+                },
+                {
+                  "n": "5",
+                  "text": "charioteer of the sun's breath, who with the torches of the immortals gladden"
+                },
+                {
+                  "n": "6",
+                  "text": "the mortals beneath the depths of earth who have finished their life;"
+                },
+                {
+                  "n": "7",
+                  "text": "they call you spinner of the Fates' thread, and divine Dream,"
+                },
+                {
+                  "n": "8",
+                  "text": "sending oracles by day and by night."
+                },
+                {
+                  "n": "9",
+                  "text": "You heal the pains of all mortals with your cures."
+                },
+                {
+                  "n": "10",
+                  "text": "Come, blessed one, greatest son of the goddess whose mind brings all to pass,"
+                },
+                {
+                  "n": "11",
+                  "text": "in your own form and with a gracious mind; show a sign to a pure youth"
+                },
+                {
+                  "n": "12",
+                  "text": "and send forth your true prophecy."
+                }
+              ]
+            },
+            {
+              "type": "quote",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "OIOS ENMIGADON ORTHO BAUBO N . OERE KODEREE DOSERE SYRE SYROE SANKISTE DODEKAKISTE AKROUROBORE KODERE RINOTON KOUMENTANA ROUBITHA NOUMILA PERPHERO . . AROUORER AROUER"
+                }
+              ]
+            }
+          ],
+          "original": {
+            "language": "Greek",
+            "blocks": [
+              {
+                "type": "verse",
+                "lines": [
+                  {
+                    "n": "1",
+                    "text": "Ερμη παν[το]κρατωρ ενκαρδιε κυκλε σεληνης"
+                  },
+                  {
+                    "n": "2",
+                    "text": "στρογγυλε τετραγωνε λογων αρχηγετα γλωσσης"
+                  },
+                  {
+                    "n": "3",
+                    "text": "πευθο δικεσυν χλαμυδηφορε χρυσοπεδιλε"
+                  },
+                  {
+                    "n": "4",
+                    "text": "θερι[ο]ν δρομον ειλισσων ϋπο ταρταρα γαιης"
+                  },
+                  {
+                    "n": "5",
+                    "text": "πνευματος ηελιου ηνιοχε αθανων τε λαμπασι τερπων"
+                  },
+                  {
+                    "n": "6",
+                    "text": "τους ϋπο ταρταρα γαιης βροτους β[ιον] εκτελεσαντες"
+                  },
+                  {
+                    "n": "7",
+                    "text": "μοιρων τε κλωστηρ σοι λεγοι θειος ονειρος"
+                  },
+                  {
+                    "n": "8",
+                    "text": "ημερινους και νυκτερινου[ς χ]ρησμους επιπεμπω̄"
+                  },
+                  {
+                    "n": "9",
+                    "text": "ϊασε παντων βροτων αλγημ[ατ]α θεραπευεις"
+                  },
+                  {
+                    "n": "10",
+                    "text": "δευρο μακαρ τεης τελεσιφρονο[ς] ϋιε μεγιστε"
+                  },
+                  {
+                    "n": "11",
+                    "text": "συ μορφη ϊλαρω δε νοω διγμανθεις δε αφθαρτω κουρω"
+                  },
+                  {
+                    "n": "12",
+                    "text": "μαντοσυνην εκπεμψον αληθη"
+                  }
+                ]
+              },
+              {
+                "type": "quote",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "οιος ενμιγαδων : ορθω : βαυβω : ν . οηρε : κοδηρεε : δοσηρε : συρε : συροε : σανκιστη : δωδεκακιστη : ακρουροβορε : κοδηρε : ρινωτον : κουμεντανα : ρουβιθα : νουμιλα : περφερο . . : αρουωρηρ : αρουηρ"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Egyptian"
+        }
+      ],
+      "called_on": [
+        {
+          "name": "Hermes",
+          "ref": "entities/hermes"
+        }
+      ],
+      "type": [
+        {
+          "name": "dream request"
+        }
+      ],
+      "timing": "at night, as you go to sleep, after a day of purity",
+      "purpose": "to receive an answer to a question in a dream",
+      "materials": [
+        {
+          "name": "Paper",
+          "description": "a small strip"
+        },
+        {
+          "name": "Olive branch",
+          "description": "small enough to lie beside your pillow"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "*Greek Magical Papyri* VII.664–685 (P. Lond. 121, col. 20), ed. F. G. Kenyon, *Greek Papyri in the British Museum* I (London, 1893), pp. 105–106"
+        },
+        {
+          "text": "tr. E. N. O'Neil in H. D. Betz, *The Greek Magical Papyri in Translation* (Chicago, 1986), p. 137"
+        }
+      ]
+    }
+  },
+  "symbols": {
+    "heralds-staff": {
+      "id": "symbols/heralds-staff",
+      "path": "symbols/pages/heralds-staff.md",
+      "title": "Herald's Staff",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "Herald's staff: a golden staff topped with a ball and a pair of wings, with two snakes twined around it facing each other"
+      },
+      "sections": [
+        "Appears in",
+        "Key sources",
+        "Notes"
+      ],
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Roman"
+        }
+      ],
+      "also_called": [
+        {
+          "name": "Kerykeion",
+          "qualifier": "Greek"
+        },
+        {
+          "name": "Caduceus",
+          "qualifier": "Latin"
+        }
+      ],
+      "type": "staff",
+      "meaning": [
+        {
+          "name": "heralds"
+        },
+        {
+          "name": "safe passage"
+        },
+        {
+          "name": "guiding souls"
+        }
+      ],
+      "appears_in": [
+        {
+          "name": "Hermes",
+          "ref": "entities/hermes",
+          "description": "the staff he carries as herald of the gods, twined with two snakes"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "Hyginus, *Astronomica* 2.7"
+        },
+        {
+          "text": "Macrobius, *Saturnalia* 1.19.16"
+        }
+      ]
+    },
+    "white-cypress": {
+      "id": "symbols/white-cypress",
+      "path": "symbols/pages/white-cypress.md",
+      "title": "White Cypress",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "White cypress: a drawing of a tall, narrow cypress tree with pale, silvery-white foliage, beside a sprig of cypress with two round cones"
+      },
+      "sections": [
+        "Appears in",
+        "Key sources",
+        "Notes"
+      ],
+      "traditions": [
+        {
+          "name": "Greek"
+        },
+        {
+          "name": "Orphic"
+        },
+        {
+          "name": "Bacchic"
+        }
+      ],
+      "type": "tree · landmark",
+      "meaning": [
+        {
+          "name": "the underworld"
+        },
+        {
+          "name": "forgetting"
+        },
+        {
+          "name": "the wrong path"
+        }
+      ],
+      "appears_in": [
+        {
+          "name": "Mnemosyne",
+          "ref": "entities/mnemosyne",
+          "description": "marks the first spring, which the initiate must pass by to reach her lake"
+        },
+        {
+          "name": "Hipponion Gold Tablet",
+          "description": "stands by the spring on the right, where the souls of the dead refresh themselves"
+        },
+        {
+          "name": "Petelia Gold Tablet",
+          "ref": "texts/orphic-gold-tablets/petelia",
+          "description": "stands by the spring on the left of the halls of Hades; do not come near it"
+        }
+      ],
+      "key_sources": [
+        {
+          "text": "the Hipponion gold tablet, lines 2–4"
+        },
+        {
+          "text": "the Petelia gold tablet, lines 1–3"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "orphic-gold-tablets/petelia": {
+      "id": "texts/orphic-gold-tablets/petelia",
+      "path": "texts/orphic-gold-tablets/petelia.md",
+      "title": "Petelia Gold Tablet",
+      "image": {
+        "src": "images/placeholder.png",
+        "alt": "The Petelia gold tablet: a sheet of gold foil inscribed with lines of Greek capitals, its lower edge torn away in two arcs",
+        "caption": "The Petelia tablet. British Museum, London."
+      },
+      "sections": [
+        "Translation",
+        "Greek",
+        "Notes",
+        "Sources"
+      ],
+      "body": [
+        {
+          "heading": "Translation",
+          "level": 3,
+          "anchor": "translation",
+          "blocks": [
+            {
+              "type": "verse",
+              "lines": [
+                {
+                  "n": "1",
+                  "text": "You will find a spring on the left of the halls of Hades,"
+                },
+                {
+                  "n": "2",
+                  "text": "and standing beside it a white cypress."
+                },
+                {
+                  "n": "3",
+                  "text": "Do not come anywhere near this spring."
+                },
+                {
+                  "n": "4",
+                  "text": "You will find another: from the lake of Mnemosyne"
+                },
+                {
+                  "n": "5",
+                  "text": "cold water flowing forth. Guardians stand before it."
+                },
+                {
+                  "n": "6",
+                  "text": "Say: \"I am a child of Earth and of starry Sky,"
+                },
+                {
+                  "n": "7",
+                  "text": "but my race is heavenly. This you know yourselves."
+                },
+                {
+                  "n": "8",
+                  "text": "I am parched with thirst and perishing. Quickly, give me"
+                },
+                {
+                  "n": "9",
+                  "text": "the cold water flowing forth from the lake of Mnemosyne.\""
+                },
+                {
+                  "n": "10",
+                  "text": "And they themselves will give you to drink from the divine spring,"
+                },
+                {
+                  "n": "11",
+                  "text": "and then you will be lord among the other heroes."
+                },
+                {
+                  "n": "12",
+                  "text": "[This is the ... of Mnemo]syne, [for when one is about] to die"
+                },
+                {
+                  "n": "13",
+                  "text": "...] write this [..."
+                },
+                {
+                  "n": "14",
+                  "text": "*(in the margin)* ... darkness covering all around."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "text": "Translated for this grimoire, 2026. Square brackets mark restorations of damaged text."
+            }
+          ],
+          "original": {
+            "language": "Greek",
+            "blocks": [
+              {
+                "type": "verse",
+                "lines": [
+                  {
+                    "n": "1",
+                    "text": "Εὑρήσ{σ}εις <δ'> Ἀίδαο δόμων ἐπ' ἀριστερὰ κρήνην,"
+                  },
+                  {
+                    "n": "2",
+                    "text": "πὰρ δ' αὐτῆι λευκὴν ἑστηκυῖαν κυπάρισσον·"
+                  },
+                  {
+                    "n": "3",
+                    "text": "ταύτης τῆς κρήνης μηδὲ σχεδὸν ἐμπελάσειας."
+                  },
+                  {
+                    "n": "4",
+                    "text": "εὑρήσεις δ' ἑτέραν, τῆς Μνημοσύνης ἀπὸ λίμνης"
+                  },
+                  {
+                    "n": "5",
+                    "text": "ψυχρὸν ὕδωρ προρέον· φύλακες δ' ἐπίπροσθεν ἔασιν."
+                  },
+                  {
+                    "n": "6",
+                    "text": "εἰπεῖν· «Γῆς παῖς εἰμι καὶ Οὐρανοῦ ἀστερόεντος,"
+                  },
+                  {
+                    "n": "7",
+                    "text": "αὐτὰρ ἐμοὶ γένος οὐράνιον· τόδε δ' ἴστε καὶ αὐτοί."
+                  },
+                  {
+                    "n": "8",
+                    "text": "δίψηι δ' εἰμὶ αὔη καὶ ἀπόλλυμαι. ἀλλὰ δότ' αἶψα"
+                  },
+                  {
+                    "n": "9",
+                    "text": "ψυχρὸν ὕδωρ προρέον τῆς Μνημοσύνης ἀπὸ λίμνης.»"
+                  },
+                  {
+                    "n": "10",
+                    "text": "καὐτ[οί] σ[ο]ι δώσουσι πιεῖν θείης ἀπ[ὸ κρή]νης,"
+                  },
+                  {
+                    "n": "11",
+                    "text": "καὶ τότ' ἔπειτα [τέλη σὺ μεθ'] ἡρώεσσιν ἀνάξει[ς]."
+                  },
+                  {
+                    "n": "12",
+                    "text": "[Μνημοσύ]νης τόδε [†εριον†· ἐπεὶ ἂν μέλληισι] θανεῖσθ[αι"
+                  },
+                  {
+                    "n": "13",
+                    "text": "....] τόδε γραψ["
+                  },
+                  {
+                    "n": "14",
+                    "text": "*(margin)* ...... τογλωσειπα σκότος ἀμφικαλύψας."
+                  }
+                ]
+              },
+              {
+                "type": "note",
+                "text": "As given on [Wikipedia](https://en.wikipedia.org/wiki/Petelia_Gold_Tablet), with final sigmas normalized."
+              }
+            ]
+          }
+        },
+        {
+          "heading": "Notes",
+          "level": 3,
+          "anchor": "notes",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Line 1.** The spring to avoid is on the left here, on the right at Hipponion.",
+                "**Line 7.** \"But my race is heavenly\": the soul is divine in origin, earthly only for a time.",
+                "**Line 11.** Damaged. Either \"you will be lord\" or \"you will celebrate the rites\" among the heroes.",
+                "**Line 12.** Seems to repeat Hipponion's opening, \"This is the work of Mnemosyne.\""
+              ]
+            }
+          ]
+        }
+      ],
+      "collection": "texts/orphic-gold-tablets",
+      "subtitle": {
+        "original": "Γῆς παῖς εἰμι καὶ Οὐρανοῦ ἀστερόεντος",
+        "meanings": [
+          "I am a child of Earth and of starry Sky"
+        ]
+      },
+      "summary": "The first Mnemosyne tablet to be found",
+      "traditions": [
+        {
+          "name": "Bacchic"
+        },
+        {
+          "name": "Orphic"
+        }
+      ],
+      "also_called": [
+        {
+          "name": "Petelia lamella"
+        }
+      ],
+      "date": [
+        {
+          "name": "4th–3rd century BCE",
+          "qualifier": "estimates vary"
+        },
+        {
+          "name": "set in a Roman amulet case, 2nd–3rd century CE"
+        }
+      ],
+      "language": [
+        {
+          "name": "Ancient Greek"
+        },
+        {
+          "name": "hexameter"
+        },
+        {
+          "name": "11 lines, plus 3 damaged"
+        }
+      ],
+      "genre": [
+        {
+          "name": "funerary text"
+        },
+        {
+          "name": "ritual instructions"
+        },
+        {
+          "name": "amulet"
+        }
+      ],
+      "part_of": [
+        {
+          "name": "the Orphic gold tablets, group B"
+        },
+        {
+          "name": "Graf & Johnston 2"
+        },
+        {
+          "name": "Bernabé OF 476"
+        }
+      ],
+      "themes": [
+        {
+          "name": "afterlife"
+        },
+        {
+          "name": "memory"
+        },
+        {
+          "name": "underworld"
+        },
+        {
+          "name": "initiation"
+        }
+      ],
+      "sources": {
+        "original_text": [
+          {
+            "text": "Wikipedia, [*Petelia Gold Tablet*](https://en.wikipedia.org/wiki/Petelia_Gold_Tablet)"
+          }
+        ],
+        "other_translations": [
+          {
+            "text": "Gilbert Murray, in Jane Harrison's *Prolegomena to the Study of Greek Religion* (1903)",
+            "modern": true
+          },
+          {
+            "text": "Graf & Johnston, *Ritual Texts for the Afterlife* (2013)"
+          }
+        ]
+      }
+    }
+  }
+}

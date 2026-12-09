@@ -1,0 +1,8 @@
+Quivira 4.1, by Alexander Lange.
+http://quivira-font.com/
+
+"Quivira is from now on (2019) in the Public Domain, so that others can extend it, alter it,
+or use the existing characters for own, even more comprehensive fonts." (quivira-font.com)
+
+quivira-chart.woff2 is a subset holding only the glyphs the natal chart takes from it: the
+twelve signs, Chiron, Lilith, the North Node and the retrograde sign.

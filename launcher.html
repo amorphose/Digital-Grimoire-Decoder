@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'">
+  <title>Open Grimoire</title>
+  <link rel="stylesheet" href="/src/launcher.css">
+</head>
+<body>
+  <main id="launcher">
+    <div class="drag"></div>
+    <div class="frame">
+      <div class="crest">&#10022;</div>
+      <h1>Open Grimoire</h1>
+
+      <section>
+        <div class="field-name">Grimoire</div>
+        <button id="choose" type="button" class="file">
+          <span class="file-label">Choose .grim</span>
+          <span class="file-name" id="file-name"></span>
+        </button>
+        <div class="file-info" id="file-info"></div>
+      </section>
+
+      <section>
+        <label class="field-name" for="theme">Theme</label>
+        <select id="theme"></select>
+        <div class="note" id="theme-note"></div>
+      </section>
+
+      <section>
+        <div class="field-name">Mode</div>
+        <div class="modes" role="radiogroup">
+          <label class="mode"><input type="radio" name="mode" value="interactive" checked> Interactive</label>
+          <label class="mode later" title="Comes in a later version"><input type="radio" name="mode" value="pdf" disabled> Printable PDF</label>
+        </div>
+      </section>
+
+      <div class="problem" id="problem" role="alert"></div>
+
+      <div class="actions">
+        <span class="app-version" id="app-version"></span>
+        <button id="cancel" type="button" class="quiet">Cancel</button>
+        <button id="open" type="button" class="primary" disabled>Open</button>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="/src/launcher.ts"></script>
+</body>
+</html>

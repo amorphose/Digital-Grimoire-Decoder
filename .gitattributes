@@ -1,0 +1,2 @@
+# Test grimoires are ZIP files: never touch their line endings.
+*.grim binary
